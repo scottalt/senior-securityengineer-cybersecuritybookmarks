@@ -64,6 +64,7 @@ Mapping attack surface, harvesting intel, and finding what's exposed before anyo
 | **[Wappalyzer](https://www.wappalyzer.com)** | Fingerprint the tech stack behind any website. |
 | **[Wayback Machine](https://archive.org/web)** | Historical snapshots of pages and deleted content. |
 | **[Google Hacking DB](https://www.exploit-db.com/google-hacking-database)** | Dorks that surface exposed files and portals. |
+| **[UserSearch.com](https://usersearch.com/)** | Username, email and phone research with integrated premium data; some username searches are free, while full access requires an account and premium data is paid. |
 | **[awesome-shodan-queries](https://github.com/jakejarvis/awesome-shodan-queries)** | Curated Shodan searches worth bookmarking. |
 
 <div align="right"><sub><a href="#readme-top">↑ back to top</a></sub></div>
