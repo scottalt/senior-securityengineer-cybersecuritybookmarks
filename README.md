@@ -29,10 +29,16 @@
 
 | Guide | What's inside |
 | --- | --- |
+| ☁️ **[Cloud & Identity Security](CLOUD.md)** | Review admin rights, service accounts and access from CI. |
+| 📊 **[Detection Engineering & SOC](DETECTION.md)** | Read cloud logs, compare event fields and understand alerts. |
+| 🧩 **[AI & Vibe Coding Security](AI.md)** | Check what a generated app exposes before sharing it. |
+| 📐 **[Security Engineering Standards & Frameworks](FRAMEWORKS.md)** | Choose a baseline and turn requirements into evidence. |
+| 🧯 **[Incident Response & Recovery](RESPONSE.md)** | Plan a response, verify restores and learn from incidents. |
+| 🤝 **[Career Development & Community](CAREERS.md)** | Find local events, volunteer and get specific feedback. |
 | 🔎 **[OSINT.md](OSINT.md)** | Find almost anyone. 40+ recon and people-search tools. |
 | 🕶️ **[PRIVACY.md](PRIVACY.md)** | Disappear from the internet. 45+ removal and hardening tools. |
 | 🎣 **[ATTACK.md](ATTACK.md)** | How hackers actually get in, and how to stop them. 30+ tools. |
-| 📰 **[NEWS.md](NEWS.md)** | Get dangerously informed. My Feedly setup and RSS feed list. |
+| 📰 **[NEWS.md](NEWS.md)** | [How I Stay Current](NEWS.md#-how-i-stay-current), my Feedly setup and RSS feeds. |
 | 📱 **[MOBILE.md](MOBILE.md)** | The security apps on my phone. Turn Android into a pentest kit. |
 | 🎓 **[LEARN.md](LEARN.md)** | Study real attacks. 5 free resources that teach the actual job. |
 | 🕹️ **[PRACTICE.md](PRACTICE.md)** | Practice hacking legally. 7 free hands-on labs and platforms. |
@@ -119,6 +125,7 @@ Hands-on labs and hardware to keep the skills current.
 
 | Resource | What it does |
 | --- | --- |
+| **[KC7 KQL 101](https://kc7cyber.com/module/kql-101-an-introduction-to-kusto-query-language)** | Learn KQL by answering questions about simulated security logs. Free to play as a guest. |
 | **[TryHackMe](https://tryhackme.com/paths)** | Guided learning paths from beginner to advanced. |
 | **[Hack The Box](https://app.hackthebox.com)** | Realistic machines and challenges to break. |
 | **[Hak5](https://shop.hak5.org)** | Offensive hardware and field gear. |
@@ -160,7 +167,7 @@ Found something that belongs here? Contributions welcome.
 3. Keep the one-line description short and honest
 4. Open a pull request
 
-Missing a category you'd want (cloud, mobile, threat intel, blue team)? Open an issue and suggest it.
+Missing a category? Open an issue and suggest it.
 
 ## 📜 License
 

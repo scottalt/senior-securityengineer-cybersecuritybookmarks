@@ -2,26 +2,26 @@
 
 # 📰 Get Dangerously Informed
 
-> If you don't have a way to track cybersecurity news, you're behind. This is the easiest news routine there is: one app, my feed list, ten minutes a morning. Copy my setup and you'll walk into any room already knowing what broke overnight.
+> Here's how I keep up with security news and decide which stories are worth a closer look. You can import the feeds or just pick one to start.
 
 **Jump to:**
-[⚡ The Setup](#-the-setup-3-steps) · [🗞️ My Feeds](#-my-starter-feeds) · [➕ Level Up](#-level-up-my-recommended-adds) · [☕ The Routine](#-the-morning-routine)
+[⚡ The Setup](#-the-setup-3-steps) · [🗞️ My Feeds](#-my-starter-feeds) · [➕ Level Up](#-level-up-my-recommended-adds) · [☕ How I Stay Current](#-how-i-stay-current)
 
 ---
 
 ## ⚡ The setup (3 steps)
 
-1. **Get [Feedly](https://feedly.com).** It's free, works in the browser, and has a phone app. It pulls every news site's RSS feed into one clean place.
+1. **Get [Feedly](https://feedly.com).** It's free, works in the browser, and has a phone app. It puts the feeds you follow in one place.
 2. **Add my feeds below.** In Feedly, hit the **+** to add content, search each source by name or paste its link, and follow it. Feedly finds the RSS feed for you. Drop them all in one folder (mine is called `ITSec`).
 3. **Read it for 10 minutes every morning.** Open Feedly with your coffee, scan the headlines, read what looks important, and go research anything you don't understand. That's the whole routine.
 
-> ⚡ **Want the fast path?** Grab my [**feeds.opml**](feeds.opml) file (click it, then use the **Download** button to save it). Then on the Feedly **web app** (logged in), open [feedly.com/i/cortex](https://feedly.com/i/cortex) and click **Choose OPML file** or drag the file in. My whole setup loads at once as ready-made folders: news feeds, newsletters, podcasts, and research blogs. Import is web-only (not the phone app) and only adds feeds, it won't touch what you already follow.
+> ⚡ **Want the fast path?** Grab my [**feeds.opml**](feeds.opml) file (click it, then use the **Download** button to save it). Then on the Feedly **web app** (logged in), open [feedly.com/i/cortex](https://feedly.com/i/cortex) and click **Choose OPML file** or drag the file in. The file gives you four starter folders. Check CISA directly for advisories and the KEV catalog. For newsletters missing from the import, use the links below.
 
 <div align="right"><sub><a href="#news-top">↑ back to top</a></sub></div>
 
 ## 🗞️ My starter feeds
 
-The exact feeds in my Feedly right now. Follow all of them and you've got a professional-grade news setup on day one.
+Pick a news source, a research blog and an advisory source that covers software you use.
 
 ### 📰 Breaking news & journalism
 
@@ -60,6 +60,7 @@ The exact feeds in my Feedly right now. Follow all of them and you've got a prof
 | --- | --- |
 | **[CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)** | Official US advisories and ICS alerts. |
 | **[CISA Alerts](https://www.cisa.gov/news-events/alerts)** | Time-sensitive US government alerts. |
+| **[CISA Known Exploited Vulnerabilities](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)** | Check whether a vulnerability is being exploited in the wild when deciding what to patch first. |
 | **[CERT/CC Vulnerability Notes](https://www.kb.cert.org/vuls/)** | Newly published, coordinated vuln disclosures. |
 | **[SANS Internet Storm Center](https://isc.sans.edu)** | Daily handler diaries on active threats. |
 | **[Apple Security Updates](https://support.apple.com/en-us/100100)** | Every Apple security patch as it ships. |
@@ -75,7 +76,9 @@ Once the daily feeds are flowing, these sharpen the signal. Newsletters do the f
 
 | Source | What it is |
 | --- | --- |
+| **[Detection Engineering Weekly](https://www.detectionengineering.net/)** | Zack Allen's roundup for people who write and maintain detections. |
 | **[tl;dr sec](https://tldrsec.com)** | The best weekly roundup, strong on appsec. |
+| **[FTC Consumer Alerts](https://consumer.ftc.gov/consumer-alerts)** | Scam warnings you can send to your family. Read online or subscribe by email. |
 | **[Risky Business News](https://news.risky.biz)** | Sharp daily and weekly news brief. |
 | **[Unsupervised Learning](https://newsletter.danielmiessler.com)** | Security, AI, and where they meet. |
 | **[Return on Security](https://www.returnonsecurity.com)** | The business and funding side of cyber. |
@@ -103,16 +106,19 @@ Once the daily feeds are flowing, these sharpen the signal. Newsletters do the f
 
 <div align="right"><sub><a href="#news-top">↑ back to top</a></sub></div>
 
-## ☕ The morning routine
+<a id="-the-morning-routine"></a>
 
-The whole point is to make this effortless. Everything lands in Feedly, so you never chase it.
+## ☕ How I Stay Current
 
-1. Open [Feedly](https://feedly.com) with your coffee.
-2. Skim the headlines in your `ITSec` folder.
-3. Read the three or four that actually matter.
-4. Go research anything you don't understand. That's how you connect the dots and get dangerously informed.
+I was already working in systems and networking alongside the security team when I started listening to [Darknet Diaries](https://darknetdiaries.com). I’d always been interested in cybersecurity. That’s when I started seeing it as a career.
 
-Ten minutes a day. That's it.
+**With coffee, ten minutes.** I scan my `ITSec` folder in [Feedly](https://feedly.com). If you’re starting from scratch, pick one news source and one podcast. You’ll never keep up with everything. Pick something you actually want to learn more about.
+
+**On a walk or a commute.** I’d go with [Risky Business](https://risky.biz) for what’s happening this week, [Security Now](https://twit.tv/shows/security-now) for a longer technical discussion, or [Malicious Life](https://malicious.life) for the history behind a story. Listening helps you get familiar with how people in the field think. You still need hands-on practice.
+
+**When a story catches my attention, I go back to the source.** If a headline says a bug from years ago is being exploited, compare the vendor’s original advisory with the [CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog). One date might tell you when the fix shipped and another when CISA added it. Neither tells you when someone first exploited it.
+
+My test is whether I can explain it to a friend. What happened? Does it affect them? What can they do about it? Sometimes the most useful answer is still “we don’t know yet.”
 
 <div align="right"><sub><a href="#news-top">↑ back to top</a></sub></div>
 

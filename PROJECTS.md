@@ -18,6 +18,7 @@ Learn the fundamentals by doing. Perfect first entries on a resume.
 | Project | What it proves |
 | --- | --- |
 | **Analyze a PCAP** | You can read network traffic and spot what matters. |
+| **[Inventory a fictional business](https://csrc.nist.gov/pubs/sp/1300/final)** | Use the NIST guide to list what the business relies on. Pick three things to fix first and explain why. |
 | **Investigate Windows Event Logs** | You understand host telemetry and can trace activity. |
 | **Basic Active Directory lab** | You know how the environment attackers target actually works. |
 | **Wireshark traffic analysis** | Hands-on packet analysis, a core analyst skill. |
@@ -77,6 +78,7 @@ Where to build skills and pull ideas for the projects above.
 
 | Resource | Why |
 | --- | --- |
+| **[Sigma documentation](https://sigmahq.io/docs/)** | Writing your first Sigma rule? Check the format and which logs the rule needs. |
 | **[TryHackMe](https://tryhackme.com)** | Guided rooms and scenarios you can extend into your own projects. |
 | **[Hack The Box](https://www.hackthebox.com)** | Realistic targets that spark tooling and automation ideas. |
 

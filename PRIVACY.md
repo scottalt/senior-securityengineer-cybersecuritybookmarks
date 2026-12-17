@@ -33,6 +33,7 @@ Free, do-it-yourself. Slower than a service, but $0.
 | Tool | What it does |
 | --- | --- |
 | **[Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List)** | The canonical manual opt-out link list. |
+| **[Global Privacy Control](https://globalprivacycontrol.org/)** | Ask sites to stop selling or sharing your data through a browser setting. Support and legal effect vary. |
 | **[JustDeleteMe](https://justdeleteme.xyz)** | Direct links to delete accounts on any service. |
 | **[AccountKiller](https://www.accountkiller.com)** | How to remove or deactivate accounts anywhere. |
 | **[Google Results About You](https://myactivity.google.com/results-about-you)** | Find and request removal of your info from Search. |
@@ -45,8 +46,9 @@ Know what's already leaked so you can fix it.
 
 | Tool | What it does |
 | --- | --- |
+| **[FTC account recovery guide](https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account)** | Someone got into your email or social account? Start here to get it back and check what changed. |
 | **[Have I Been Pwned](https://haveibeenpwned.com)** | Check your email against known breaches. |
-| **[Mozilla Monitor](https://monitor.mozilla.org)** | Breach alerts plus optional data-broker removal. |
+| **[Mozilla Monitor](https://monitor.mozilla.org)** | Get email breach alerts and advice on what to do next. |
 | **[F-Secure Identity](https://www.f-secure.com/en/identity-theft-checker)** | Free exposure and identity-theft checker. |
 
 <div align="right"><sub><a href="#privacy-top">↑ back to top</a></sub></div>
@@ -120,6 +122,7 @@ The single biggest upgrade to your security.
 
 | Tool | What it does |
 | --- | --- |
+| **[2FA Directory](https://2fa.directory/)** | Check which sign-in methods a service supports before you set up 2FA. |
 | **[Bitwarden](https://bitwarden.com)** | Open-source password manager, free tier. |
 | **[Proton Pass](https://proton.me/pass)** | Password manager with built-in email aliases. |
 | **[Aegis Authenticator](https://getaegis.app)** | Open-source 2FA app (Android). |
@@ -144,6 +147,7 @@ Lock down the stuff that actually costs you.
 
 | Tool | What it does |
 | --- | --- |
+| **[Consumer Reports Security Planner](https://securityplanner.consumerreports.org/)** | Answer a few questions and get a privacy plan that fits how you use your devices. |
 | **[Privacy Guides](https://www.privacyguides.org)** | The best independent hub for private tools. |
 | **[EFF Surveillance Self-Defense](https://ssd.eff.org)** | Plain-English guides to protecting yourself. |
 | **[r/privacy](https://www.reddit.com/r/privacy)** | Active community tracking what works now. |
