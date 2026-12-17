@@ -4,8 +4,6 @@
 
 I’m [Scott Altiparmak](https://scottaltiparmak.com), a senior information security engineer. I worked in systems and networking before I moved into security. When someone asks me where to start, my first question is usually “What are you trying to do?”
 
-If you’re brand new, learn how computers and networks work. If you’re already on helpdesk, think about the last time you had to verify someone’s identity before resetting a password. You’ve got more to build on than you probably realize.
-
 ## Find what you need
 
 | I want to… | Where I’d look |
