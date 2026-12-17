@@ -12,7 +12,7 @@
 
 | Platform | What it is |
 | --- | --- |
-| **[TryHackMe](https://tryhackme.com)** | Guided rooms that take you from zero to job-ready. Best starting point. |
+| **[TryHackMe](https://tryhackme.com)** | Beginner · Free and paid rooms · Account required. Start with networking and operating systems. |
 | **[Hack The Box](https://www.hackthebox.com)** | Realistic machines to break into once you want a real challenge. |
 | **[PortSwigger Web Security Academy](https://portswigger.net/web-security)** | The free web-hacking course from the makers of Burp Suite. |
 | **[OverTheWire](https://overthewire.org/wargames/)** | Classic Linux and privilege-escalation wargames over SSH. |

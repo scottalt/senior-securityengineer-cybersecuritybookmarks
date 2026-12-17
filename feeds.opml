@@ -5,13 +5,13 @@
     </head>
     <body>
         <outline text="ITSec" title="ITSec">
-            <outline type="rss" text="BleepingComputer" title="BleepingComputer" xmlUrl="http://www.bleepingcomputer.com/feed/" htmlUrl="https://www.bleepingcomputer.com/"/>
-            <outline type="rss" text="The Hacker News" title="The Hacker News" xmlUrl="http://thehackernews.com/feeds/posts/default" htmlUrl="https://thehackernews.com"/>
+            <outline type="rss" text="BleepingComputer" title="BleepingComputer" xmlUrl="https://www.bleepingcomputer.com/feed/" htmlUrl="https://www.bleepingcomputer.com/"/>
+            <outline type="rss" text="The Hacker News" title="The Hacker News" xmlUrl="https://thehackernews.com/feeds/posts/default" htmlUrl="https://thehackernews.com"/>
             <outline type="rss" text="The Register - Security" title="The Register - Security" xmlUrl="https://www.theregister.com/security/headlines.atom" htmlUrl="https://www.theregister.com"/>
             <outline type="rss" text="CyberScoop" title="CyberScoop" xmlUrl="https://www.cyberscoop.com/feed/" htmlUrl="https://cyberscoop.com/"/>
-            <outline type="rss" text="Dark Reading" title="Dark Reading" xmlUrl="http://www.darkreading.com/rss/all.xml" htmlUrl="https://www.darkreading.com"/>
-            <outline type="rss" text="Security Affairs" title="Security Affairs" xmlUrl="http://securityaffairs.co/wordpress/feed" htmlUrl="https://securityaffairs.com/"/>
-            <outline type="rss" text="IT Security Guru" title="IT Security Guru" xmlUrl="http://itsecurityguru.org/feed/" htmlUrl="https://www.itsecurityguru.org/"/>
+            <outline type="rss" text="Dark Reading" title="Dark Reading" xmlUrl="https://www.darkreading.com/rss.xml" htmlUrl="https://www.darkreading.com"/>
+            <outline type="rss" text="Security Affairs" title="Security Affairs" xmlUrl="https://securityaffairs.com/feed" htmlUrl="https://securityaffairs.com/"/>
+            <outline type="rss" text="IT Security Guru" title="IT Security Guru" xmlUrl="https://itsecurityguru.org/feed/" htmlUrl="https://www.itsecurityguru.org/"/>
             <outline type="rss" text="The CyberWire" title="The CyberWire" xmlUrl="https://thecyberwire.com/feeds/rss.xml" htmlUrl="https://thecyberwire.com/index.html"/>
             <outline type="rss" text="Krebs on Security" title="Krebs on Security" xmlUrl="https://krebsonsecurity.com/feed/" htmlUrl="https://krebsonsecurity.com"/>
             <outline type="rss" text="Schneier on Security" title="Schneier on Security" xmlUrl="https://www.schneier.com/blog/atom.xml" htmlUrl="https://www.schneier.com/"/>
@@ -22,22 +22,22 @@
             <outline type="rss" text="Microsoft Security Blog" title="Microsoft Security Blog" xmlUrl="https://www.microsoft.com/en-us/security/blog/feed/" htmlUrl="https://www.microsoft.com/en-us/security/blog/"/>
             <outline type="rss" text="Tenable Blog" title="Tenable Blog" xmlUrl="https://www.tenable.com/blog/feed" htmlUrl="https://www.tenable.com/blog"/>
             <outline type="rss" text="Cisco Talos Blog" title="Cisco Talos Blog" xmlUrl="https://blog.talosintelligence.com/rss/" htmlUrl="https://blog.talosintelligence.com/"/>
-            <outline type="rss" text="Google Project Zero" title="Google Project Zero" xmlUrl="http://googleprojectzero.blogspot.com/feeds/posts/default" htmlUrl="https://projectzero.google/"/>
-            <outline type="rss" text="Darknet - Hacking Tools, Hacker News &amp; Cyber Security" title="Darknet - Hacking Tools, Hacker News &amp; Cyber Security" xmlUrl="http://feeds.feedburner.com/darknethackers" htmlUrl="https://www.darknet.org.uk"/>
+            <outline type="rss" text="Google Project Zero" title="Google Project Zero" xmlUrl="https://projectzero.google/feed.xml" htmlUrl="https://projectzero.google/"/>
+            <outline type="rss" text="Darknet - Hacking Tools, Hacker News &amp; Cyber Security" title="Darknet - Hacking Tools, Hacker News &amp; Cyber Security" xmlUrl="https://feeds.feedburner.com/darknethackers" htmlUrl="https://www.darknet.org.uk"/>
             <outline type="rss" text="SANS Internet Storm Center" title="SANS Internet Storm Center" xmlUrl="https://isc.sans.edu/rssfeed.xml" htmlUrl="https://isc.sans.edu"/>
             <outline type="rss" text="CERT Recently Published Vulnerability Notes" title="CERT Recently Published Vulnerability Notes" xmlUrl="https://www.kb.cert.org/vulfeed" htmlUrl="https://kb.cert.org/vuls/"/>
-            <outline type="rss" text="Apple Security updates" title="Apple Security updates" xmlUrl="https://advisories.feedly.com/apple/feed.json" htmlUrl="https://support.apple.com/en-us/100100"/>
-            <outline type="rss" text="Have I Been Pwned latest breaches" title="Have I Been Pwned latest breaches" xmlUrl="http://feeds.feedburner.com/HaveIBeenPwnedLatestBreaches" htmlUrl="https://haveibeenpwned.com/"/>
+            <outline type="rss" text="Have I Been Pwned latest breaches" title="Have I Been Pwned latest breaches" xmlUrl="https://feeds.feedburner.com/HaveIBeenPwnedLatestBreaches" htmlUrl="https://haveibeenpwned.com/"/>
         </outline>
         <outline text="Newsletters" title="Newsletters">
             <outline type="rss" text="tl;dr sec" title="tl;dr sec" xmlUrl="https://tldrsec.com/feed.xml" htmlUrl="https://tldrsec.com/"/>
-            <outline type="rss" text="Risky Business News" title="Risky Business News" xmlUrl="https://riskybiznews.substack.com/feed" htmlUrl="https://news.risky.biz/"/>
+            <outline type="rss" text="Risky Business News" title="Risky Business News" xmlUrl="https://news.risky.biz/rss/" htmlUrl="https://news.risky.biz/"/>
             <outline type="rss" text="Unsupervised Learning" title="Unsupervised Learning" xmlUrl="https://danielmiessler.com/feed/" htmlUrl="https://danielmiessler.com/"/>
         </outline>
         <outline text="Podcasts" title="Podcasts">
+            <outline type="rss" text="Security Now" title="Security Now" xmlUrl="https://feeds.twit.tv/sn.xml" htmlUrl="https://twit.tv/shows/security-now"/>
             <outline type="rss" text="Darknet Diaries" title="Darknet Diaries" xmlUrl="https://feeds.megaphone.fm/darknetdiaries" htmlUrl="https://darknetdiaries.com/"/>
             <outline type="rss" text="Smashing Security" title="Smashing Security" xmlUrl="https://www.smashingsecurity.com/rss" htmlUrl="https://www.smashingsecurity.com/"/>
-            <outline type="rss" text="Malicious Life" title="Malicious Life" xmlUrl="https://malicious.life/feed/" htmlUrl="https://malicious.life/"/>
+            <outline type="rss" text="Malicious Life (archive)" title="Malicious Life (archive)" xmlUrl="https://malicious.life/feed/" htmlUrl="https://malicious.life/"/>
         </outline>
         <outline text="Threat intel &amp; deep research" title="Threat intel &amp; deep research">
             <outline type="rss" text="Google Threat Intelligence (Mandiant)" title="Google Threat Intelligence (Mandiant)" xmlUrl="https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/" htmlUrl="https://cloud.google.com/blog/topics/threat-intelligence"/>

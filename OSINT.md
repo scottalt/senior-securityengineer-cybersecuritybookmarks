@@ -9,7 +9,7 @@
 **Legend:** entries marked `new` were added beyond my original browser bookmarks. · [← Back to main list](README.md)
 
 **Jump to:**
-[🧭 Frameworks](#-frameworks--aggregators) · [🌐 Domains](#-domain-dns--infrastructure) · [📧 Email](#-email--breach-data) · [👤 Usernames](#-username--accounts) · [🔎 People](#-people-search) · [📸 Image](#-image-face--reverse-search) · [📱 Phone](#-phone-numbers) · [🗺️ Geoint](#-geoint--maps) · [🦠 Threat Intel](#-threat-intel-malware--dorking)
+[🧭 Frameworks](#-frameworks--aggregators) · [🌐 Domains](#-domain-dns--infrastructure) · [📧 Email](#-email--breach-data) · [👤 Usernames](#-username--accounts) · [🔎 People](#-people-search) · [📸 Image](#-image-face--reverse-search) · [📱 Phone](#-phone-numbers) · [🗺️ Geoint](#geoint--maps) · [🦠 Threat Intel](#-threat-intel-malware--dorking)
 
 ---
 
@@ -111,6 +111,8 @@ Find where a photo or face appears.
 
 <div align="right"><sub><a href="#osint-top">↑ back to top</a></sub></div>
 
+<a id="geoint--maps"></a>
+
 ## 🗺️ Geoint & maps
 
 Place a photo, track movement, map the physical world.
@@ -126,10 +128,12 @@ Place a photo, track movement, map the physical world.
 
 ## 🦠 Threat intel, malware & dorking
 
+> **Before using a public scanner**, leave out private files, internal URLs, password reset links and anything containing a sign-in token. Submissions may be [visible to others](https://docs.urlscan.io/pages/visibility). At work, use your approved reporting channel.
+
 | Tool | What it does |
 | --- | --- |
 | **[VirusTotal](https://www.virustotal.com)** | Multi-engine file, URL, and domain reputation. |
-| **[URLScan.io](https://urlscan.io)** | Sandbox and inspect any URL safely. `new` |
+| **[URLScan.io](https://urlscan.io)** | Inspect a public URL. Check scan visibility first. `new` |
 | **[Google Hacking DB](https://www.exploit-db.com/google-hacking-database)** | Dorks that surface exposed files and portals. |
 | **[awesome-shodan-queries](https://github.com/jakejarvis/awesome-shodan-queries)** | Curated Shodan searches worth bookmarking. |
 | **[Threat Intelligence Platform](https://threatintelligenceplatform.com)** | Combined threat and infrastructure intel. |

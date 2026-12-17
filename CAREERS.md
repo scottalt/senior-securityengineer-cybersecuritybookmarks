@@ -6,15 +6,17 @@
 
 Search your city and a topic you’re curious about. Check when the group last met, whether guests can attend and what it costs. If going alone feels awkward, ask the organizers if they need help at registration.
 
+**Scott’s picks** · The three labeled entries are where I’d start.
+
 | Resource | Why bookmark it |
 | --- | --- |
 | **[ISC2 chapters](https://www.isc2.org/chapters)** | Find a local chapter and check the next meeting for guest registration. |
 | **[ISACA chapters](https://www.isaca.org/membership/local-chapters)** | Look for local events covering risk, audit and security. Check fees before signing up. |
-| **[Meetup](https://www.meetup.com/)** | Try your city plus “cloud security” or “IT professionals.” A nearby IT group is a good place to start too. |
-| **[Security BSides](https://bsides.org/)** | Find a local event and check its own site for volunteer calls. |
+| **[Meetup](https://www.meetup.com/)** · `Event fees vary` | Try your city plus “cloud security” or “IT professionals.” A nearby IT group is a good place to start too. |
+| **[Security BSides](https://bsides.org/)** · `Volunteer locally` | Find a local event and check its own site for volunteer calls. |
 | **[OWASP chapters](https://owasp.org/chapters/)** | Look for a talk on how developers build and maintain secure apps. |
 | **[Cloud Security Alliance chapters](https://cloudsecurityalliance.org/chapters)** | Meet people working on cloud identity, governance and engineering. |
 | **[FIRST events](https://www.first.org/events/)** | Look for incident response workshops and check registration and fees before planning travel. |
-| **[NIST NICE Framework](https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center)** | Compare the tasks in a role with things you’ve already done in IT or a personal project. |
+| **[NIST NICE Framework](https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center)** · `Free role guide` | Compare the tasks in a role with things you’ve already done in IT or a personal project. |
 
 Ask someone what they work on. If they offer to review a [project](PROJECTS.md), give them one question they can answer quickly. “I wrote up how I checked the restore. What would you need to see before you trusted it?” Then use the feedback and show them what changed.

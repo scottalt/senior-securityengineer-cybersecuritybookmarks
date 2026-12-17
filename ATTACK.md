@@ -56,10 +56,12 @@ One password reused from an old breach lets an attacker walk straight into your 
 
 When something feels off, inspect it in a sandbox instead of opening it on your real machine.
 
+> **Before using a public scanner**, leave out private files, internal URLs, password reset links and anything containing a sign-in token. Submissions may be [visible to others](https://docs.urlscan.io/pages/visibility). At work, use your approved reporting channel.
+
 | Tool | What it does |
 | --- | --- |
 | **[VirusTotal](https://www.virustotal.com)** | Scan a link or file against 70+ engines. |
-| **[urlscan.io](https://urlscan.io)** | See what a URL actually loads, safely and remotely. |
+| **[urlscan.io](https://urlscan.io)** | Inspect a public URL remotely. Check scan visibility first. |
 | **[CheckPhish](https://checkphish.bolster.ai)** | Free real-time scanner for phishing and scam URLs. |
 | **[Unshorten.It](https://unshorten.it)** | Expand a shortened link before you ever open it. |
 | **[ANY.RUN](https://app.any.run)** | Detonate a suspicious file in an interactive sandbox. |
@@ -87,10 +89,10 @@ The short list that stops the large majority of these attacks. Do these and you 
 
 | Tool | What it does |
 | --- | --- |
-| **[Passkeys](https://fidoalliance.org/passkeys/)** | Phishing-proof logins that replace the password entirely. |
+| **[Passkeys](https://fidoalliance.org/passkeys/)** | Phishing-resistant sign-in. Check which fallback and recovery methods are still enabled. |
 | **[Bitwarden](https://bitwarden.com)** | A password manager kills reuse, the root of most breaches. |
 | **[Aegis Authenticator](https://getaegis.app)** | App-based 2FA that beats SMS codes. |
-| **[YubiKey](https://www.yubico.com)** | Hardware key, an unphishable second factor. |
+| **[YubiKey](https://www.yubico.com)** | Use FIDO2 sign-in for phishing resistance. Other modes differ. |
 | **[Google Security Checkup](https://myaccount.google.com/security-checkup)** | Review every device and app with access to your account. |
 
 <div align="right"><sub><a href="#attack-top">↑ back to top</a></sub></div>

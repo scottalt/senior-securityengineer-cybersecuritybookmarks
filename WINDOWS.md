@@ -7,7 +7,7 @@
 > ✅ **Always download from the official site linked here.** Tools this popular are heavily impersonated by fake download pages and malvertising.
 
 **Jump to:**
-[🧰 System & Internals](#-system--internals) · [🌐 Networking](#-networking) · [💽 Disk, Files & Setup](#-disk-files--setup) · [⚙️ Power Tools](#-power-tools)
+[🧰 System & Internals](#-system--internals) · [🌐 Networking](#-networking) · [💽 Disk, Files & Setup](#-disk-files--setup) · [⚙️ Power Tools](#power-tools)
 
 ---
 
@@ -40,6 +40,8 @@
 | **[WinDirStat](https://windirstat.net/)** | See exactly what is eating your disk space, visually. |
 
 <div align="right"><sub><a href="#windows-top">↑ back to top</a></sub></div>
+
+<a id="power-tools"></a>
 
 ## ⚙️ Power tools
 

@@ -1,57 +1,50 @@
 <a name="readme-top"></a>
 
-<div align="center">
+# A Security Engineer’s Actual Bookmarks
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5a0,100:00d4ff&height=210&section=header&text=A%20Security%20Engineer%27s%20Actual%20Bookmarks&fontSize=36&fontColor=071013&fontAlignY=38&desc=RECON%20%7C%20OSINT%20%7C%20EXPLOITATION%20%7C%20PRIV-ESC%20%7C%20MALWARE&descSize=16&descAlignY=58&descColor=071013" alt="A Security Engineer's Actual Bookmarks" width="100%">
+I’m [Scott Altiparmak](https://scottaltiparmak.com), a senior information security engineer. I worked in systems and networking before I moved into security. When someone asks me where to start, my first question is usually “What are you trying to do?”
 
-<br/>
+If you’re brand new, learn how computers and networks work. If you’re already on helpdesk, think about the last time you had to verify someone’s identity before resetting a password. You’ve got more to build on than you probably realize.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F5A0&center=true&vCenter=true&width=620&lines=40%2B+tools%2C+zero+fluff;Recon+%E2%86%92+Exploit+%E2%86%92+Escalate;A+senior+engineers+real+bookmarks;Save+this.+You+will+need+it+later" alt="typing header">
+## Find what you need
 
-<br/><br/>
-
-[![Stars](https://img.shields.io/github/stars/scottalt/senior-securityengineer-cybersecuritybookmarks?style=for-the-badge&logo=github&color=2ea44f&labelColor=0d1117)](https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/stargazers)
-[![Forks](https://img.shields.io/github/forks/scottalt/senior-securityengineer-cybersecuritybookmarks?style=for-the-badge&logo=git&color=00d4ff&labelColor=0d1117)](https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/network/members)
-[![Watchers](https://img.shields.io/github/watchers/scottalt/senior-securityengineer-cybersecuritybookmarks?style=for-the-badge&logo=github&color=6f42c1&labelColor=0d1117)](https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/watchers)
-[![Last commit](https://img.shields.io/github/last-commit/scottalt/senior-securityengineer-cybersecuritybookmarks?style=for-the-badge&color=e05d44&labelColor=0d1117)](https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/commits)
-[![License](https://img.shields.io/badge/license-MIT-2ea44f?style=for-the-badge&labelColor=0d1117)](LICENSE)
-
-**Curated by [Scott Altiparmak](https://scottaltiparmak.com), Senior Information Security Engineer**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Scott%20Altiparmak-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/scottaltiparmak)
-[![Instagram](https://img.shields.io/badge/Instagram-@scottaltiparmak-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/scottaltiparmak/)
-[![GitHub](https://img.shields.io/badge/GitHub-scottalt-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/scottalt)
-[![Website](https://img.shields.io/badge/Website-scottaltiparmak.com-2b90d9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://scottaltiparmak.com)
-
-### ⭐ If this saved you a bookmark folder, star it and pass it on. ⭐
-
-### 📚 The Collection
-
-| Guide | What's inside |
+| I want to… | Where I’d look |
 | --- | --- |
-| ☁️ **[Cloud & Identity Security](CLOUD.md)** | Review admin rights, service accounts and access from CI. |
-| 📊 **[Detection Engineering & SOC](DETECTION.md)** | Read cloud logs, compare event fields and understand alerts. |
-| 🧩 **[AI & Vibe Coding Security](AI.md)** | Check what a generated app exposes before sharing it. |
-| 📐 **[Security Engineering Standards & Frameworks](FRAMEWORKS.md)** | Choose a baseline and turn requirements into evidence. |
-| 🧯 **[Incident Response & Recovery](RESPONSE.md)** | Plan a response, verify restores and learn from incidents. |
-| 🤝 **[Career Development & Community](CAREERS.md)** | Find local events, volunteer and get specific feedback. |
-| 🔎 **[OSINT.md](OSINT.md)** | Find almost anyone. 40+ recon and people-search tools. |
-| 🕶️ **[PRIVACY.md](PRIVACY.md)** | Disappear from the internet. 45+ removal and hardening tools. |
-| 🎣 **[ATTACK.md](ATTACK.md)** | How hackers actually get in, and how to stop them. 30+ tools. |
-| 📰 **[NEWS.md](NEWS.md)** | [How I Stay Current](NEWS.md#-how-i-stay-current), my Feedly setup and RSS feeds. |
-| 📱 **[MOBILE.md](MOBILE.md)** | The security apps on my phone. Turn Android into a pentest kit. |
-| 🎓 **[LEARN.md](LEARN.md)** | Study real attacks. 5 free resources that teach the actual job. |
-| 🕹️ **[PRACTICE.md](PRACTICE.md)** | Practice hacking legally. 7 free hands-on labs and platforms. |
-| 🛠️ **[PROJECTS.md](PROJECTS.md)** | Cybersecurity projects to build and put on your resume, beginner to advanced. |
-| 🪟 **[WINDOWS.md](WINDOWS.md)** | Free Windows tools every IT and security pro should have. |
-| 📄 **[RESUME.md](RESUME.md)** | Free cybersecurity resume templates, entry-level and experienced. |
+| Break into cybersecurity | [Learn from real incidents](LEARN.md) · [Practice in a lab](PRACTICE.md) · [Meet people locally](CAREERS.md) |
+| Show what I can do | [Portfolio projects](PROJECTS.md) · [Free résumé templates](RESUME.md) |
+| Work on a security team | [Cloud & identity](CLOUD.md) · [Detection & SOC](DETECTION.md) · [Incident response](RESPONSE.md) · [Standards & frameworks](FRAMEWORKS.md) |
+| Protect myself or my family | [Recognize scams](ATTACK.md) · [Personal privacy](PRIVACY.md) · [Mobile security](MOBILE.md) · [Windows utilities](WINDOWS.md) |
+| Share an app I built with AI | [Check who can see what](AI.md) |
+| Understand what’s public about me | [Public information & privacy](OSINT.md) |
+| Keep up with the news | [How I stay current](NEWS.md#-how-i-stay-current) · [Download my feed list](feeds.opml) |
 
-**Jump to:**
-[🕵️ OSINT](#-recon--osint) · [💥 Pentest](#-exploitation--pentest) · [🪜 Priv-Esc](#-windows-privilege-escalation) · [🦠 Malware](#-malware--analysis) · [🎓 Learn](#-learn--practice) · [📰 News](#-news--community) · [👤 About](#-about-the-author)
+<a id="picks"></a>
 
-</div>
+## Scott’s picks
 
----
+**If you’re learning the basics** · Beginner · Free and paid options<br>
+[TryHackMe](https://tryhackme.com) helped me put what I was studying into practice. It’s easy to finish a room by following a walkthrough. Where it gets interesting is when you close the walkthrough and can explain what happened.
+
+**If you’re curious about security operations** · Beginner · Free guest access<br>
+[KC7 KQL 101](https://kc7cyber.com/module/kql-101-an-introduction-to-kusto-query-language) lets you work with simulated logs. It’s a good way to find out if you actually enjoy piecing together what happened.
+
+**If you’re usually the one your family calls** · Beginner · Free reading<br>
+[FTC Consumer Alerts](https://consumer.ftc.gov/consumer-alerts) gives you a plain-English explanation you can send someone when they ask, “Is this a scam?”
+
+<a id="-about-the-author"></a>
+
+## What I actually use
+
+I keep my news feeds in a Feedly folder called `ITSec`. [Darknet Diaries](https://darknetdiaries.com) helped me see cybersecurity as a career when I was already in IT. For what’s happening this week, I’d start with [Risky Business](https://risky.biz).
+
+You don’t need to follow everything here. One source you enjoy and keep coming back to is a good start.
+
+> **A quick heads-up about public scanners.** A submission can be [visible to other people](https://docs.urlscan.io/pages/visibility). Keep private files, internal URLs and password reset links out of them. Use your organization’s reporting channel for work incidents. Only test systems you own or have explicit permission to assess.
+
+<details>
+<summary><strong>Original tool tables and community links</strong></summary>
+
+<a id="-recon--osint"></a>
 
 ## 🕵️ Recon & OSINT
 
@@ -106,6 +99,8 @@ Enumerate, suggest, and climb on Windows targets.
 
 ## 🦠 Malware & Analysis
 
+> Keep confidential files, credentials and private links out of public services.
+
 Detonate, inspect, and verify the unknown.
 
 | Resource | What it does |
@@ -119,66 +114,24 @@ Detonate, inspect, and verify the unknown.
 
 <div align="right"><sub><a href="#readme-top">↑ back to top</a></sub></div>
 
-## 🎓 Learn & Practice
+<a id="-learn--practice"></a>
 
-Hands-on labs and hardware to keep the skills current.
+## Learn and practice
 
-| Resource | What it does |
-| --- | --- |
-| **[KC7 KQL 101](https://kc7cyber.com/module/kql-101-an-introduction-to-kusto-query-language)** | Learn KQL by answering questions about simulated security logs. Free to play as a guest. |
-| **[TryHackMe](https://tryhackme.com/paths)** | Guided learning paths from beginner to advanced. |
-| **[Hack The Box](https://app.hackthebox.com)** | Realistic machines and challenges to break. |
-| **[Hak5](https://shop.hak5.org)** | Offensive hardware and field gear. |
+[Practice platforms](PRACTICE.md) · [KC7 log exercise](https://kc7cyber.com/module/kql-101-an-introduction-to-kusto-query-language) · [Portfolio projects](PROJECTS.md)
 
-<div align="right"><sub><a href="#readme-top">↑ back to top</a></sub></div>
+<a id="-news--community"></a>
 
-## 📰 News & Community
+## News and community
 
-Where I keep up with what broke today.
+[News and podcasts](NEWS.md) · [Local events](CAREERS.md) · [infosec.exchange](https://infosec.exchange) · [NIST standards](FRAMEWORKS.md)
 
-| Resource | What it does |
-| --- | --- |
-| **[BleepingComputer](https://www.bleepingcomputer.com)** | Breach news, malware coverage, and support. |
-| **[The Hacker News](https://thehackernews.com)** | Fast, widely-read security news. |
-| **[Krebs on Security](https://krebsonsecurity.com)** | Deep investigative security journalism. |
-| **[infosec.exchange](https://infosec.exchange)** | The infosec Mastodon community. |
-| **[NIST](https://www.nist.gov)** | Standards, frameworks, and reference material. |
+</details>
 
-<div align="right"><sub><a href="#readme-top">↑ back to top</a></sub></div>
+## Suggest a bookmark
 
----
+Open an issue or a pull request. Tell me who it helps, when you’d reach for it and whether it needs an account or costs money. Link to the original source. If you’re changing a news source, check [the feed list](feeds.opml) too.
 
-## 👤 About the Author
+Run `python3 scripts/check_bookmarks.py` to check local links, duplicate entries within tables and the feed file. External sites still need a human check.
 
-Hi, I'm **Scott Altiparmak**, a Senior Information Security Engineer with 8+ years of experience focused on identity, cloud security, and automation. This repo is my actual working set of bookmarks, curated and shared so the next person doesn't have to rebuild it from scratch.
-
-Connect or follow along:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Scott%20Altiparmak-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/scottaltiparmak)
-[![Instagram](https://img.shields.io/badge/Instagram-@scottaltiparmak-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/scottaltiparmak/)
-[![Website](https://img.shields.io/badge/Website-scottaltiparmak.com-2b90d9?style=flat-square&logo=googlechrome&logoColor=white)](https://scottaltiparmak.com)
-
-## 🤝 Contributing
-
-Found something that belongs here? Contributions welcome.
-
-1. Fork the repo
-2. Add your resource to the right category table, alphabetical within reason
-3. Keep the one-line description short and honest
-4. Open a pull request
-
-Missing a category? Open an issue and suggest it.
-
-## 📜 License
-
-Released under the [MIT License](LICENSE). Copyright © 2026 Scott Altiparmak. Use it, fork it, share it.
-
-## ⚠️ Disclaimer
-
-These resources are shared for **education, research, and authorized security testing only**. Only test systems you own or have explicit written permission to assess. You are responsible for how you use them.
-
----
-
-<div align="center">
-  <sub>Built by <a href="https://scottaltiparmak.com">Scott Altiparmak</a> · ⭐ Star it if it helped · 🔁 Share it with your team</sub>
-</div>
+[Website](https://scottaltiparmak.com) · [Instagram](https://www.instagram.com/scottaltiparmak/) · [LinkedIn](https://linkedin.com/in/scottaltiparmak) · [MIT license](LICENSE) · [Back to top](#readme-top)

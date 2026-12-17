@@ -16,9 +16,9 @@ For breaking into cybersecurity with little or no paid experience. It leads with
 
 Unsure which projects to include? Find the role on [CyberSeek](https://www.cyberseek.org/pathway.html). Look at the skills US employers ask for and pick a project where you actually used one.
 
-- Projects, home labs, and CTFs sit at the top, because that is what hiring managers look for first.
+- Projects, home labs, and CTFs sit at the top, so readers can see what you’ve built.
 - Every bullet is written to show a result, not just a task.
-- Certifications are placed high, where the ATS and the recruiter both see them fast.
+- Certifications are placed high, so relevant qualifications are easy to find.
 - Consolidated hands-on section so your labs, projects, and competitions read as one strong body of work.
 
 ## 🔵 Work Experience

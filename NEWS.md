@@ -5,7 +5,7 @@
 > Here's how I keep up with security news and decide which stories are worth a closer look. You can import the feeds or just pick one to start.
 
 **Jump to:**
-[⚡ The Setup](#-the-setup-3-steps) · [🗞️ My Feeds](#-my-starter-feeds) · [➕ Level Up](#-level-up-my-recommended-adds) · [☕ How I Stay Current](#-how-i-stay-current)
+[⚡ The Setup](#-the-setup-3-steps) · [🗞️ My Feeds](#my-starter-feeds) · [➕ Level Up](#-level-up-my-recommended-adds) · [☕ How I Stay Current](#-how-i-stay-current)
 
 ---
 
@@ -15,9 +15,11 @@
 2. **Add my feeds below.** In Feedly, hit the **+** to add content, search each source by name or paste its link, and follow it. Feedly finds the RSS feed for you. Drop them all in one folder (mine is called `ITSec`).
 3. **Read it for 10 minutes every morning.** Open Feedly with your coffee, scan the headlines, read what looks important, and go research anything you don't understand. That's the whole routine.
 
-> ⚡ **Want the fast path?** Grab my [**feeds.opml**](feeds.opml) file (click it, then use the **Download** button to save it). Then on the Feedly **web app** (logged in), open [feedly.com/i/cortex](https://feedly.com/i/cortex) and click **Choose OPML file** or drag the file in. The file gives you four starter folders. Check CISA directly for advisories and the KEV catalog. For newsletters missing from the import, use the links below.
+> ⚡ **Want the fast path?** Grab my [**feeds.opml**](feeds.opml) file (click it, then use the **Download** button to save it). Then on the Feedly **web app** (logged in), open [feedly.com/i/cortex](https://feedly.com/i/cortex) and click **Choose OPML file** or drag the file in. The file gives you four starter folders. Check Apple security updates and CISA directly using the links below. For newsletters missing from the import, use the links below.
 
 <div align="right"><sub><a href="#news-top">↑ back to top</a></sub></div>
+
+<a id="my-starter-feeds"></a>
 
 ## 🗞️ My starter feeds
 
@@ -48,7 +50,7 @@ Pick a news source, a research blog and an advisory source that covers software 
 | --- | --- |
 | **[CrowdStrike Blog](https://www.crowdstrike.com/blog/)** | Threat-actor tracking and incident research. |
 | **[Malwarebytes](https://www.malwarebytes.com/blog)** | Approachable malware and threat coverage. |
-| **[Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/)** | MSTIC threat intel and nation-state tracking. |
+| **[Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/)** | Microsoft threat research and incident reports. |
 | **[Tenable Blog](https://www.tenable.com/blog)** | Vulnerability management and disclosure research. |
 | **[Darknet](https://www.darknet.org.uk)** | Hacking tools and offensive-security news. |
 
@@ -90,7 +92,8 @@ Once the daily feeds are flowing, these sharpen the signal. Newsletters do the f
 | --- | --- |
 | **[Darknet Diaries](https://darknetdiaries.com)** | The best storytelling in security. |
 | **[Smashing Security](https://www.smashingsecurity.com)** | News with a sense of humor. |
-| **[Malicious Life](https://malicious.life)** | The history behind the big moments. |
+| **[Security Now](https://twit.tv/shows/security-now)** | Longer technical discussions. Included in the podcast folder. |
+| **[Malicious Life](https://malicious.life)** | Archive. Listen for the history behind major incidents. |
 
 ### 🧪 Threat intel & deep research
 

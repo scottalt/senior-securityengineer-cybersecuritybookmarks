@@ -127,7 +127,7 @@ The single biggest upgrade to your security.
 | **[Proton Pass](https://proton.me/pass)** | Password manager with built-in email aliases. |
 | **[Aegis Authenticator](https://getaegis.app)** | Open-source 2FA app (Android). |
 | **[2FAS](https://2fas.com)** | Simple open-source 2FA app (iOS/Android). |
-| **[YubiKey](https://www.yubico.com)** | Physical security key, phishing-proof 2FA. |
+| **[YubiKey](https://www.yubico.com)** | FIDO2 sign-in resists phishing. Review backup sign-in and recovery options too. |
 
 <div align="right"><sub><a href="#privacy-top">↑ back to top</a></sub></div>
 
