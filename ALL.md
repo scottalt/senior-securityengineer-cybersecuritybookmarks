@@ -4,9 +4,8 @@
 [Home](README.md) · [Download browser bookmarks](https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/raw/refs/heads/main/downloads/all.html) · [RSS feeds](feeds.opml)
 
 Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
-Some tools stay in their original guides. Their names are searchable here and the browser import keeps a guide link in their place.
-
-Keep confidential files and private links out of public scanners. Only test systems you own or have permission to assess.
+> **Before you use these tools**
+> Some of these tools can cause real damage. Only test systems you own or have explicit permission to test. Stay within the agreed scope. Keep private files, internal URLs and password reset links out of public scanners. A bookmark is not an endorsement or a guarantee of safety.
 
 [AI & Vibe Coding Security](#guide-ai) · [How Hackers Actually Get In](#guide-attack) · [Career Development & Community](#guide-careers) · [Cloud & Identity Security](#guide-cloud) · [Detection Engineering & SOC](#guide-detection) · [Security Engineering Standards & Frameworks](#guide-frameworks) · [Study Real Attacks](#guide-learn) · [Mobile Security Apps](#guide-mobile) · [Get Dangerously Informed](#guide-news) · [The OSINT Arsenal](#guide-osint) · [Practice Hacking (Legally)](#guide-practice) · [Disappear From the Internet](#guide-privacy) · [Cybersecurity Projects to Build](#guide-projects) · [Incident Response & Recovery](#guide-response) · [Cybersecurity Resume Templates](#guide-resume) · [Free Windows Tools (IT & Security)](#guide-windows) · [Scott’s picks and original tables](#guide-readme)
 
@@ -43,6 +42,7 @@ Keep confidential files and private links out of public scanners. Only test syst
 - [Have I Been Pwned](https://haveibeenpwned.com)
 - [Pwned Passwords](https://haveibeenpwned.com/Passwords)
 - [Mozilla Monitor](https://monitor.mozilla.org)
+- [DeHashed](https://dehashed.com)
 - [urlscan submission visibility](https://docs.urlscan.io/pages/visibility)
 - [VirusTotal](https://www.virustotal.com)
 - [urlscan.io](https://urlscan.io)
@@ -51,6 +51,7 @@ Keep confidential files and private links out of public scanners. Only test syst
 - [ANY.RUN](https://app.any.run)
 - [Hybrid Analysis](https://www.hybrid-analysis.com)
 - [CanIPhish](https://caniphish.com)
+- [Gophish](https://getgophish.com)
 - [KnowBe4 Free Test](https://www.knowbe4.com/free-phishing-security-test)
 - [SANS OUCH!](https://www.sans.org/newsletters/ouch/)
 - [Social-Engineer.org](https://www.social-engineer.org)
@@ -63,8 +64,6 @@ Keep confidential files and private links out of public scanners. Only test syst
 - [EFF Surveillance Self-Defense](https://ssd.eff.org)
 - [Stay Safe Online](https://staysafeonline.org)
 - [r/Scams](https://www.reddit.com/r/Scams)
-
-**In the original guide** · DeHashed · Gophish
 
 <a id="guide-careers"></a>
 
@@ -135,11 +134,10 @@ Keep confidential files and private links out of public scanners. Only test syst
 
 - [The DFIR Report / DFIR Report](https://thedfirreport.com)
 - [Malware-Traffic-Analysis.net](https://www.malware-traffic-analysis.net)
+- [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team)
 - [Microsoft Threat Intelligence / Microsoft](https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/)
 - [Unit 42](https://unit42.paloaltonetworks.com)
 - [MITRE ATT&CK](https://attack.mitre.org)
-
-**In the original guide** · Atomic Red Team
 
 <a id="guide-mobile"></a>
 
@@ -147,11 +145,21 @@ Keep confidential files and private links out of public scanners. Only test syst
 
 [Read the guide](MOBILE.md) · [Back to top](#all-bookmarks)
 
+- [Termux](https://termux.dev/)
+- [Kali NetHunter](https://www.kali.org/get-kali/#kali-mobile)
+- [UserLAnd](https://f-droid.org/packages/tech.ula/)
+- [ConnectBot](https://connectbot.org/)
+- [YouTube walkthrough](https://www.youtube.com/watch?v=Lqu-G7sqClA)
+- [Fing](https://www.fing.com/)
+- [Network Analyzer](https://techet.net/netanalyzer/)
+- [PortDroid](https://sec.stealthcopter.com/portdroid/)
+- [WiFiman](https://ui.com/download/app/wifiman)
+- [WiFi Analyzer](https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer)
+- [PCAPdroid](https://github.com/emanuele-f/PCAPdroid)
+- [Reqable](https://reqable.com/)
 - [Rethink DNS + Firewall](https://github.com/celzero/rethink-app)
 - [WireGuard](https://www.wireguard.com/)
 - [Aegis Authenticator](https://getaegis.app/)
-
-**In the original guide** · Termux · Kali NetHunter · UserLAnd · ConnectBot · YouTube walkthrough · Fing · Network Analyzer · PortDroid · WiFiman · WiFi Analyzer · PCAPdroid · Reqable
 
 <a id="guide-news"></a>
 
@@ -210,17 +218,53 @@ Keep confidential files and private links out of public scanners. Only test syst
 
 [Read the guide](OSINT.md) · [Back to top](#all-bookmarks)
 
+- [OSINT Framework](https://osintframework.com)
+- [IntelTechniques](https://inteltechniques.com)
+- [SpiderFoot](https://github.com/smicallef/spiderfoot)
+- [Maltego](https://www.maltego.com)
+- [Recon-ng](https://github.com/lanmaster53/recon-ng)
+- [Synapsint](https://synapsint.com)
+- [OSINT.sh](https://osint.sh)
+- [Shodan](https://www.shodan.io)
+- [Censys](https://search.censys.io)
+- [crt.sh](https://crt.sh)
+- [DNSdumpster](https://dnsdumpster.com)
+- [ViewDNS.info](https://viewdns.info)
+- [SecurityTrails](https://securitytrails.com)
+- [theHarvester](https://github.com/laramies/theHarvester)
+- [Wappalyzer](https://www.wappalyzer.com)
+- [Wayback Machine](https://archive.org/web)
+- [Hunter](https://hunter.io)
+- [Have I Been Pwned](https://haveibeenpwned.com)
+- [DeHashed](https://dehashed.com)
+- [Intelligence X / Phonebook.cz](https://phonebook.cz)
+- [Holehe](https://github.com/megadose/holehe)
+- [WhatsMyName](https://whatsmyname.app)
+- [Sherlock](https://github.com/sherlock-project/sherlock)
+- [Maigret](https://github.com/soxoj/maigret)
+- [Instant Username Search](https://instantusername.com)
+- [Social Catfish](https://socialcatfish.com)
+- [Spokeo](https://www.spokeo.com)
+- [That'sThem](https://thatsthem.com)
+- [FamilyTreeNow](https://www.familytreenow.com)
+- [Search People Free](https://www.searchpeoplefree.com)
 - [Yandex Images](https://yandex.com/images)
 - [PimEyes](https://pimeyes.com)
 - [FaceCheck.id](https://facecheck.id)
 - [TinEye](https://tineye.com)
 - [ExifTool](https://exiftool.org)
+- [PhoneInfoga](https://github.com/sundowndev/phoneinfoga)
+- [Truecaller](https://www.truecaller.com)
 - [Google Earth Pro](https://earth.google.com)
 - [Snap Map](https://map.snapchat.com)
 - [Mapillary](https://www.mapillary.com)
 - [WiGLE](https://wigle.net)
-
-**In the original guide** · OSINT Framework · IntelTechniques · SpiderFoot · Maltego · Recon-ng · Synapsint · OSINT.sh · Shodan · Censys · crt.sh · DNSdumpster · ViewDNS.info · SecurityTrails · theHarvester · Wappalyzer · Wayback Machine · Hunter · Have I Been Pwned · DeHashed · Intelligence X / Phonebook.cz · Holehe · WhatsMyName · Sherlock · Maigret · Instant Username Search · Social Catfish · Spokeo · That'sThem · FamilyTreeNow · Search People Free · PhoneInfoga · Truecaller · urlscan submission visibility · VirusTotal · URLScan.io · Google Hacking DB · awesome-shodan-queries · Threat Intelligence Platform
+- [urlscan submission visibility](https://docs.urlscan.io/pages/visibility)
+- [VirusTotal](https://www.virustotal.com)
+- [URLScan.io](https://urlscan.io)
+- [Google Hacking DB](https://www.exploit-db.com/google-hacking-database)
+- [awesome-shodan-queries](https://github.com/jakejarvis/awesome-shodan-queries)
+- [Threat Intelligence Platform](https://threatintelligenceplatform.com)
 
 <a id="guide-practice"></a>
 
@@ -338,6 +382,7 @@ Keep confidential files and private links out of public scanners. Only test syst
 - [Sysinternals Suite](https://learn.microsoft.com/en-us/sysinternals/)
 - [Microsoft PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/)
 - [Everything (voidtools)](https://www.voidtools.com/)
+- [Angry IP Scanner](https://angryip.org/)
 - [Wireshark](https://www.wireshark.org/)
 - [PuTTY](https://www.putty.org/)
 - [Rufus](https://rufus.ie/)
@@ -347,8 +392,6 @@ Keep confidential files and private links out of public scanners. Only test syst
 - [Notepad++](https://notepad-plus-plus.org/)
 - [Chocolatey](https://chocolatey.org/)
 - [CyberChef](https://gchq.github.io/CyberChef/)
-
-**In the original guide** · Angry IP Scanner
 
 <a id="guide-readme"></a>
 
@@ -362,11 +405,34 @@ Keep confidential files and private links out of public scanners. Only test syst
 - [Darknet Diaries](https://darknetdiaries.com)
 - [Risky Business](https://risky.biz)
 - [urlscan submission visibility](https://docs.urlscan.io/pages/visibility)
+- [Shodan](https://www.shodan.io)
+- [Censys](https://search.censys.io)
+- [crt.sh](https://crt.sh)
+- [DNSdumpster](https://dnsdumpster.com)
+- [ViewDNS.info](https://viewdns.info)
+- [theHarvester](https://github.com/laramies/theHarvester)
+- [OSINT Framework](https://osintframework.com)
+- [Hunter](https://hunter.io)
+- [Wappalyzer](https://www.wappalyzer.com)
+- [Wayback Machine](https://archive.org/web)
+- [Google Hacking DB](https://www.exploit-db.com/google-hacking-database)
+- [awesome-shodan-queries](https://github.com/jakejarvis/awesome-shodan-queries)
+- [HackTricks](https://book.hacktricks.xyz)
+- [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings)
+- [SecLists](https://github.com/danielmiessler/SecLists)
+- [GTFOBins](https://gtfobins.github.io)
+- [LOLBAS](https://lolbas-project.github.io)
+- [Exploit-DB](https://www.exploit-db.com)
+- [Rapid7 Vuln & Exploit DB](https://www.rapid7.com/db)
+- [AMSI.fail](https://amsi.fail)
+- [winPEAS (PEASS-ng)](https://github.com/carlospolop/PEASS-ng/tree/master/winPEAS)
+- [PrivescCheck](https://github.com/itm4n/PrivescCheck)
+- [Priv2Admin](https://github.com/gtworek/Priv2Admin)
+- [wesng](https://github.com/bitsadmin/wesng)
 - [VirusTotal](https://www.virustotal.com)
 - [ANY.RUN](https://app.any.run)
 - [Hybrid Analysis](https://www.hybrid-analysis.com)
 - [Talos File Reputation](https://talosintelligence.com/talos_file_reputation)
+- [CrackStation](https://crackstation.net)
 - [Compiler Explorer](https://godbolt.org)
 - [infosec.exchange](https://infosec.exchange)
-
-**In the original guide** · Shodan · Censys · crt.sh · DNSdumpster · ViewDNS.info · theHarvester · OSINT Framework · Hunter · Wappalyzer · Wayback Machine · Google Hacking DB · awesome-shodan-queries · HackTricks · PayloadsAllTheThings · SecLists · GTFOBins · LOLBAS · Exploit-DB · Rapid7 Vuln & Exploit DB · AMSI.fail · winPEAS (PEASS-ng) · PrivescCheck · Priv2Admin · wesng · CrackStation

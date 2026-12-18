@@ -6,6 +6,9 @@ I’m [Scott Altiparmak](https://scottaltiparmak.com), a senior information secu
 
 **[📚 I just want to see all bookmarks](ALL.md)** · **[⬇️ Download all bookmarks](https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/raw/refs/heads/main/downloads/all.html)** · **[🎯 Find what I need](#find-what-you-need)**
 
+> **Before you use these tools**
+> Some of these tools can cause real damage. Only test systems you own or have explicit permission to test. Stay within the agreed scope. Keep private files, internal URLs and password reset links out of public scanners. A bookmark is not an endorsement or a guarantee of safety.
+
 ## Find what you need
 
 | I want to… | Where I’d look |
@@ -20,7 +23,7 @@ I’m [Scott Altiparmak](https://scottaltiparmak.com), a senior information secu
 
 ## Download the bookmarks
 
-[Download the full collection](downloads/all.html) or pick a smaller set below. The full import saves each destination once. Some specialist tools stay together in their original guide, linked from the folder. Each one imports into its own folder so you can keep the ones you like and remove the rest.
+[Download the full collection](downloads/all.html) or pick a smaller set below. The full import saves each destination once. If a link appears in multiple guides, the import keeps it in the first folder where it appears.
 
 | Collection | What's inside |
 | --- | --- |
