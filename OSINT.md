@@ -36,11 +36,11 @@ Map what a target owns and exposes.
 | Tool | What it does |
 | --- | --- |
 | **[Shodan](https://www.shodan.io)** | Search engine for internet-connected devices. |
-| **[Censys](https://search.censys.io)** | Attack-surface search across hosts and certs. |
+| **[Censys legacy search notice](https://censys.com/blog/legacy-search-deprecation/)** | The vendor explains the retirement of its old search service. |
 | **[crt.sh](https://crt.sh)** | Certificate transparency search for subdomains. |
 | **[DNSdumpster](https://dnsdumpster.com)** | Free DNS recon and subdomain mapping. |
 | **[ViewDNS.info](https://viewdns.info)** | DNS, WHOIS, and reverse-IP lookups in one place. |
-| **[SecurityTrails](https://securitytrails.com)** | Historical DNS and IP records. `new` |
+| **[SecurityTrails](https://securitytrails.com)** | Historical DNS and IP records. Automated access may be restricted. |
 | **[theHarvester](https://github.com/laramies/theHarvester)** | Emails, subdomains, and names from public sources. |
 | **[Wappalyzer](https://www.wappalyzer.com)** | Fingerprint the tech stack behind a website. |
 | **[Wayback Machine](https://archive.org/web)** | Historical snapshots of pages and deleted content. |
@@ -67,7 +67,7 @@ One handle, every platform.
 
 | Tool | What it does |
 | --- | --- |
-| **[WhatsMyName](https://whatsmyname.app)** | Enumerate a username across hundreds of sites. `new` |
+| **[WhatsMyName project archive](https://github.com/WebBreacher/WhatsMyName/blob/main/README.md#the-project-has-closed)** | The maintainers closed the original project. This is their archive. |
 | **[Sherlock](https://github.com/sherlock-project/sherlock)** | Hunt usernames across social networks. `new` |
 | **[Maigret](https://github.com/soxoj/maigret)** | Profile a username and pull page details. `new` |
 | **[Instant Username Search](https://instantusername.com)** | Fast availability check across platforms. |
@@ -83,7 +83,7 @@ Public records and identity aggregation.
 | **[Social Catfish](https://socialcatfish.com)** | Verify identities and reverse-search profiles. |
 | **[Spokeo](https://www.spokeo.com)** | People search across public records and social. `new` |
 | **[That'sThem](https://thatsthem.com)** | Free reverse lookups by name, email, phone, IP. `new` |
-| **[FamilyTreeNow](https://www.familytreenow.com)** | Free genealogy and public-records search. |
+| **[FamilyTreeNow](https://www.familytreenow.com)** | Genealogy and public records. The site may require a human verification step. |
 | **[Search People Free](https://www.searchpeoplefree.com)** | Free people and contact lookups. |
 
 <div align="right"><sub><a href="#osint-top">↑ back to top</a></sub></div>

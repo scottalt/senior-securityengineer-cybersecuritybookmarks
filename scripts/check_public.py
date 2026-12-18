@@ -25,10 +25,11 @@ def check(url, feed=False, get=False, depth=0):
     path = quote(p.path or "/", safe="/%:@!$&'()*+,;=-._~")
     if p.query:
         path += "?" + quote(p.query, safe="=&%+/?;:,")
-    conn = HTTPSConnection(p.hostname, timeout=7)
+    conn = HTTPSConnection(p.hostname, timeout=15)
     try:
         conn.request("GET" if feed or get else "HEAD", path, headers={
-            "User-Agent": "BookmarkMaintenance/1.0", "Accept-Encoding": "identity"})
+            "User-Agent": "BookmarkMaintenance/1.0", "Accept-Encoding": "identity",
+            "Accept": "application/rss+xml,application/atom+xml,application/xml,*/*" if feed else "text/html,*/*"})
         with conn.getresponse() as response:
             status = response.status
             if status in (403, 404, 405, 410) and not (feed or get):
@@ -45,12 +46,14 @@ def check(url, feed=False, get=False, depth=0):
                     kind = final
                 return kind, f"{status} to {target.hostname}, {note}"
             if status in (404, 410):
+                if b"abusive automated request" in response.read(4096).lower():
+                    return "unconfirmed", f"{status} automation blocked"
                 return "possibly missing", str(status)
             if not 200 <= status < 300:
                 return "unconfirmed", str(status)
             if feed:
-                data = response.read(4_000_001)
-                if len(data) > 4_000_000 or b"<!DOCTYPE" in data.upper():
+                data = response.read(16_000_001)
+                if len(data) > 16_000_000 or b"<!DOCTYPE" in data.upper():
                     return "review", "large feed or doctype"
                 root = ET.fromstring(data)
                 if root.tag.split("}")[-1] not in ("rss", "feed", "RDF"):
@@ -85,7 +88,7 @@ def record(path):
         else:
             states = Counter(results[url] for url, _ in entries)
             moved = states["redirect"] + states["domain change"]
-            summary = f"{states['ok']} direct, {moved} redirected, {len(entries)-states['ok']-moved} to review"
+            summary = f"{states['ok']} direct, {moved} redirected, {len(entries)-states['ok']-moved} inconclusive automated checks"
         checks[key] = {"hash": api["fingerprint"](key), "date": report["utc"][:10], "summary": summary}
     (ROOT / "reviews.json").write_bytes((json.dumps(checks, indent=2) + "\n").encode())
 

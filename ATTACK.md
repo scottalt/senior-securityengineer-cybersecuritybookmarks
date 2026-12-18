@@ -21,7 +21,7 @@ The number one way in. A convincing email and a fake login page, one click, and 
 | **[PhishTank](https://phishtank.org)** | Community database of known phishing URLs. |
 | **[OpenPhish](https://openphish.com)** | Live feed of phishing sites active right now. |
 | **[APWG Report Phishing](https://apwg.org/reportphishing/)** | Send phishing to the Anti-Phishing Working Group. |
-| **[Report to CISA](https://www.cisa.gov/report)** | Official US channel to report phishing and incidents. |
+| **[Report to CISA](https://myservices.cisa.gov/irf)** | Official US channel to report phishing and incidents. |
 
 <div align="right"><sub><a href="#attack-top">↑ back to top</a></sub></div>
 
@@ -101,7 +101,7 @@ The short list that stops the large majority of these attacks. Do these and you 
 
 | Tool | What it does |
 | --- | --- |
-| **[CISA Secure Our World](https://www.cisa.gov/secure-our-world)** | Simple official guidance on the basics that matter. |
+| **[CISA Cybersecurity Awareness Month](https://www.cisa.gov/cybersecurity-awareness-month)** | Simple official guidance on the basics that matter. |
 | **[EFF Surveillance Self-Defense](https://ssd.eff.org)** | Plain-English guides to protecting yourself. |
 | **[Stay Safe Online](https://staysafeonline.org)** | Consumer-friendly security fundamentals. |
 | **[r/Scams](https://www.reddit.com/r/Scams)** | Real, current scams as they are happening. |

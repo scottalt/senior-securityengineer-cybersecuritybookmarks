@@ -211,7 +211,7 @@
   },
   {
     "title": "Report to CISA",
-    "url": "https://www.cisa.gov/report",
+    "url": "https://myservices.cisa.gov/irf",
     "category": "How Hackers Actually Get In",
     "description": "Official US channel to report phishing and incidents.",
     "level": "Beginner",
@@ -470,8 +470,8 @@
     "pick": false
   },
   {
-    "title": "CISA Secure Our World",
-    "url": "https://www.cisa.gov/secure-our-world",
+    "title": "CISA Cybersecurity Awareness Month",
+    "url": "https://www.cisa.gov/cybersecurity-awareness-month",
     "category": "How Hackers Actually Get In",
     "description": "Simple official guidance on the basics that matter.",
     "level": "Beginner",
@@ -1271,7 +1271,7 @@
   },
   {
     "title": "WiFiman",
-    "url": "https://ui.com/download/app/wifiman",
+    "url": "https://play.google.com/store/apps/details?id=com.ubnt.usurvey",
     "category": "Mobile Security Apps",
     "description": "Wi-Fi and network analysis.",
     "level": "Intermediate",
@@ -1423,7 +1423,7 @@
     "title": "IT Security Guru",
     "url": "https://www.itsecurityguru.org",
     "category": "Get Dangerously Informed",
-    "description": "Quick daily industry roundups.",
+    "description": "Daily industry roundups. The publisher’s RSS feed may block automated readers. Use the website if the import fails.",
     "level": "Beginner",
     "cost": "Check access",
     "platform": "Web",
@@ -1541,7 +1541,7 @@
   },
   {
     "title": "CISA Alerts",
-    "url": "https://www.cisa.gov/news-events/alerts",
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A93",
     "category": "Get Dangerously Informed",
     "description": "Time-sensitive US government alerts.",
     "level": "Beginner",
@@ -1870,10 +1870,10 @@
     "pick": false
   },
   {
-    "title": "Censys",
-    "url": "https://search.censys.io",
+    "title": "Censys legacy search notice",
+    "url": "https://censys.com/blog/legacy-search-deprecation/",
     "category": "The OSINT Arsenal",
-    "description": "Attack-surface search across hosts and certs.",
+    "description": "The vendor explains the retirement of its old search service.",
     "level": "Intermediate",
     "cost": "Check access",
     "platform": "Web",
@@ -1913,7 +1913,7 @@
     "title": "SecurityTrails",
     "url": "https://securitytrails.com",
     "category": "The OSINT Arsenal",
-    "description": "Historical DNS and IP records. new",
+    "description": "Historical DNS and IP records. Automated access may be restricted.",
     "level": "Intermediate",
     "cost": "Check access",
     "platform": "Web",
@@ -1980,10 +1980,10 @@
     "pick": false
   },
   {
-    "title": "WhatsMyName",
-    "url": "https://whatsmyname.app",
+    "title": "WhatsMyName project archive",
+    "url": "https://github.com/WebBreacher/WhatsMyName/blob/main/README.md#the-project-has-closed",
     "category": "The OSINT Arsenal",
-    "description": "Enumerate a username across hundreds of sites. new",
+    "description": "The maintainers closed the original project. This is their archive.",
     "level": "Intermediate",
     "cost": "Check access",
     "platform": "Web",
@@ -2053,7 +2053,7 @@
     "title": "FamilyTreeNow",
     "url": "https://www.familytreenow.com",
     "category": "The OSINT Arsenal",
-    "description": "Free genealogy and public-records search.",
+    "description": "Genealogy and public records. The site may require a human verification step.",
     "level": "Intermediate",
     "cost": "Check access",
     "platform": "Web",

@@ -49,7 +49,7 @@ See exactly what's on the network and where the gaps are.
 | **[Fing](https://www.fing.com/)** | Network discovery and device scanning. |
 | **[Network Analyzer](https://techet.net/netanalyzer/)** | Scan networks, ports, DNS, and routes. |
 | **[PortDroid](https://sec.stealthcopter.com/portdroid/)** | Port scanning and network utilities. |
-| **[WiFiman](https://ui.com/download/app/wifiman)** | Wi-Fi and network analysis. |
+| **[WiFiman](https://play.google.com/store/apps/details?id=com.ubnt.usurvey)** | Wi-Fi and network analysis. |
 | **[WiFi Analyzer](https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer)** | Check channels, signal, and congestion. |
 
 <div align="right"><sub><a href="#mobile-top">↑ back to top</a></sub></div>

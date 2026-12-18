@@ -15,7 +15,7 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](AI.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 8 direct, 4 redirected, 0 to review
+Last link check 2026-12-18 · 8 direct, 4 redirected, 0 inconclusive automated checks
 
 - [GitHub Copilot suggestions](https://docs.github.com/en/copilot/responsible-use/inline-suggestions) · Scott’s pick · Intermediate · Free reading · GitHub
 - [GitHub push protection](https://docs.github.com/en/code-security/secret-scanning/introduction/about-push-protection) · Intermediate · Free reading · GitHub
@@ -36,7 +36,7 @@ Last link check 2026-12-18 · 8 direct, 4 redirected, 0 to review
 
 [Read the guide](ARCHITECTURE.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 4 direct, 1 redirected, 0 to review
+Last link check 2026-12-18 · 4 direct, 1 redirected, 0 inconclusive automated checks
 
 - [C4 system context diagram](https://c4model.com/diagrams/system-context) · Advanced · Free reading · Web
 - [OWASP threat modeling](https://community.owasp.org/Threat_Modeling) · Advanced · Free reading · Web
@@ -50,13 +50,13 @@ Last link check 2026-12-18 · 4 direct, 1 redirected, 0 to review
 
 [Read the guide](ATTACK.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 22 direct, 9 redirected, 3 to review
+Last link check 2026-12-18 · 23 direct, 9 redirected, 2 inconclusive automated checks
 
 - [Google Phishing Quiz](https://phishingquiz.withgoogle.com) · Beginner · Free reading · Web
 - [PhishTank](https://phishtank.org) · Beginner · Check access · Web
 - [OpenPhish](https://openphish.com) · Beginner · Check access · Web
 - [APWG Report Phishing](https://apwg.org/reportphishing/) · Beginner · Free reading · Web
-- [Report to CISA](https://www.cisa.gov/report) · Beginner · Free reading · Web
+- [Report to CISA](https://myservices.cisa.gov/irf) · Beginner · Free reading · Web
 - [FTC Report Fraud](https://reportfraud.ftc.gov) · Beginner · Free reading · Web
 - [FCC Complaints](https://consumercomplaints.fcc.gov) · Beginner · Free reading · Web
 - [Nomorobo](https://www.nomorobo.com) · Beginner · Check access · Web
@@ -82,7 +82,7 @@ Last link check 2026-12-18 · 22 direct, 9 redirected, 3 to review
 - [Aegis Authenticator](https://getaegis.app) · Beginner · Open source · Web
 - [YubiKey](https://www.yubico.com) · Beginner · Paid · Web
 - [Google Security Checkup](https://myaccount.google.com/security-checkup) · Beginner · Check access · Web
-- [CISA Secure Our World](https://www.cisa.gov/secure-our-world) · Beginner · Free reading · Web
+- [CISA Cybersecurity Awareness Month](https://www.cisa.gov/cybersecurity-awareness-month) · Beginner · Free reading · Web
 - [EFF Surveillance Self-Defense](https://ssd.eff.org) · Beginner · Check access · Web
 - [Stay Safe Online](https://staysafeonline.org) · Beginner · Check access · Web
 - [r/Scams](https://www.reddit.com/r/Scams) · Beginner · Check access · Web
@@ -93,7 +93,7 @@ Last link check 2026-12-18 · 22 direct, 9 redirected, 3 to review
 
 [Read the guide](CAREERS.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 11 direct, 1 redirected, 1 to review
+Last link check 2026-12-18 · 12 direct, 1 redirected, 0 inconclusive automated checks
 
 - [ISC2 chapters](https://www.isc2.org/chapters) · Beginner · Check access · Web
 - [ISACA chapters](https://www.isaca.org/membership/local-chapters) · Beginner · Check access · Web
@@ -115,7 +115,7 @@ Last link check 2026-12-18 · 11 direct, 1 redirected, 1 to review
 
 [Read the guide](CLOUD.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 6 direct, 2 redirected, 0 to review
+Last link check 2026-12-18 · 6 direct, 2 redirected, 0 inconclusive automated checks
 
 - [Microsoft Entra roles](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/best-practices) · Scott’s pick · Intermediate · Free reading · Microsoft
 - [AWS IAM best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) · Scott’s pick · Intermediate · Free reading · AWS
@@ -132,7 +132,7 @@ Last link check 2026-12-18 · 6 direct, 2 redirected, 0 to review
 
 [Read the guide](DETECTION.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 12 direct, 1 redirected, 0 to review
+Last link check 2026-12-18 · 12 direct, 1 redirected, 0 inconclusive automated checks
 
 - [OWASP Logging Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) · Intermediate · Free reading · Web
 - [Microsoft Sentinel fundamentals](https://learn.microsoft.com/en-us/training/modules/describe-security-capabilities-of-azure-sentinel/) · Scott’s pick · Intermediate · Free reading · Web
@@ -154,7 +154,7 @@ Last link check 2026-12-18 · 12 direct, 1 redirected, 0 to review
 
 [Read the guide](EMAIL.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 4 direct, 1 redirected, 0 to review
+Last link check 2026-12-18 · 4 direct, 1 redirected, 0 inconclusive automated checks
 
 - [Gmail authentication checks](https://support.google.com/mail/answer/180707?hl=en) · Beginner · Free reading · Web
 - [Microsoft 365 email authentication](https://learn.microsoft.com/en-us/defender-office-365/email-authentication-about) · Beginner · Free reading · Microsoft
@@ -168,7 +168,7 @@ Last link check 2026-12-18 · 4 direct, 1 redirected, 0 to review
 
 [Read the guide](FRAMEWORKS.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 7 direct, 1 redirected, 0 to review
+Last link check 2026-12-18 · 7 direct, 1 redirected, 0 inconclusive automated checks
 
 - [CIS Controls IG1](https://www.cisecurity.org/controls/implementation-groups/ig1) · Scott’s pick · Intermediate · Free reading · Web
 - [NIST CSF profiles](https://www.nist.gov/cyberframework/profiles) · Scott’s pick · Intermediate · Free reading · Web
@@ -185,7 +185,7 @@ Last link check 2026-12-18 · 7 direct, 1 redirected, 0 to review
 
 [Read the guide](FUNDAMENTALS.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 5 direct, 0 redirected, 0 to review
+Last link check 2026-12-18 · 4 direct, 0 redirected, 1 inconclusive automated checks
 
 - [MDN on how the web works](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works) · Beginner · Free reading · Web
 - [Cloudflare’s DNS introduction](https://www.cloudflare.com/learning/dns/what-is-dns/) · Beginner · Free reading · Web
@@ -199,7 +199,7 @@ Last link check 2026-12-18 · 5 direct, 0 redirected, 0 to review
 
 [Read the guide](IDENTITY.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 5 direct, 0 redirected, 0 to review
+Last link check 2026-12-18 · 5 direct, 0 redirected, 0 inconclusive automated checks
 
 - [Microsoft Entra lifecycle workflows](https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows) · Intermediate · Free reading · Microsoft
 - [Microsoft Entra access reviews](https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview) · Intermediate · Free reading · Microsoft
@@ -213,7 +213,7 @@ Last link check 2026-12-18 · 5 direct, 0 redirected, 0 to review
 
 [Read the guide](LEARN.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 6 direct, 0 redirected, 0 to review
+Last link check 2026-12-18 · 6 direct, 0 redirected, 0 inconclusive automated checks
 
 - [The DFIR Report / DFIR Report](https://thedfirreport.com) · Intermediate · Free reading · Web
 - [Malware-Traffic-Analysis.net](https://www.malware-traffic-analysis.net) · Intermediate · Check access · Web
@@ -228,7 +228,7 @@ Last link check 2026-12-18 · 6 direct, 0 redirected, 0 to review
 
 [Read the guide](MOBILE.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 19 direct, 0 redirected, 1 to review
+Last link check 2026-12-18 · 20 direct, 0 redirected, 0 inconclusive automated checks
 
 - [Apple Find My setup](https://support.apple.com/en-us/102648) · Intermediate · Free reading · iOS
 - [Lost iPhone or iPad](https://support.apple.com/en-us/101593) · Intermediate · Free reading · iOS
@@ -243,7 +243,7 @@ Last link check 2026-12-18 · 19 direct, 0 redirected, 1 to review
 - [Fing](https://www.fing.com/) · Intermediate · Check access · Android
 - [Network Analyzer](https://techet.net/netanalyzer/) · Intermediate · Check access · Android
 - [PortDroid](https://sec.stealthcopter.com/portdroid/) · Intermediate · Check access · Android
-- [WiFiman](https://ui.com/download/app/wifiman) · Intermediate · Check access · Android
+- [WiFiman](https://play.google.com/store/apps/details?id=com.ubnt.usurvey) · Intermediate · Check access · Android
 - [WiFi Analyzer](https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer) · Intermediate · Check access · Android
 - [PCAPdroid](https://github.com/emanuele-f/PCAPdroid) · Intermediate · Check access · Android
 - [Reqable](https://reqable.com/) · Intermediate · Check access · Android
@@ -257,7 +257,7 @@ Last link check 2026-12-18 · 19 direct, 0 redirected, 1 to review
 
 [Read the guide](NEWS.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 39 direct, 3 redirected, 5 to review
+Last link check 2026-12-18 · 39 direct, 3 redirected, 5 inconclusive automated checks
 
 - [Feedly](https://feedly.com) · Beginner · Freemium · Web
 - [feedly.com/i/cortex](https://feedly.com/i/cortex) · Beginner · Check access · Web
@@ -279,7 +279,7 @@ Last link check 2026-12-18 · 39 direct, 3 redirected, 5 to review
 - [Tenable Blog](https://www.tenable.com/blog) · Beginner · Check access · Web
 - [Darknet](https://www.darknet.org.uk) · Beginner · Check access · Web
 - [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories) · Beginner · Free reading · Web
-- [CISA Alerts](https://www.cisa.gov/news-events/alerts) · Beginner · Free reading · Web
+- [CISA Alerts](https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A93) · Beginner · Free reading · Web
 - [CISA Known Exploited Vulnerabilities / CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · Beginner · Free reading · Web
 - [CERT/CC Vulnerability Notes](https://www.kb.cert.org/vuls/) · Beginner · Free reading · Web
 - [SANS Internet Storm Center](https://isc.sans.edu) · Beginner · Free reading · Web
@@ -313,7 +313,7 @@ Last link check 2026-12-18 · 39 direct, 3 redirected, 5 to review
 
 [Read the guide](OSINT.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 38 direct, 5 redirected, 4 to review
+Last link check 2026-12-18 · 39 direct, 5 redirected, 3 inconclusive automated checks
 
 - [OSINT Framework](https://osintframework.com) · Intermediate · Check access · Web
 - [IntelTechniques](https://inteltechniques.com) · Intermediate · Check access · Web
@@ -323,7 +323,7 @@ Last link check 2026-12-18 · 38 direct, 5 redirected, 4 to review
 - [Synapsint](https://synapsint.com) · Intermediate · Check access · Web
 - [OSINT.sh](https://osint.sh) · Intermediate · Check access · Web
 - [Shodan](https://www.shodan.io) · Intermediate · Check access · Web
-- [Censys](https://search.censys.io) · Intermediate · Check access · Web
+- [Censys legacy search notice](https://censys.com/blog/legacy-search-deprecation/) · Intermediate · Check access · Web
 - [crt.sh](https://crt.sh) · Intermediate · Check access · Web
 - [DNSdumpster](https://dnsdumpster.com) · Intermediate · Check access · Web
 - [ViewDNS.info](https://viewdns.info) · Intermediate · Check access · Web
@@ -336,7 +336,7 @@ Last link check 2026-12-18 · 38 direct, 5 redirected, 4 to review
 - [DeHashed](https://dehashed.com) · Beginner · Check access · Web
 - [Intelligence X / Phonebook.cz](https://phonebook.cz) · Intermediate · Check access · Web
 - [Holehe](https://github.com/megadose/holehe) · Intermediate · Check access · Web
-- [WhatsMyName](https://whatsmyname.app) · Intermediate · Check access · Web
+- [WhatsMyName project archive](https://github.com/WebBreacher/WhatsMyName/blob/main/README.md#the-project-has-closed) · Intermediate · Check access · Web
 - [Sherlock](https://github.com/sherlock-project/sherlock) · Intermediate · Check access · Web
 - [Maigret](https://github.com/soxoj/maigret) · Intermediate · Check access · Web
 - [Instant Username Search](https://instantusername.com) · Intermediate · Check access · Web
@@ -369,7 +369,7 @@ Last link check 2026-12-18 · 38 direct, 5 redirected, 4 to review
 
 [Read the guide](PATCHING.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 5 direct, 0 redirected, 0 to review
+Last link check 2026-12-18 · 5 direct, 0 redirected, 0 inconclusive automated checks
 
 - [FIRST CVSS 4.0 user guide](https://www.first.org/cvss/v4.0/user-guide) · Intermediate · Free reading · Web
 - [FIRST EPSS](https://www.first.org/epss/) · Intermediate · Free reading · Web
@@ -383,7 +383,7 @@ Last link check 2026-12-18 · 5 direct, 0 redirected, 0 to review
 
 [Read the guide](PRACTICE.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 8 direct, 0 redirected, 0 to review
+Last link check 2026-12-18 · 8 direct, 0 redirected, 0 inconclusive automated checks
 
 - [TryHackMe](https://tryhackme.com) · Scott’s pick · Beginner · Freemium · Account required · Web
 - [Hack The Box](https://www.hackthebox.com) · Intermediate · Freemium · Web
@@ -400,7 +400,7 @@ Last link check 2026-12-18 · 8 direct, 0 redirected, 0 to review
 
 [Read the guide](PRIVACY.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 44 direct, 7 redirected, 2 to review
+Last link check 2026-12-18 · 44 direct, 7 redirected, 2 inconclusive automated checks
 
 - [Incogni](https://incogni.com) · Beginner · Paid · Web
 - [DeleteMe](https://joindeleteme.com) · Beginner · Paid · Web
@@ -462,7 +462,7 @@ Last link check 2026-12-18 · 44 direct, 7 redirected, 2 to review
 
 [Read the guide](PROJECTS.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 6 direct, 0 redirected, 0 to review
+Last link check 2026-12-18 · 6 direct, 0 redirected, 0 inconclusive automated checks
 
 - [Inventory a fictional business](https://csrc.nist.gov/pubs/sp/1300/final) · Intermediate · Free reading · Web
 - [Enterprise Zapp](https://github.com/scottalt/Enterprise-Zapp) · Intermediate · Check access · Web
@@ -477,7 +477,7 @@ Last link check 2026-12-18 · 6 direct, 0 redirected, 0 to review
 
 [Read the guide](RESPONSE.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 11 direct, 0 redirected, 1 to review
+Last link check 2026-12-18 · 11 direct, 0 redirected, 1 inconclusive automated checks
 
 - [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) · Scott’s pick · Intermediate · Free reading · Web
 - [FTC breach response guide](https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business) · Intermediate · Free reading · Web
@@ -498,7 +498,7 @@ Last link check 2026-12-18 · 11 direct, 0 redirected, 1 to review
 
 [Read the guide](RESUME.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 2 direct, 0 redirected, 0 to review
+Last link check 2026-12-18 · 2 direct, 0 redirected, 0 inconclusive automated checks
 
 - [scottaltiparmak.com/resume-templates](https://scottaltiparmak.com/resume-templates) · Beginner · Free · Web
 - [CyberSeek](https://www.cyberseek.org/pathway.html) · Beginner · Free reading · Web
@@ -509,7 +509,7 @@ Last link check 2026-12-18 · 2 direct, 0 redirected, 0 to review
 
 [Read the guide](SUPPLY.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 5 direct, 0 redirected, 0 to review
+Last link check 2026-12-18 · 5 direct, 0 redirected, 0 inconclusive automated checks
 
 - [GitHub Dependabot alerts](https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-alerts) · Intermediate · Free reading · GitHub
 - [OpenSSF Scorecard](https://openssf.org/projects/scorecard/) · Advanced · Free reading · Web
@@ -540,7 +540,7 @@ Last link check 2026-12-18 · 8 local files present
 
 [Read the guide](UNIX.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 4 direct, 1 redirected, 0 to review
+Last link check 2026-12-18 · 4 direct, 1 redirected, 0 inconclusive automated checks
 
 - [Ubuntu automatic updates](https://documentation.ubuntu.com/server/how-to/software/automatic-updates/) · Intermediate · Free reading · Linux
 - [systemd journal reference](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html) · Intermediate · Check access · Linux
@@ -554,7 +554,7 @@ Last link check 2026-12-18 · 4 direct, 1 redirected, 0 to review
 
 [Read the guide](WINDOWS.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 13 direct, 0 redirected, 0 to review
+Last link check 2026-12-18 · 13 direct, 0 redirected, 0 inconclusive automated checks
 
 - [Sysinternals Suite](https://learn.microsoft.com/en-us/sysinternals/) · Intermediate · Free · Windows
 - [Microsoft PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/) · Intermediate · Open source · Windows
@@ -576,7 +576,7 @@ Last link check 2026-12-18 · 13 direct, 0 redirected, 0 to review
 
 [Read the guide](README.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 28 direct, 7 redirected, 2 to review
+Last link check 2026-12-18 · 28 direct, 7 redirected, 2 inconclusive automated checks
 
 - [TryHackMe](https://tryhackme.com) · Scott’s pick · Beginner · Freemium · Account required · Web
 - [KC7 KQL 101 / KC7 log exercise](https://kc7cyber.com/module/kql-101-an-introduction-to-kusto-query-language) · Scott’s pick · Beginner · Free guest access · Web
@@ -585,7 +585,7 @@ Last link check 2026-12-18 · 28 direct, 7 redirected, 2 to review
 - [Risky Business](https://risky.biz) · Beginner · Free · Web
 - [urlscan submission visibility](https://docs.urlscan.io/pages/visibility) · Beginner · Check access · Web
 - [Shodan](https://www.shodan.io) · Intermediate · Check access · Web
-- [Censys](https://search.censys.io) · Intermediate · Check access · Web
+- [Censys legacy search notice](https://censys.com/blog/legacy-search-deprecation/) · Intermediate · Check access · Web
 - [crt.sh](https://crt.sh) · Intermediate · Check access · Web
 - [DNSdumpster](https://dnsdumpster.com) · Intermediate · Check access · Web
 - [ViewDNS.info](https://viewdns.info) · Intermediate · Check access · Web

@@ -80,7 +80,7 @@ Mapping attack surface, harvesting intel, and finding what's exposed before anyo
 | Resource | What it does |
 | --- | --- |
 | **[Shodan](https://www.shodan.io)** | Search engine for internet-connected devices and exposed services. |
-| **[Censys](https://search.censys.io)** | Attack-surface search across hosts, certs, and services. |
+| **[Censys legacy search notice](https://censys.com/blog/legacy-search-deprecation/)** | The vendor explains the retirement of its old search service. |
 | **[crt.sh](https://crt.sh)** | Certificate transparency search to uncover subdomains. |
 | **[DNSdumpster](https://dnsdumpster.com)** | Free DNS recon and subdomain mapping. |
 | **[ViewDNS.info](https://viewdns.info)** | Bundle of DNS, WHOIS, and reverse-IP lookup tools. |
@@ -159,7 +159,7 @@ Detonate, inspect, and verify the unknown.
 
 Open an issue or a pull request. Tell me who it helps, when you’d reach for it and whether it needs an account or costs money. Link to the original source. If you’re changing a news source, check [the feed list](feeds.opml) too.
 
-Run `python3 scripts/check_bookmarks.py` to check local links, duplicate entries within tables and the feed file. Edit the guides and run `python3 scripts/export_bookmarks.py` to refresh `ALL.md` and the browser imports. The [full index](ALL.md) shows the last link check per section. A successful request only means the server responded. Redirects, blocked requests and failures need review before anyone replaces a link.
+Run `python3 scripts/check_bookmarks.py` to check local links, duplicate entries within tables and the feed file. Edit the guides and run `python3 scripts/export_bookmarks.py` to refresh `ALL.md` and the browser imports. The [full index](ALL.md) shows the last link check per section. See the [December 18 link review](docs/link-review.md) for the follow-up on blocked requests and retired pages. A successful request only means the server responded. Redirects, blocked requests and failures need review before anyone replaces a link.
 
 Run `python3 scripts/check_public.py > health.json` to check public URLs and RSS or Atom feeds. Review the report, then run `python3 scripts/check_public.py --record health.json` and rebuild the exports. Only the per-section summaries in `reviews.json` belong in Git. A guide edit invalidates its previous check automatically.
 

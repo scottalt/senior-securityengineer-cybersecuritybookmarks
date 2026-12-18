@@ -35,7 +35,7 @@ Pick a news source, a research blog and an advisory source that covers software 
 | **[CyberScoop](https://cyberscoop.com)** | Policy, government, and industry cyber news. |
 | **[Dark Reading](https://www.darkreading.com)** | Technical news meets the enterprise side. |
 | **[Security Affairs](https://securityaffairs.com)** | High-volume coverage from Pierluigi Paganini. |
-| **[IT Security Guru](https://www.itsecurityguru.org)** | Quick daily industry roundups. |
+| **[IT Security Guru](https://www.itsecurityguru.org)** | Daily industry roundups. The publisher’s RSS feed may block automated readers. Use the website if the import fails. |
 | **[The CyberWire](https://thecyberwire.com)** | Tight daily brief of what happened and why. |
 | **[Krebs on Security](https://krebsonsecurity.com)** | Investigative stories nobody else breaks. |
 | **[Schneier on Security](https://www.schneier.com)** | Security, policy, and the bigger picture. |
@@ -61,7 +61,7 @@ Pick a news source, a research blog and an advisory source that covers software 
 | Feed | What it is |
 | --- | --- |
 | **[CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)** | Official US advisories and ICS alerts. |
-| **[CISA Alerts](https://www.cisa.gov/news-events/alerts)** | Time-sensitive US government alerts. |
+| **[CISA Alerts](https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A93)** | Time-sensitive US government alerts. |
 | **[CISA Known Exploited Vulnerabilities](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)** | Check whether a vulnerability is being exploited in the wild when deciding what to patch first. |
 | **[CERT/CC Vulnerability Notes](https://www.kb.cert.org/vuls/)** | Newly published, coordinated vuln disclosures. |
 | **[SANS Internet Storm Center](https://isc.sans.edu)** | Daily handler diaries on active threats. |

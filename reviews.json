@@ -2,107 +2,107 @@
   "AI": {
     "hash": "487716b04d58663914cca8b1afab80bf7afc60b57ef5dc4eebbe6a00347ecde3",
     "date": "2026-12-18",
-    "summary": "8 direct, 4 redirected, 0 to review"
+    "summary": "8 direct, 4 redirected, 0 inconclusive automated checks"
   },
   "ARCHITECTURE": {
     "hash": "b1906367c96c12f0176fe614f85d98e4077f1c399b29f72fa43f89797ad16a0e",
     "date": "2026-12-18",
-    "summary": "4 direct, 1 redirected, 0 to review"
+    "summary": "4 direct, 1 redirected, 0 inconclusive automated checks"
   },
   "ATTACK": {
-    "hash": "87f793a58d8a9af99db3e2bf6793d972a06d739c64cbdc05ea223a72e9ab0f89",
+    "hash": "a242ad59d26053e5761dead911c2e46665a6833b16726658f0f19157b45c4e8f",
     "date": "2026-12-18",
-    "summary": "22 direct, 9 redirected, 3 to review"
+    "summary": "23 direct, 9 redirected, 2 inconclusive automated checks"
   },
   "CAREERS": {
     "hash": "7e5760fef435fbdd258cef2dcba3d7ffe8a13cdeb882832c958693e5e867f9f5",
     "date": "2026-12-18",
-    "summary": "11 direct, 1 redirected, 1 to review"
+    "summary": "12 direct, 1 redirected, 0 inconclusive automated checks"
   },
   "CLOUD": {
     "hash": "99e9a2a2cf4a88a2a7d42504c62662ce43bb8afe807948b9945f15711ce47c0a",
     "date": "2026-12-18",
-    "summary": "6 direct, 2 redirected, 0 to review"
+    "summary": "6 direct, 2 redirected, 0 inconclusive automated checks"
   },
   "DETECTION": {
     "hash": "543cf454fc01869bdff5e40e4cd12312ff085064ee2d570d903f96de69200069",
     "date": "2026-12-18",
-    "summary": "12 direct, 1 redirected, 0 to review"
+    "summary": "12 direct, 1 redirected, 0 inconclusive automated checks"
   },
   "EMAIL": {
     "hash": "7a8b9fe28daa735d88e44ddade46bd4bae28a9999bfce2159ab017f65d2d03e1",
     "date": "2026-12-18",
-    "summary": "4 direct, 1 redirected, 0 to review"
+    "summary": "4 direct, 1 redirected, 0 inconclusive automated checks"
   },
   "FRAMEWORKS": {
     "hash": "2a4b7805c4dd2cf3a8e1401cbb2589268eaf3453e3e03ba297a3c371d6a00dd8",
     "date": "2026-12-18",
-    "summary": "7 direct, 1 redirected, 0 to review"
+    "summary": "7 direct, 1 redirected, 0 inconclusive automated checks"
   },
   "FUNDAMENTALS": {
     "hash": "8cf6ead98d25f2d76cd08e82799048fdb6cb81bb6bb3ec23e1badd7f4d3fd677",
     "date": "2026-12-18",
-    "summary": "5 direct, 0 redirected, 0 to review"
+    "summary": "4 direct, 0 redirected, 1 inconclusive automated checks"
   },
   "IDENTITY": {
     "hash": "a7dc0239e4593e499aa7ae17f06a855fe68ee0895a378d2feb9431eb1459d310",
     "date": "2026-12-18",
-    "summary": "5 direct, 0 redirected, 0 to review"
+    "summary": "5 direct, 0 redirected, 0 inconclusive automated checks"
   },
   "LEARN": {
     "hash": "806932b3cc1b32443c0255b2a5492b2b7b98c267968560f850c4249042fde0bc",
     "date": "2026-12-18",
-    "summary": "6 direct, 0 redirected, 0 to review"
+    "summary": "6 direct, 0 redirected, 0 inconclusive automated checks"
   },
   "MOBILE": {
-    "hash": "64ee2182b95ca763ec505c8e7b050bd1cf2773ac83d70f705d22bbfe8dab564f",
+    "hash": "1103cfb9f58f9421cd51c08d711a1fc361ecc8c1293c188c60d00671221ec46d",
     "date": "2026-12-18",
-    "summary": "19 direct, 0 redirected, 1 to review"
+    "summary": "20 direct, 0 redirected, 0 inconclusive automated checks"
   },
   "NEWS": {
-    "hash": "769bfc4b9b9abe7a82eb1bd7ffec6364449a1caa73d5a83b20711a1a5ca23b07",
+    "hash": "8a6857647a178d65bf00d7ccc590235455cc593f353509c5090d3c2940ccf813",
     "date": "2026-12-18",
-    "summary": "39 direct, 3 redirected, 5 to review"
+    "summary": "39 direct, 3 redirected, 5 inconclusive automated checks"
   },
   "OSINT": {
-    "hash": "133430c5315cf0612b8a3660715701cd108ca5cefb30d27c8af9da2dbf816225",
+    "hash": "71b96ce1656e7ecc50def5dab530e01dc23d02af2bbc3cd206147ad65ad350f4",
     "date": "2026-12-18",
-    "summary": "38 direct, 5 redirected, 4 to review"
+    "summary": "39 direct, 5 redirected, 3 inconclusive automated checks"
   },
   "PATCHING": {
     "hash": "7b34331cf03d20c0afe28c1e2dfffc24eddfbcffec33fef73740006be6e1f890",
     "date": "2026-12-18",
-    "summary": "5 direct, 0 redirected, 0 to review"
+    "summary": "5 direct, 0 redirected, 0 inconclusive automated checks"
   },
   "PRACTICE": {
     "hash": "46eda400013ffd1e04b1d26e2eee0445f98a95549535bd0958e3ee78628c46b1",
     "date": "2026-12-18",
-    "summary": "8 direct, 0 redirected, 0 to review"
+    "summary": "8 direct, 0 redirected, 0 inconclusive automated checks"
   },
   "PRIVACY": {
     "hash": "7bfbce714155c27c1f3427ec490dcb8415cc037a0a0fbc18ec30ecfac0449d4d",
     "date": "2026-12-18",
-    "summary": "44 direct, 7 redirected, 2 to review"
+    "summary": "44 direct, 7 redirected, 2 inconclusive automated checks"
   },
   "PROJECTS": {
     "hash": "50f247830443786d403e35a7496e3330f8f2caeb8df3a07a3b536a718c88be13",
     "date": "2026-12-18",
-    "summary": "6 direct, 0 redirected, 0 to review"
+    "summary": "6 direct, 0 redirected, 0 inconclusive automated checks"
   },
   "RESPONSE": {
     "hash": "2dc89211a92062e6ecb2bfe8fb20aefda6bd74c7c9ef3ece0159ce6a21be3234",
     "date": "2026-12-18",
-    "summary": "11 direct, 0 redirected, 1 to review"
+    "summary": "11 direct, 0 redirected, 1 inconclusive automated checks"
   },
   "RESUME": {
     "hash": "ac673dcd4ec198363d1c2cdf5953f36285fc2a4d7fb7bbe3b8551e8b7f5ba5dd",
     "date": "2026-12-18",
-    "summary": "2 direct, 0 redirected, 0 to review"
+    "summary": "2 direct, 0 redirected, 0 inconclusive automated checks"
   },
   "SUPPLY": {
     "hash": "abbb9831bd2e095eb71e2b8905df03d38dfa2980e368d433f40c4ec0d97a0b45",
     "date": "2026-12-18",
-    "summary": "5 direct, 0 redirected, 0 to review"
+    "summary": "5 direct, 0 redirected, 0 inconclusive automated checks"
   },
   "TEMPLATES": {
     "hash": "83ea48431b5b0ea58d7705b3658aebdf9e327002c58a30f238d1c9413cf67d68",
@@ -112,16 +112,16 @@
   "UNIX": {
     "hash": "3fefc375894511471fab59ed855be661bcb33a3ec8fc4c24bdae0d8cecf6a14b",
     "date": "2026-12-18",
-    "summary": "4 direct, 1 redirected, 0 to review"
+    "summary": "4 direct, 1 redirected, 0 inconclusive automated checks"
   },
   "WINDOWS": {
     "hash": "bb1690df79678c095aca023d2b75453839d6d5db86f37eda9de2b51e78f78711",
     "date": "2026-12-18",
-    "summary": "13 direct, 0 redirected, 0 to review"
+    "summary": "13 direct, 0 redirected, 0 inconclusive automated checks"
   },
   "README": {
-    "hash": "6892cf75eb36cebd81164b0a6ccdc3b543300678a08087d6253b2cb6b402a4fe",
+    "hash": "6a3f2affc5715c0a212ef8de9b65d721a3f4b1890144c05d816f814685351ed6",
     "date": "2026-12-18",
-    "summary": "28 direct, 7 redirected, 2 to review"
+    "summary": "28 direct, 7 redirected, 2 inconclusive automated checks"
   }
 }
