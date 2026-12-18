@@ -4,6 +4,8 @@
 
 I’m [Scott Altiparmak](https://scottaltiparmak.com), a senior information security engineer. I worked in systems and networking before I moved into security. When someone asks me where to start, my first question is usually “What are you trying to do?”
 
+[Download browser bookmarks](#download-the-bookmarks)
+
 ## Find what you need
 
 | I want to… | Where I’d look |
@@ -15,6 +17,22 @@ I’m [Scott Altiparmak](https://scottaltiparmak.com), a senior information secu
 | Share an app I built with AI | [Check who can see what](AI.md) |
 | Understand what’s public about me | [Public information & privacy](OSINT.md) |
 | Keep up with the news | [How I stay current](NEWS.md#-how-i-stay-current) · [Download my feed list](feeds.opml) |
+
+## Download the bookmarks
+
+Want these in your browser? Pick a collection. Each one imports into its own folder so you can keep the ones you like and remove the rest.
+
+| Collection | What's inside |
+| --- | --- |
+| [Beginner](downloads/beginner.html) | 12 bookmarks for hands-on learning, finding a role and keeping up with the news |
+| [Security engineering](downloads/engineering.html) | 20 references for cloud access, logging, app security and incident response |
+| [Personal security](downloads/personal.html) | 14 resources for account protection, scams, privacy and recovery, with US fraud resources in a separate folder |
+
+Open a collection on GitHub and click **Download raw file**. Keep the `.html` extension. In your desktop browser, import bookmarks or favorites from an HTML file and select the file you saved.
+
+[Chrome instructions](https://support.google.com/chrome/answer/96816?hl=en) · [Edge instructions](https://support.microsoft.com/en-gb/edge/import-your-favorites-and-passwords-in-microsoft-edge) · [Firefox instructions](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file)
+
+The files are snapshots. Importing again can create duplicates. For news subscriptions, use the [RSS feed list](feeds.opml) instead.
 
 <a id="picks"></a>
 
@@ -130,6 +148,6 @@ Detonate, inspect, and verify the unknown.
 
 Open an issue or a pull request. Tell me who it helps, when you’d reach for it and whether it needs an account or costs money. Link to the original source. If you’re changing a news source, check [the feed list](feeds.opml) too.
 
-Run `python3 scripts/check_bookmarks.py` to check local links, duplicate entries within tables and the feed file. External sites still need a human check.
+Run `python3 scripts/check_bookmarks.py` to check local links, duplicate entries within tables and the feed file. If a selected resource changes, run `python3 scripts/export_bookmarks.py` and include the updated HTML files. External sites still need a human check.
 
 [Website](https://scottaltiparmak.com) · [Instagram](https://www.instagram.com/scottaltiparmak/) · [LinkedIn](https://linkedin.com/in/scottaltiparmak) · [MIT license](LICENSE) · [Back to top](#readme-top)
