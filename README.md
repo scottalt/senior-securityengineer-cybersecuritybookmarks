@@ -1,10 +1,10 @@
 <a name="readme-top"></a>
 
-# ![A Security Engineer’s Actual Bookmarks by Scott Altiparmak](docs/bookmarks.svg)
+# My cybersecurity bookmarks
 
-I’m [Scott Altiparmak](https://scottaltiparmak.com), a senior information security engineer. I worked in systems and networking before I moved into security. When someone asks me where to start, my first question is usually “What are you trying to do?”
+I’m [Scott Altiparmak](https://scottaltiparmak.com). I started on helpdesk and now work as a senior security engineer. Here’s where I’d look depending on what you’re trying to do.
 
-**[📚 Show me everything](ALL.md)** · **[⬇️ Download all bookmarks](https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/raw/refs/heads/main/downloads/all.html)** · **[🎯 Find what I need](#find-what-you-need)**
+**[Show me everything](ALL.md)** · **[Browse by task](#find-what-you-need)**
 
 > **Before you use these tools**
 > Some of these tools can cause real damage. Only test systems you own or have explicit permission to test. Stay within the agreed scope. Keep private files, internal URLs and password reset links out of public scanners. A bookmark is not an endorsement or a guarantee of safety.
@@ -29,29 +29,9 @@ I’m [Scott Altiparmak](https://scottaltiparmak.com), a senior information secu
 | Protect myself or my family | [Recognize scams](ATTACK.md) · [Personal privacy](PRIVACY.md) · [Mobile security](MOBILE.md) · [Windows utilities](WINDOWS.md) |
 | Share an app I built with AI | [Check who can see what](AI.md) |
 | Understand what’s public about me | [Public information & privacy](OSINT.md) |
-| Keep up with the news | [How I stay current](NEWS.md#-how-i-stay-current) · [Download my feed list](feeds.opml) |
+| Keep up with the news | [How I stay current](NEWS.md#-how-i-stay-current) |
 
-**Just browsing?** [Show me everything in one list](ALL.md). Search by name with Ctrl+F, Cmd+F or Find on Page. The labels describe the linked material. Reading a guide can be free even when the product costs money. “Check access” means I haven’t confirmed the terms.
-
-## Download the bookmarks
-
-[Download the full collection](downloads/all.html) or pick a smaller set below. The full import saves each destination once. If a link appears in multiple guides, the import keeps it in the first folder where it appears.
-
-| Collection | What's inside |
-| --- | --- |
-| [Student](downloads/student.html) | Follow a sign-in problem from the network to the logs, then show your work |
-| [SOC analyst](downloads/soc.html) | Read logs, review a detection and hand off an incident |
-| [Cloud security](downloads/cloud.html) | Entra, AWS, Google Cloud and deployment identity |
-| [Free reading](downloads/free.html) | 11 guides you can read without paying or signing in |
-| [Beginner](downloads/beginner.html) | 12 bookmarks for hands-on learning, finding a role and keeping up with the news |
-| [Security engineering](downloads/engineering.html) | 20 references for cloud access, logging, app security and incident response |
-| [Personal security](downloads/personal.html) | 14 resources for account protection, scams, privacy and recovery, with US fraud resources in a separate folder |
-
-Open a collection on GitHub and click **Download raw file**. Keep the `.html` extension. In your desktop browser, import bookmarks or favorites from an HTML file and select the file you saved.
-
-[Chrome instructions](https://support.google.com/chrome/answer/96816?hl=en) · [Edge instructions](https://support.microsoft.com/en-gb/edge/import-your-favorites-and-passwords-in-microsoft-edge) · [Firefox instructions](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file)
-
-[Check pack contents and access requirements](docs/packs.md). The files are snapshots. Importing again can create duplicates. For news subscriptions, use the [RSS feed list](feeds.opml) instead.
+**Prefer a shorter list?** [Browse collections by role or interest](docs/packs.md). Search by name with Ctrl+F, Cmd+F or Find on Page. The labels describe the linked material. Reading a guide can be free even when the product costs money. “Check access” means I haven’t confirmed the terms.
 
 <a id="picks"></a>
 
@@ -162,6 +142,12 @@ Detonate, inspect, and verify the unknown.
 [News and podcasts](NEWS.md) · [Local events](CAREERS.md) · [infosec.exchange](https://infosec.exchange) · [NIST standards](FRAMEWORKS.md)
 
 </details>
+
+<a id="download-the-bookmarks"></a>
+
+## Save a copy
+
+[Import bookmarks into your browser](docs/import.md) · [Download the news feed list](feeds.opml)
 
 ## Suggest a bookmark
 
