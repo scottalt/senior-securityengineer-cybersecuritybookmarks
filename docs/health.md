@@ -6,12 +6,12 @@ Checked **2026-12-18 UTC** · 337 external bookmarks · 34 feeds. Local template
 
 | Result | Bookmarks | Feeds |
 | --- | ---: | ---: |
-| Ok | 283 | 21 |
-| Redirect | 21 | 6 |
-| Domain change | 16 | 5 |
+| Ok | 287 | 21 |
+| Redirect | 19 | 6 |
+| Domain change | 15 | 6 |
 | Possibly missing | 4 | 0 |
-| Unconfirmed | 13 | 1 |
-| Review | 0 | 1 |
+| Unconfirmed | 12 | 1 |
+| Review | 0 | 0 |
 
 OK means the server responded successfully. Feeds also had to parse and contain entries. Redirects are counted separately. A timeout, a block or a missing page needs a human check before anything is removed.
 
