@@ -1,0 +1,13 @@
+Incident ID,Event time UTC,Recorded at UTC,Source reference,Confirmed event,Open question,Decision or action,Owner,Next update UTC
+EXAMPLE LAB-07,2026-04-10 09:14,2026-04-10 09:18,Lab monitor 12,Calendar refresh failed,Did users see stale dates?,Check the last displayed meeting against the source,Calendar lead,2026-04-10 09:35
+EXAMPLE LAB-07,2026-04-10 09:23,2026-04-10 09:25,Lab comparison 13,One meeting still showed the old time,How many readers saw it?,Flag the stale meeting for correction,Club chair,2026-04-10 09:35
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,

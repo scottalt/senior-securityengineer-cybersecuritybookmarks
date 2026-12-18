@@ -1,12 +1,14 @@
 """Build the combined index and browser imports from the guides."""
 import argparse
+import json
+import hashlib
 from html import escape, unescape
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-# One reviewed selection per folder. Never export an entire guide implicitly.
+# Smaller packs stay hand-picked. The full import follows the guide index.
 PACKS = {
     "beginner": ("Cybersecurity basics", {
         "Learn by doing": {
@@ -112,6 +114,8 @@ def catalog():
                 section = line.lstrip("# ").strip()
             if key == "README" and section in ("", "Find what you need", "Download the bookmarks"):
                 continue
+            if key == "TEMPLATES":
+                line = line.replace("](templates/", f"]({REPO}/blob/main/templates/")
             for label, target in LINK.findall(line):
                 url = unescape(target)
                 parts = urlsplit(url)
@@ -126,9 +130,126 @@ def catalog():
             yield key, title, list(entries.items())
 
 
+# Editorial labels describe the resource linked, not the entire provider.
+def directory(groups):
+    result = {}
+    picks = set()
+    details = {}
+    summaries = {
+        "urlscan submission visibility": "Check who can see a submission before sharing a link.",
+        "KC7": "Practice reading simulated logs and piecing together an investigation.",
+        "MITRE ATT&CK": "Common terminology for describing observed adversary behavior.",
+        "YouTube walkthrough": "Video companion to the mobile guide.",
+        "Feedly": "Organize subscriptions into a personal reading list.",
+        "feedly.com/i/cortex": "Import your feed subscriptions into Feedly.",
+        "CyberDefenders": "Practice incident analysis in a dedicated training environment.",
+        "scottaltiparmak.com/resume-templates": "Download résumé templates for different career stages.",
+        "CyberSeek": "Explore roles and skills in the US cybersecurity job market.",
+        "infosec.exchange": "A Mastodon community for security discussions.",
+    }
+    for key, category, entries in groups:
+        source = (ROOT / (key + ".md")).read_text("utf8")
+        if key == "README":
+            intro = source.split('id="picks"')[1].split('id="-about-the-author"')[0]
+            picks.update(url for _, url in LINK.findall(intro))
+        for row in source.splitlines():
+            if not row.startswith("|"):
+                continue
+            cells = row.split("|")
+            if len(cells) < 4:
+                continue
+            if key == "TEMPLATES":
+                row = row.replace("](templates/", f"]({REPO}/blob/main/templates/")
+            for _, url in LINK.findall(row.split("|")[1]):
+                text = LINK.sub(r"\1", cells[2]).replace("**", "").replace("`", "").strip()
+                details.setdefault(unescape(url), (text, row))
+                if "three labeled entries" in source and "`" in cells[1]:
+                    picks.add(unescape(url))
+        for url, names in entries:
+            if url in result:
+                if "KC7 KQL 101" in names:
+                    result[url]["title"] = "KC7 KQL 101"
+                    result[url]["level"] = "Beginner"
+                continue
+            title = " / ".join(names)
+            desc, row = details.get(url, ("", ""))
+            desc = desc or summaries.get(title, category)
+            host = urlsplit(url).hostname
+            platform = {"WINDOWS":"Windows","MOBILE":"Android"}.get(key, "Web")
+            for pattern, name in [("iphone|ipad|ios\\b","iOS"), ("macos|mac os","macOS"),
+                                  ("linux|ubuntu|red hat","Linux"), ("android","Android"),
+                                  ("aws|amazon web","AWS"), ("azure|entra|microsoft 365","Microsoft"),
+                                  ("google cloud","Google Cloud"), ("github","GitHub")]:
+                if re.search(pattern, title, re.I):
+                    platform = name
+                    break
+            if key == "MOBILE" and host == "support.apple.com":
+                platform = "iOS"
+            if key == "UNIX":
+                platform = "macOS" if host == "support.apple.com" else "Linux"
+            level = ("Beginner" if key in "CAREERS RESUME FUNDAMENTALS PRIVACY ATTACK NEWS EMAIL".split()
+                     or "Beginner" in row or title in ("TryHackMe", "KC7 KQL 101") else
+                     "Advanced" if key in ("ARCHITECTURE", "SUPPLY") else "Intermediate")
+            cost = "Check access"
+            if key in ("TEMPLATES","WINDOWS") or host.endswith((".gov",".gov.uk")) or host in (
+                "learn.microsoft.com","support.apple.com","support.google.com","docs.github.com",
+                "developer.mozilla.org","docs.aws.amazon.com","cloud.google.com","www.first.org",
+                "owasp.org","cheatsheetseries.owasp.org","missing.csail.mit.edu","www.rfc-editor.org"
+            ) or re.search(r"\bfree (guide|reference|lesson|reading|course)",row,re.I):
+                cost = "Free" if key in ("WINDOWS","TEMPLATES") else "Free reading"
+            if key in ("AI", "DETECTION", "RESPONSE", "FRAMEWORKS") or title in (
+                "Google Phishing Quiz", "APWG Report Phishing", "MITRE ATT&CK", "Privacy Guides",
+                "Sigma documentation", "CyberSeek", "Global Privacy Control", "Consumer Reports Security Planner",
+                "Google Project Zero", "Citizen Lab", "Microsoft Security Blog", "CERT/CC Vulnerability Notes",
+                "SANS Internet Storm Center", "Krebs on Security", "Schneier on Security", "Cisco Talos",
+                "Unit 42", "Microsoft Threat Intelligence / Microsoft", "The DFIR Report / DFIR Report",
+                "BleepingComputer", "Bruce Schneier’s Crypto-Gram", "FTC Consumer Alerts",
+            ):
+                cost = "Free reading"
+            if title in ("Mullvad VPN", "IVPN"):
+                cost = "Paid"
+            if title in ("Mozilla Monitor", "NextDNS", "Firefox Relay", "Tuta", "Have I Been Pwned"):
+                cost = "Freemium"
+            if key == "TEMPLATES":
+                platform = "Spreadsheet" if url.endswith((".xlsx", ".csv")) else "Markdown"
+            if title in ("Incogni","DeleteMe","EasyOptOuts","Kanary","YubiKey"):
+                cost = "Paid"
+            if title in ("TryHackMe","Hack The Box","Optery","Proton Mail","Bitwarden","Proton Pass","Feedly","Proton VPN","Tuta","SimpleLogin","addy.io"):
+                cost = "Freemium"
+            if title in ("Darknet Diaries", "Risky Business", "Security Now", "Malicious Life",
+                         "Smashing Security", "scottaltiparmak.com/resume-templates"):
+                cost = "Free"
+            if title.startswith("KC7"):
+                cost = "Free guest access"
+            if title in ("Firefox","Signal","KeePassXC","7-Zip","Wireshark","PowerToys","Microsoft PowerToys","Aegis Authenticator","uBlock Origin","Windows Terminal","WireGuard","Notepad++","Pi-hole"):
+                cost = "Open source"
+            if "account required" in row.lower():
+                cost += " · Account required"
+            result[url] = dict(title=title, url=url, category=category, description=desc,
+                               level=level, cost=cost, platform=platform, pick=False)
+    for url in picks & result.keys():
+        result[url]["pick"] = True
+    return result
+
+
+def fingerprint(key):
+    files = [ROOT / f"{key}.md"]
+    if key == "TEMPLATES":
+        files.extend(sorted((ROOT / "templates").glob("*")))
+    digest = hashlib.sha256()
+    for file in files:
+        content = file.read_bytes()
+        if file.suffix in (".md", ".csv"):
+            content = content.replace(b"\r\n", b"\n")
+        digest.update(content)
+    return digest.hexdigest()
+
+
 def combined():
     groups = list(catalog())
+    checks = json.loads((ROOT / "reviews.json").read_text("utf8"))
     readme = (ROOT / "README.md").read_text(encoding="utf8")
+    resources = directory(groups)
     notice = re.search(r"^> \*\*Before you use these tools\*\*\n> (.+)$", readme, re.M)
     if not notice:
         raise ValueError("Missing tool disclosure in README")
@@ -143,17 +264,28 @@ def combined():
     for key, title, entries in groups:
         page.extend(["", f'<a id="guide-{key.lower()}"></a>', "", f"## {title}", "",
                      f"[Read the guide]({key}.md) · [Back to top](#all-bookmarks)", ""])
+        check = checks.get(key, {})
+        if check.get("hash") == fingerprint(key):
+            page.extend([f"Last link check {check['date']} · {check['summary']}", ""])
+        else:
+            page.extend(["Links changed or awaiting verification.", ""])
         folder = []
         for url, names in entries:
             label = " / ".join(names)
-            page.append(f"- [{label}]({url})")
+            item = resources[url]
+            tags = [item["level"], item["cost"], item["platform"]]
+            if item["pick"]:
+                tags.insert(0, "Scott’s pick")
+            target = url.replace(REPO + "/blob/main/templates/", "templates/")
+            page.append(f"- [{label}]({target}) · " + " · ".join(tags))
             if url not in seen:
                 seen.add(url)
                 folder.append((label, url))
         if title in folders:
             raise ValueError(f"Duplicate folder name: {title}")
         folders[title] = folder
-    return "\n".join(page) + "\n", render_folders("All bookmarks", folders, disclosure)
+    data = json.dumps(list(resources.values()), ensure_ascii=False, indent=2) + "\n"
+    return "\n".join(page) + "\n", render_folders("All bookmarks", folders, disclosure), data
 
 
 if __name__ == "__main__":
@@ -162,7 +294,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     outputs = {ROOT / "downloads" / (key + ".html"): render(*group)
                for key, group in PACKS.items()}
-    outputs[ROOT / "ALL.md"], outputs[ROOT / "downloads/all.html"] = combined()
+    outputs[ROOT / "ALL.md"], outputs[ROOT / "downloads/all.html"], outputs[ROOT / "catalog.json"] = combined()
     for path, data in outputs.items():
         if args.check:
             if not path.is_file() or path.read_text(encoding="utf8") != data:

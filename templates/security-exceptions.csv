@@ -1,0 +1,12 @@
+Exception ID,Asset and scope,Control requirement,Reason,Remaining risk,Temporary safeguard,Safeguard check,Requester,Authorized risk owner,Decision,Decision date,Expiry date,Remediation owner,Exit criteria,Closure evidence
+EXAMPLE LAB-22,Practice kiosk only,Automatic updates,Device pending replacement,Updates could be missed,Manual updates while isolated,Weekly version check in LAB-23,Club lead,Practice coordinator,Approved,2026-04-10,2026-04-24,Kiosk lead,Replace kiosk and verify automatic updates,Pending
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,

@@ -1,0 +1,3452 @@
+[
+  {
+    "title": "GitHub Copilot suggestions",
+    "url": "https://docs.github.com/en/copilot/responsible-use/inline-suggestions",
+    "category": "AI & Vibe Coding Security",
+    "description": "Review the code your assistant suggested. Can you explain how it decides whose data to show?",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "GitHub",
+    "pick": true
+  },
+  {
+    "title": "GitHub push protection",
+    "url": "https://docs.github.com/en/code-security/secret-scanning/introduction/about-push-protection",
+    "category": "AI & Vibe Coding Security",
+    "description": "See which secrets GitHub can catch before you push. Check availability for your repo.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "GitHub",
+    "pick": false
+  },
+  {
+    "title": "OWASP authentication guide",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+    "category": "AI & Vibe Coding Security",
+    "description": "Check how the app verifies who signed in and how people recover their accounts.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "OWASP authorization guide",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+    "category": "AI & Vibe Coding Security",
+    "description": "Check where the server decides whether this person can read or change this particular record.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "Supabase row level security",
+    "url": "https://supabase.com/docs/guides/database/postgres/row-level-security",
+    "category": "AI & Vibe Coding Security",
+    "description": "See how a database policy can limit each user to their own rows.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Supabase API keys",
+    "url": "https://supabase.com/docs/guides/api/api-keys",
+    "category": "AI & Vibe Coding Security",
+    "description": "Identify which keys can appear in a browser and which belong on the server.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "Next.js environment variables",
+    "url": "https://nextjs.org/docs/app/guides/environment-variables",
+    "category": "AI & Vibe Coding Security",
+    "description": "Learn why a value prefixed with NEXT_PUBLIC_ can end up in the JavaScript people download.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "OpenAI safety best practices",
+    "url": "https://platform.openai.com/docs/guides/safety-best-practices",
+    "category": "AI & Vibe Coding Security",
+    "description": "If the app itself uses AI, decide which outputs need a person to review them.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "VS Code MCP servers",
+    "url": "https://code.visualstudio.com/docs/agent-customization/mcp-servers",
+    "category": "AI & Vibe Coding Security",
+    "description": "Review which Model Context Protocol servers you trust and which tools the assistant can use.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "OpenAI agent safety",
+    "url": "https://platform.openai.com/docs/guides/agent-builder-safety",
+    "category": "AI & Vibe Coding Security",
+    "description": "Limit the private data passed between steps and decide which actions need your approval.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "GitHub Dependabot alerts",
+    "url": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-alerts",
+    "category": "AI & Vibe Coding Security",
+    "description": "Check the dependencies the assistant added and which versions have known issues.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "GitHub",
+    "pick": false
+  },
+  {
+    "title": "Vercel Deployment Protection",
+    "url": "https://vercel.com/docs/deployment-protection",
+    "category": "AI & Vibe Coding Security",
+    "description": "Check who can open a preview link before sharing it. Options vary by plan.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "C4 system context diagram",
+    "url": "https://c4model.com/diagrams/system-context",
+    "category": "Security Architecture & Threat Modeling",
+    "description": "Show the people and external systems that interact with your application on one page.",
+    "level": "Advanced",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "OWASP threat modeling",
+    "url": "https://community.owasp.org/Threat_Modeling",
+    "category": "Security Architecture & Threat Modeling",
+    "description": "Turn a design discussion into a short list of things that could go wrong and how you’ll address them.",
+    "level": "Advanced",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Azure security design principles",
+    "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/principles",
+    "category": "Security Architecture & Threat Modeling",
+    "description": "Review how much damage a single failed control could allow.",
+    "level": "Advanced",
+    "cost": "Free reading",
+    "platform": "Microsoft",
+    "pick": false
+  },
+  {
+    "title": "AWS Well-Architected security pillar",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html",
+    "category": "Security Architecture & Threat Modeling",
+    "description": "Check how a design handles identity, data protection and incident response.",
+    "level": "Advanced",
+    "cost": "Free reading",
+    "platform": "AWS",
+    "pick": false
+  },
+  {
+    "title": "NIST Zero Trust Architecture",
+    "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+    "category": "Security Architecture & Threat Modeling",
+    "description": "Question assumptions about access based on where a request came from.",
+    "level": "Advanced",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Google Phishing Quiz",
+    "url": "https://phishingquiz.withgoogle.com",
+    "category": "How Hackers Actually Get In",
+    "description": "Jigsaw's quiz that trains you to spot real phishing.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "PhishTank",
+    "url": "https://phishtank.org",
+    "category": "How Hackers Actually Get In",
+    "description": "Community database of known phishing URLs.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "OpenPhish",
+    "url": "https://openphish.com",
+    "category": "How Hackers Actually Get In",
+    "description": "Live feed of phishing sites active right now.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "APWG Report Phishing",
+    "url": "https://apwg.org/reportphishing/",
+    "category": "How Hackers Actually Get In",
+    "description": "Send phishing to the Anti-Phishing Working Group.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Report to CISA",
+    "url": "https://www.cisa.gov/report",
+    "category": "How Hackers Actually Get In",
+    "description": "Official US channel to report phishing and incidents.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "FTC Report Fraud",
+    "url": "https://reportfraud.ftc.gov",
+    "category": "How Hackers Actually Get In",
+    "description": "Report scam texts, calls, and emails to the FTC.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "FCC Complaints",
+    "url": "https://consumercomplaints.fcc.gov",
+    "category": "How Hackers Actually Get In",
+    "description": "Report unwanted, spoofed, and robocall numbers.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Nomorobo",
+    "url": "https://www.nomorobo.com",
+    "category": "How Hackers Actually Get In",
+    "description": "Block robocalls and spoofed caller IDs.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "ITRC",
+    "url": "https://www.idtheftcenter.org",
+    "category": "How Hackers Actually Get In",
+    "description": "Free help if a scam call already got your info.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Have I Been Pwned",
+    "url": "https://haveibeenpwned.com",
+    "category": "How Hackers Actually Get In",
+    "description": "Check your email against known data breaches.",
+    "level": "Beginner",
+    "cost": "Freemium",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Pwned Passwords",
+    "url": "https://haveibeenpwned.com/Passwords",
+    "category": "How Hackers Actually Get In",
+    "description": "See if a specific password has already leaked.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Mozilla Monitor",
+    "url": "https://monitor.mozilla.org",
+    "category": "How Hackers Actually Get In",
+    "description": "Ongoing alerts the moment you show up in a breach.",
+    "level": "Beginner",
+    "cost": "Freemium",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "DeHashed",
+    "url": "https://dehashed.com",
+    "category": "How Hackers Actually Get In",
+    "description": "Search breach data to see exactly what leaked about you.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "urlscan submission visibility",
+    "url": "https://docs.urlscan.io/pages/visibility",
+    "category": "How Hackers Actually Get In",
+    "description": "Check who can see a submission before sharing a link.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "VirusTotal",
+    "url": "https://www.virustotal.com",
+    "category": "How Hackers Actually Get In",
+    "description": "Scan a link or file against 70+ engines.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "urlscan.io",
+    "url": "https://urlscan.io",
+    "category": "How Hackers Actually Get In",
+    "description": "Inspect a public URL remotely. Check scan visibility first.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "CheckPhish",
+    "url": "https://checkphish.bolster.ai",
+    "category": "How Hackers Actually Get In",
+    "description": "Free real-time scanner for phishing and scam URLs.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Unshorten.It",
+    "url": "https://unshorten.it",
+    "category": "How Hackers Actually Get In",
+    "description": "Expand a shortened link before you ever open it.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "ANY.RUN",
+    "url": "https://app.any.run",
+    "category": "How Hackers Actually Get In",
+    "description": "Detonate a suspicious file in an interactive sandbox.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Hybrid Analysis",
+    "url": "https://www.hybrid-analysis.com",
+    "category": "How Hackers Actually Get In",
+    "description": "Automated malware analysis for sketchy attachments.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "CanIPhish",
+    "url": "https://caniphish.com",
+    "category": "How Hackers Actually Get In",
+    "description": "Free phishing simulator with built-in training.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Gophish",
+    "url": "https://getgophish.com",
+    "category": "How Hackers Actually Get In",
+    "description": "Open-source framework for authorized phishing tests.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "KnowBe4 Free Test",
+    "url": "https://www.knowbe4.com/free-phishing-security-test",
+    "category": "How Hackers Actually Get In",
+    "description": "Free simulated phishing run for your organization.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "SANS OUCH!",
+    "url": "https://www.sans.org/newsletters/ouch/",
+    "category": "How Hackers Actually Get In",
+    "description": "Monthly plain-language security awareness newsletter.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Social-Engineer.org",
+    "url": "https://www.social-engineer.org",
+    "category": "How Hackers Actually Get In",
+    "description": "The human-hacking side of attacks, explained.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Passkeys",
+    "url": "https://fidoalliance.org/passkeys/",
+    "category": "How Hackers Actually Get In",
+    "description": "Phishing-resistant sign-in. Check which fallback and recovery methods are still enabled.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Bitwarden",
+    "url": "https://bitwarden.com",
+    "category": "How Hackers Actually Get In",
+    "description": "A password manager kills reuse, the root of most breaches.",
+    "level": "Beginner",
+    "cost": "Freemium",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Aegis Authenticator",
+    "url": "https://getaegis.app",
+    "category": "How Hackers Actually Get In",
+    "description": "App-based 2FA that beats SMS codes.",
+    "level": "Beginner",
+    "cost": "Open source",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "YubiKey",
+    "url": "https://www.yubico.com",
+    "category": "How Hackers Actually Get In",
+    "description": "Use FIDO2 sign-in for phishing resistance. Other modes differ.",
+    "level": "Beginner",
+    "cost": "Paid",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Google Security Checkup",
+    "url": "https://myaccount.google.com/security-checkup",
+    "category": "How Hackers Actually Get In",
+    "description": "Review every device and app with access to your account.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "CISA Secure Our World",
+    "url": "https://www.cisa.gov/secure-our-world",
+    "category": "How Hackers Actually Get In",
+    "description": "Simple official guidance on the basics that matter.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "EFF Surveillance Self-Defense",
+    "url": "https://ssd.eff.org",
+    "category": "How Hackers Actually Get In",
+    "description": "Plain-English guides to protecting yourself.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Stay Safe Online",
+    "url": "https://staysafeonline.org",
+    "category": "How Hackers Actually Get In",
+    "description": "Consumer-friendly security fundamentals.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "r/Scams",
+    "url": "https://www.reddit.com/r/Scams",
+    "category": "How Hackers Actually Get In",
+    "description": "Real, current scams as they are happening.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "ISC2 chapters",
+    "url": "https://www.isc2.org/chapters",
+    "category": "Career Development & Community",
+    "description": "Find a local chapter and check the next meeting for guest registration.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "ISACA chapters",
+    "url": "https://www.isaca.org/membership/local-chapters",
+    "category": "Career Development & Community",
+    "description": "Look for local events covering risk, audit and security. Check fees before signing up.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Meetup",
+    "url": "https://www.meetup.com/",
+    "category": "Career Development & Community",
+    "description": "Try your city plus “cloud security” or “IT professionals.” A nearby IT group is a good place to start too.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "Security BSides",
+    "url": "https://bsides.org/",
+    "category": "Career Development & Community",
+    "description": "Find a local event and check its own site for volunteer calls.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "OWASP chapters",
+    "url": "https://owasp.org/chapters/",
+    "category": "Career Development & Community",
+    "description": "Look for a talk on how developers build and maintain secure apps.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Cloud Security Alliance chapters",
+    "url": "https://cloudsecurityalliance.org/chapters",
+    "category": "Career Development & Community",
+    "description": "Meet people working on cloud identity, governance and engineering.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "FIRST events",
+    "url": "https://www.first.org/events/",
+    "category": "Career Development & Community",
+    "description": "Look for incident response workshops and check registration and fees before planning travel.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "NIST NICE Framework",
+    "url": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center",
+    "category": "Career Development & Community",
+    "description": "Compare the tasks in a role with things you’ve already done in IT or a personal project.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "Gerald Auger · Simply Cyber",
+    "url": "https://www.simplycyber.io/",
+    "category": "Career Development & Community",
+    "description": "Look for the daily news discussion. The site also offers paid training.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Troy Hunt",
+    "url": "https://www.troyhunt.com/",
+    "category": "Career Development & Community",
+    "description": "Read how the person behind Have I Been Pwned handles breach reports.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "FIRST special interest groups",
+    "url": "https://www.first.org/global/sigs/",
+    "category": "Career Development & Community",
+    "description": "Find practitioners working on a specific problem. Check each group’s participation requirements.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "ISC2 volunteering",
+    "url": "https://www.isc2.org/volunteer",
+    "category": "Career Development & Community",
+    "description": "Check the eligibility and time commitment for an opening before putting your hand up.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "USENIX conferences",
+    "url": "https://www.usenix.org/conferences",
+    "category": "Career Development & Community",
+    "description": "Find upcoming events by topic and date. Check registration costs separately.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Microsoft Entra roles",
+    "url": "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/best-practices",
+    "category": "Cloud & Identity Security",
+    "description": "Review who can assign roles and where a narrower role would do.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Microsoft",
+    "pick": true
+  },
+  {
+    "title": "AWS IAM best practices",
+    "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+    "category": "Cloud & Identity Security",
+    "description": "Check where a workload could use a temporary credential instead of a permanent key.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "AWS",
+    "pick": true
+  },
+  {
+    "title": "Microsoft Entra PIM",
+    "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure",
+    "category": "Cloud & Identity Security",
+    "description": "See how someone can activate a role for a few hours instead of keeping it indefinitely. Check licensing first.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Microsoft",
+    "pick": false
+  },
+  {
+    "title": "Conditional Access report-only mode",
+    "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-report-only",
+    "category": "Cloud & Identity Security",
+    "description": "See who a proposed sign-in policy would affect before enforcing it.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "AWS IAM Access Analyzer",
+    "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html",
+    "category": "Cloud & Identity Security",
+    "description": "Find resources shared outside your account or organization. Check whether that sharing was intentional.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "AWS",
+    "pick": false
+  },
+  {
+    "title": "Google Cloud IAM",
+    "url": "https://cloud.google.com/iam/docs/using-iam-securely",
+    "category": "Cloud & Identity Security",
+    "description": "Work out where a permission came from when a project inherits access from a parent folder.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Google Cloud",
+    "pick": false
+  },
+  {
+    "title": "Google Cloud service accounts",
+    "url": "https://cloud.google.com/iam/docs/best-practices-service-accounts",
+    "category": "Cloud & Identity Security",
+    "description": "Check who can act as a service account as well as what the account can access.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Google Cloud",
+    "pick": false
+  },
+  {
+    "title": "GitHub Actions OIDC",
+    "url": "https://docs.github.com/en/actions/concepts/security/openid-connect",
+    "category": "Cloud & Identity Security",
+    "description": "Understand how a deployment can get short-lived cloud credentials without storing a permanent cloud key in GitHub.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "GitHub",
+    "pick": false
+  },
+  {
+    "title": "OWASP Logging Cheat Sheet",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html",
+    "category": "Detection Engineering & SOC",
+    "description": "Decide what belongs in a log and what should stay out, including passwords and tokens.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Microsoft Sentinel fundamentals",
+    "url": "https://learn.microsoft.com/en-us/training/modules/describe-security-capabilities-of-azure-sentinel/",
+    "category": "Detection Engineering & SOC",
+    "description": "See how data from different sources becomes an incident an analyst can investigate.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "Microsoft Entra sign-in logs",
+    "url": "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins",
+    "category": "Detection Engineering & SOC",
+    "description": "Separate a user signing in from an app acting in the background.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Microsoft",
+    "pick": true
+  },
+  {
+    "title": "AWS CloudTrail event fields",
+    "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-event-reference-record-contents.html",
+    "category": "Detection Engineering & SOC",
+    "description": "Look up the difference between the identity making a request and the account that received it.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "AWS",
+    "pick": false
+  },
+  {
+    "title": "Google Cloud Audit Logs",
+    "url": "https://cloud.google.com/logging/docs/audit",
+    "category": "Detection Engineering & SOC",
+    "description": "Check which actions generate logs by default and which need additional configuration.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Google Cloud",
+    "pick": false
+  },
+  {
+    "title": "Microsoft KQL tutorial",
+    "url": "https://learn.microsoft.com/en-us/kusto/query/tutorials/learn-common-operators",
+    "category": "Detection Engineering & SOC",
+    "description": "Practice filtering a sample table and counting events by category.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "Elastic Common Schema",
+    "url": "https://www.elastic.co/docs/reference/ecs",
+    "category": "Detection Engineering & SOC",
+    "description": "Look up the field names Elastic uses for users, hosts and event outcomes.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Open Cybersecurity Schema Framework",
+    "url": "https://schema.ocsf.io/",
+    "category": "Detection Engineering & SOC",
+    "description": "Compare how different products can describe the same kind of event.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "MITRE D3FEND",
+    "url": "https://d3fend.mitre.org/",
+    "category": "Detection Engineering & SOC",
+    "description": "Identify the defensive technique you expect the alert to support.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Sentinel rule simulation",
+    "url": "https://learn.microsoft.com/en-us/azure/sentinel/detect-threats-custom",
+    "category": "Detection Engineering & SOC",
+    "description": "Compare the rule against historical events before you change it. Include a known example you still expect to catch.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Sentinel rule health",
+    "url": "https://learn.microsoft.com/en-us/azure/sentinel/monitor-optimize-analytics-rule-execution",
+    "category": "Detection Engineering & SOC",
+    "description": "Look for execution failures and delays that could explain the gap.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Sentinel false positives",
+    "url": "https://learn.microsoft.com/en-us/azure/sentinel/false-positives",
+    "category": "Detection Engineering & SOC",
+    "description": "Review a recurring benign alert with an analyst. Document why any exception exists and when to revisit it.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "KC7 KQL 101",
+    "url": "https://kc7cyber.com/module/kql-101-an-introduction-to-kusto-query-language",
+    "category": "Detection Engineering & SOC",
+    "description": "Practice reading simulated logs and piecing together an investigation.",
+    "level": "Beginner",
+    "cost": "Free guest access",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "Gmail authentication checks",
+    "url": "https://support.google.com/mail/answer/180707?hl=en",
+    "category": "Email Security & Trust",
+    "description": "See what Gmail verified and why someone sending spam can pass the same check.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Microsoft 365 email authentication",
+    "url": "https://learn.microsoft.com/en-us/defender-office-365/email-authentication-about",
+    "category": "Email Security & Trust",
+    "description": "Work out what SPF, DKIM and DMARC each tell you about the sender.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Microsoft",
+    "pick": false
+  },
+  {
+    "title": "Gmail sender guidelines",
+    "url": "https://support.google.com/a/answer/81126?hl=en",
+    "category": "Email Security & Trust",
+    "description": "Compare the requirements for everyday senders with those for bulk mail.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Microsoft 365 DMARC guidance",
+    "url": "https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dmarc-configure",
+    "category": "Email Security & Trust",
+    "description": "Account for legitimate senders like payroll and marketing before changing a domain policy.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Microsoft",
+    "pick": false
+  },
+  {
+    "title": "Report phishing in Gmail",
+    "url": "https://support.google.com/mail/answer/8253?hl=en",
+    "category": "Email Security & Trust",
+    "description": "Find the reporting option for your device. At work, follow your organization’s process.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "CIS Controls IG1",
+    "url": "https://www.cisecurity.org/controls/implementation-groups/ig1",
+    "category": "Security Engineering Standards & Frameworks",
+    "description": "Start with the baseline safeguards and identify one gap you can actually close.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "NIST CSF profiles",
+    "url": "https://www.nist.gov/cyberframework/profiles",
+    "category": "Security Engineering Standards & Frameworks",
+    "description": "Compare how things work today with where you want to be. Give each gap an owner.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "NIST SP 800-53",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "category": "Security Engineering Standards & Frameworks",
+    "description": "Look up a specific security or privacy control when you need more detail than a baseline provides.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "CSA Cloud Controls Matrix",
+    "url": "https://cloudsecurityalliance.org/research/cloud-controls-matrix",
+    "category": "Security Engineering Standards & Frameworks",
+    "description": "Work out which cloud controls you own and which your provider handles. Downloads may require registration.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "NIST Secure Software Development Framework",
+    "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+    "category": "Security Engineering Standards & Frameworks",
+    "description": "Identify where a security check belongs in your development and release process.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "OWASP SAMM",
+    "url": "https://owaspsamm.org/model/",
+    "category": "Security Engineering Standards & Frameworks",
+    "description": "Compare how consistently different teams perform software security work.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "OWASP ASVS",
+    "url": "https://owasp.org/www-project-application-security-verification-standard/",
+    "category": "Security Engineering Standards & Frameworks",
+    "description": "Give developers and reviewers a specific application requirement they can test.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "NIST digital identity guidelines",
+    "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+    "category": "Security Engineering Standards & Frameworks",
+    "description": "Check the requirements for authenticators and account recovery when reviewing an identity policy.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "MDN on how the web works",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works",
+    "category": "IT Fundamentals",
+    "description": "Follow a page request from the browser to the server and back.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Cloudflare’s DNS introduction",
+    "url": "https://www.cloudflare.com/learning/dns/what-is-dns/",
+    "category": "IT Fundamentals",
+    "description": "See how a name like example.com gets translated into an address.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "MIT’s Missing Semester",
+    "url": "https://missing.csail.mit.edu/",
+    "category": "IT Fundamentals",
+    "description": "Get comfortable with the shell, files and everyday developer tools.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Pro Git on version control",
+    "url": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control",
+    "category": "IT Fundamentals",
+    "description": "Understand why you’d want a history of changes to a script or configuration file.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "The Python tutorial",
+    "url": "https://docs.python.org/3/tutorial/",
+    "category": "IT Fundamentals",
+    "description": "Learn to read functions and handle errors once you have some programming basics.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Microsoft Entra lifecycle workflows",
+    "url": "https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows",
+    "category": "Identity & Access Management",
+    "description": "Map what needs to change when someone joins, moves teams or leaves.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Microsoft",
+    "pick": false
+  },
+  {
+    "title": "Microsoft Entra access reviews",
+    "url": "https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview",
+    "category": "Identity & Access Management",
+    "description": "Decide who can confirm whether an old permission still makes sense.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Microsoft",
+    "pick": false
+  },
+  {
+    "title": "Enterprise application ownership",
+    "url": "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/overview-assign-app-owners",
+    "category": "Identity & Access Management",
+    "description": "Distinguish the people who can manage an application from the people who use it.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Entra unused application recommendation",
+    "url": "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/recommendation-remove-unused-apps",
+    "category": "Identity & Access Management",
+    "description": "Use the preview recommendation as a starting point for an owner conversation. Check for seasonal jobs.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Microsoft",
+    "pick": false
+  },
+  {
+    "title": "AWS IAM credential reports",
+    "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_getting-report.html",
+    "category": "Identity & Access Management",
+    "description": "Review credential status for IAM users and understand what the report leaves out.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "AWS",
+    "pick": false
+  },
+  {
+    "title": "The DFIR Report / DFIR Report",
+    "url": "https://thedfirreport.com",
+    "category": "Study Real Attacks",
+    "description": "Read real incident investigations and see exactly how attackers move through an environment.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Malware-Traffic-Analysis.net",
+    "url": "https://www.malware-traffic-analysis.net",
+    "category": "Study Real Attacks",
+    "description": "Download PCAPs and actually investigate malicious network traffic yourself.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Atomic Red Team",
+    "url": "https://github.com/redcanaryco/atomic-red-team",
+    "category": "Study Real Attacks",
+    "description": "Run ATT&CK techniques in a lab and learn what attacker activity actually looks like. Free and open source (MIT).",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Microsoft Threat Intelligence / Microsoft",
+    "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/",
+    "category": "Study Real Attacks",
+    "description": "Follow real campaigns, malware, phishing, and identity attacks being investigated right now.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Unit 42",
+    "url": "https://unit42.paloaltonetworks.com",
+    "category": "Study Real Attacks",
+    "description": "Incident-response research that's some of the best material for understanding how real breaches happen.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "MITRE ATT&CK",
+    "url": "https://attack.mitre.org",
+    "category": "Study Real Attacks",
+    "description": "Common terminology for describing observed adversary behavior.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Apple Find My setup",
+    "url": "https://support.apple.com/en-us/102648",
+    "category": "Mobile Security Apps",
+    "description": "Check whether Find My is on while you still have the phone.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "iOS",
+    "pick": false
+  },
+  {
+    "title": "Lost iPhone or iPad",
+    "url": "https://support.apple.com/en-us/101593",
+    "category": "Mobile Security Apps",
+    "description": "Find the steps to mark it as lost and what to do if someone texts you claiming they found it.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "iOS",
+    "pick": false
+  },
+  {
+    "title": "Android Find Hub",
+    "url": "https://support.google.com/android/answer/6160491?hl=en",
+    "category": "Mobile Security Apps",
+    "description": "See what needs to be enabled to locate or secure a missing Android phone.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "Google account devices",
+    "url": "https://support.google.com/accounts/answer/3067630?hl=en",
+    "category": "Mobile Security Apps",
+    "description": "Review sessions and sign out of a device you no longer have.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "Apple Personal Safety Guide",
+    "url": "https://support.apple.com/guide/personal-safety/welcome/web",
+    "category": "Mobile Security Apps",
+    "description": "If someone else has access to your phone or location, read the safety guidance before changing what you share.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "iOS",
+    "pick": false
+  },
+  {
+    "title": "Termux",
+    "url": "https://termux.dev/",
+    "category": "Mobile Security Apps",
+    "description": "Full Linux terminal environment for Android.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "Kali NetHunter",
+    "url": "https://www.kali.org/get-kali/#kali-mobile",
+    "category": "Mobile Security Apps",
+    "description": "Kali Linux mobile penetration-testing platform.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "UserLAnd",
+    "url": "https://f-droid.org/packages/tech.ula/",
+    "category": "Mobile Security Apps",
+    "description": "Run Linux distros without root.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "ConnectBot",
+    "url": "https://connectbot.org/",
+    "category": "Mobile Security Apps",
+    "description": "SSH into servers from your phone.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "YouTube walkthrough",
+    "url": "https://www.youtube.com/watch?v=Lqu-G7sqClA",
+    "category": "Mobile Security Apps",
+    "description": "Video companion to the mobile guide.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "Fing",
+    "url": "https://www.fing.com/",
+    "category": "Mobile Security Apps",
+    "description": "Network discovery and device scanning.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "Network Analyzer",
+    "url": "https://techet.net/netanalyzer/",
+    "category": "Mobile Security Apps",
+    "description": "Scan networks, ports, DNS, and routes.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "PortDroid",
+    "url": "https://sec.stealthcopter.com/portdroid/",
+    "category": "Mobile Security Apps",
+    "description": "Port scanning and network utilities.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "WiFiman",
+    "url": "https://ui.com/download/app/wifiman",
+    "category": "Mobile Security Apps",
+    "description": "Wi-Fi and network analysis.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "WiFi Analyzer",
+    "url": "https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer",
+    "category": "Mobile Security Apps",
+    "description": "Check channels, signal, and congestion.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "PCAPdroid",
+    "url": "https://github.com/emanuele-f/PCAPdroid",
+    "category": "Mobile Security Apps",
+    "description": "Capture and inspect network traffic, no root required.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "Reqable",
+    "url": "https://reqable.com/",
+    "category": "Mobile Security Apps",
+    "description": "Inspect HTTP/S traffic and test APIs.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "Rethink DNS + Firewall",
+    "url": "https://github.com/celzero/rethink-app",
+    "category": "Mobile Security Apps",
+    "description": "Block connections and filter DNS.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "WireGuard",
+    "url": "https://www.wireguard.com/",
+    "category": "Mobile Security Apps",
+    "description": "Fast VPN client for accessing labs securely.",
+    "level": "Intermediate",
+    "cost": "Open source",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "Aegis Authenticator",
+    "url": "https://getaegis.app/",
+    "category": "Mobile Security Apps",
+    "description": "Open-source TOTP authenticator.",
+    "level": "Intermediate",
+    "cost": "Open source",
+    "platform": "Android",
+    "pick": false
+  },
+  {
+    "title": "Feedly",
+    "url": "https://feedly.com",
+    "category": "Get Dangerously Informed",
+    "description": "Organize subscriptions into a personal reading list.",
+    "level": "Beginner",
+    "cost": "Freemium",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "feedly.com/i/cortex",
+    "url": "https://feedly.com/i/cortex",
+    "category": "Get Dangerously Informed",
+    "description": "Import your feed subscriptions into Feedly.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com",
+    "category": "Get Dangerously Informed",
+    "description": "Breaking news, malware, and breaches.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "The Hacker News",
+    "url": "https://thehackernews.com",
+    "category": "Get Dangerously Informed",
+    "description": "Rapid-fire vulns, malware, and campaigns.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "The Register (Security)",
+    "url": "https://www.theregister.com/security/",
+    "category": "Get Dangerously Informed",
+    "description": "Fast, blunt, often first with the take.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "CyberScoop",
+    "url": "https://cyberscoop.com",
+    "category": "Get Dangerously Informed",
+    "description": "Policy, government, and industry cyber news.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Dark Reading",
+    "url": "https://www.darkreading.com",
+    "category": "Get Dangerously Informed",
+    "description": "Technical news meets the enterprise side.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Security Affairs",
+    "url": "https://securityaffairs.com",
+    "category": "Get Dangerously Informed",
+    "description": "High-volume coverage from Pierluigi Paganini.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "IT Security Guru",
+    "url": "https://www.itsecurityguru.org",
+    "category": "Get Dangerously Informed",
+    "description": "Quick daily industry roundups.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "The CyberWire",
+    "url": "https://thecyberwire.com",
+    "category": "Get Dangerously Informed",
+    "description": "Tight daily brief of what happened and why.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Krebs on Security",
+    "url": "https://krebsonsecurity.com",
+    "category": "Get Dangerously Informed",
+    "description": "Investigative stories nobody else breaks.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Schneier on Security",
+    "url": "https://www.schneier.com",
+    "category": "Get Dangerously Informed",
+    "description": "Security, policy, and the bigger picture.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Risky Business",
+    "url": "https://risky.biz",
+    "category": "Get Dangerously Informed",
+    "description": "Sharp news and analysis from people who know.",
+    "level": "Beginner",
+    "cost": "Free",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "CISO MAG",
+    "url": "https://cisomag.com",
+    "category": "Get Dangerously Informed",
+    "description": "Leadership and enterprise security angle.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "CrowdStrike Blog",
+    "url": "https://www.crowdstrike.com/blog/",
+    "category": "Get Dangerously Informed",
+    "description": "Threat-actor tracking and incident research.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Malwarebytes",
+    "url": "https://www.malwarebytes.com/blog",
+    "category": "Get Dangerously Informed",
+    "description": "Approachable malware and threat coverage.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Microsoft Security Blog",
+    "url": "https://www.microsoft.com/en-us/security/blog/",
+    "category": "Get Dangerously Informed",
+    "description": "Microsoft threat research and incident reports.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Tenable Blog",
+    "url": "https://www.tenable.com/blog",
+    "category": "Get Dangerously Informed",
+    "description": "Vulnerability management and disclosure research.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Darknet",
+    "url": "https://www.darknet.org.uk",
+    "category": "Get Dangerously Informed",
+    "description": "Hacking tools and offensive-security news.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "CISA Advisories",
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+    "category": "Get Dangerously Informed",
+    "description": "Official US advisories and ICS alerts.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "CISA Alerts",
+    "url": "https://www.cisa.gov/news-events/alerts",
+    "category": "Get Dangerously Informed",
+    "description": "Time-sensitive US government alerts.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "CISA Known Exploited Vulnerabilities / CISA KEV catalog",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "category": "Get Dangerously Informed",
+    "description": "Check whether a vulnerability is being exploited in the wild when deciding what to patch first.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "CERT/CC Vulnerability Notes",
+    "url": "https://www.kb.cert.org/vuls/",
+    "category": "Get Dangerously Informed",
+    "description": "Newly published, coordinated vuln disclosures.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "SANS Internet Storm Center",
+    "url": "https://isc.sans.edu",
+    "category": "Get Dangerously Informed",
+    "description": "Daily handler diaries on active threats.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Apple Security Updates",
+    "url": "https://support.apple.com/en-us/100100",
+    "category": "Get Dangerously Informed",
+    "description": "Every Apple security patch as it ships.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Detection Engineering Weekly",
+    "url": "https://www.detectionengineering.net/",
+    "category": "Get Dangerously Informed",
+    "description": "Zack Allen's roundup for people who write and maintain detections.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "tl;dr sec",
+    "url": "https://tldrsec.com",
+    "category": "Get Dangerously Informed",
+    "description": "The best weekly roundup, strong on appsec.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "FTC Consumer Alerts",
+    "url": "https://consumer.ftc.gov/consumer-alerts",
+    "category": "Get Dangerously Informed",
+    "description": "Scam warnings you can send to your family. Read online or subscribe by email.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "Risky Business News",
+    "url": "https://news.risky.biz",
+    "category": "Get Dangerously Informed",
+    "description": "Sharp daily and weekly news brief.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Unsupervised Learning",
+    "url": "https://newsletter.danielmiessler.com",
+    "category": "Get Dangerously Informed",
+    "description": "Security, AI, and where they meet.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Return on Security",
+    "url": "https://www.returnonsecurity.com",
+    "category": "Get Dangerously Informed",
+    "description": "The business and funding side of cyber.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "SANS NewsBites",
+    "url": "https://www.sans.org/newsletters/newsbites/",
+    "category": "Get Dangerously Informed",
+    "description": "Twice-weekly summary with expert notes.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Darknet Diaries",
+    "url": "https://darknetdiaries.com",
+    "category": "Get Dangerously Informed",
+    "description": "The best storytelling in security.",
+    "level": "Beginner",
+    "cost": "Free",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Smashing Security",
+    "url": "https://www.smashingsecurity.com",
+    "category": "Get Dangerously Informed",
+    "description": "News with a sense of humor.",
+    "level": "Beginner",
+    "cost": "Free",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Security Now",
+    "url": "https://twit.tv/shows/security-now",
+    "category": "Get Dangerously Informed",
+    "description": "Longer technical discussions. Included in the podcast folder.",
+    "level": "Beginner",
+    "cost": "Free",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Malicious Life",
+    "url": "https://malicious.life",
+    "category": "Get Dangerously Informed",
+    "description": "Archive. Listen for the history behind major incidents.",
+    "level": "Beginner",
+    "cost": "Free",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Google Threat Intelligence (Mandiant)",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence",
+    "category": "Get Dangerously Informed",
+    "description": "Frontline incident and actor research.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Cisco Talos",
+    "url": "https://blog.talosintelligence.com",
+    "category": "Get Dangerously Informed",
+    "description": "Deep technical write-ups and vuln research.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Google Project Zero",
+    "url": "https://googleprojectzero.blogspot.com",
+    "category": "Get Dangerously Informed",
+    "description": "The gold standard in vuln research.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Citizen Lab",
+    "url": "https://citizenlab.ca",
+    "category": "Get Dangerously Informed",
+    "description": "Spyware and surveillance research.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "404 Media",
+    "url": "https://www.404media.co",
+    "category": "Get Dangerously Informed",
+    "description": "Journalist-owned, breaks the stories others won't.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Zero Day (Kim Zetter)",
+    "url": "https://www.zetter-zeroday.com",
+    "category": "Get Dangerously Informed",
+    "description": "Long-form national-security cyber reporting.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Verizon DBIR",
+    "url": "https://www.verizon.com/business/resources/reports/dbir/",
+    "category": "Get Dangerously Informed",
+    "description": "Read the methodology and industry breakdown before applying a percentage to your own workplace.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "FBI IC3 annual reports",
+    "url": "https://www.ic3.gov/AnnualReport/Reports",
+    "category": "Get Dangerously Informed",
+    "description": "Check the year and the losses people reported to the FBI. The totals only cover what gets reported.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Bruce Schneier’s Crypto-Gram",
+    "url": "https://www.schneier.com/crypto-gram/",
+    "category": "Get Dangerously Informed",
+    "description": "A monthly security newsletter with a public archive. Follow the source links to see what informed the commentary.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "OSINT Framework",
+    "url": "https://osintframework.com",
+    "category": "The OSINT Arsenal",
+    "description": "Categorized directory of OSINT tools for any lead.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "IntelTechniques",
+    "url": "https://inteltechniques.com",
+    "category": "The OSINT Arsenal",
+    "description": "Michael Bazzell's tools, search engines, and workbooks.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "SpiderFoot",
+    "url": "https://github.com/smicallef/spiderfoot",
+    "category": "The OSINT Arsenal",
+    "description": "Automated recon across 200+ modules. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Maltego",
+    "url": "https://www.maltego.com",
+    "category": "The OSINT Arsenal",
+    "description": "Link-analysis graphs for entities and relationships. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Recon-ng",
+    "url": "https://github.com/lanmaster53/recon-ng",
+    "category": "The OSINT Arsenal",
+    "description": "Modular, scriptable reconnaissance framework. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Synapsint",
+    "url": "https://synapsint.com",
+    "category": "The OSINT Arsenal",
+    "description": "Unified report from many OSINT sources at once.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "OSINT.sh",
+    "url": "https://osint.sh",
+    "category": "The OSINT Arsenal",
+    "description": "All-in-one bundle of quick lookup tools.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Shodan",
+    "url": "https://www.shodan.io",
+    "category": "The OSINT Arsenal",
+    "description": "Search engine for internet-connected devices.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Censys",
+    "url": "https://search.censys.io",
+    "category": "The OSINT Arsenal",
+    "description": "Attack-surface search across hosts and certs.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "crt.sh",
+    "url": "https://crt.sh",
+    "category": "The OSINT Arsenal",
+    "description": "Certificate transparency search for subdomains.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "DNSdumpster",
+    "url": "https://dnsdumpster.com",
+    "category": "The OSINT Arsenal",
+    "description": "Free DNS recon and subdomain mapping.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "ViewDNS.info",
+    "url": "https://viewdns.info",
+    "category": "The OSINT Arsenal",
+    "description": "DNS, WHOIS, and reverse-IP lookups in one place.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "SecurityTrails",
+    "url": "https://securitytrails.com",
+    "category": "The OSINT Arsenal",
+    "description": "Historical DNS and IP records. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "theHarvester",
+    "url": "https://github.com/laramies/theHarvester",
+    "category": "The OSINT Arsenal",
+    "description": "Emails, subdomains, and names from public sources.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Wappalyzer",
+    "url": "https://www.wappalyzer.com",
+    "category": "The OSINT Arsenal",
+    "description": "Fingerprint the tech stack behind a website.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Wayback Machine",
+    "url": "https://archive.org/web",
+    "category": "The OSINT Arsenal",
+    "description": "Historical snapshots of pages and deleted content.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Hunter",
+    "url": "https://hunter.io",
+    "category": "The OSINT Arsenal",
+    "description": "Find and verify professional email addresses.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Intelligence X / Phonebook.cz",
+    "url": "https://phonebook.cz",
+    "category": "The OSINT Arsenal",
+    "description": "Enumerate emails and subdomains for a domain.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Holehe",
+    "url": "https://github.com/megadose/holehe",
+    "category": "The OSINT Arsenal",
+    "description": "Check which sites an email is registered on. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "WhatsMyName",
+    "url": "https://whatsmyname.app",
+    "category": "The OSINT Arsenal",
+    "description": "Enumerate a username across hundreds of sites. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Sherlock",
+    "url": "https://github.com/sherlock-project/sherlock",
+    "category": "The OSINT Arsenal",
+    "description": "Hunt usernames across social networks. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Maigret",
+    "url": "https://github.com/soxoj/maigret",
+    "category": "The OSINT Arsenal",
+    "description": "Profile a username and pull page details. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Instant Username Search",
+    "url": "https://instantusername.com",
+    "category": "The OSINT Arsenal",
+    "description": "Fast availability check across platforms.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Social Catfish",
+    "url": "https://socialcatfish.com",
+    "category": "The OSINT Arsenal",
+    "description": "Verify identities and reverse-search profiles.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Spokeo",
+    "url": "https://www.spokeo.com",
+    "category": "The OSINT Arsenal",
+    "description": "People search across public records and social. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "That'sThem",
+    "url": "https://thatsthem.com",
+    "category": "The OSINT Arsenal",
+    "description": "Free reverse lookups by name, email, phone, IP. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "FamilyTreeNow",
+    "url": "https://www.familytreenow.com",
+    "category": "The OSINT Arsenal",
+    "description": "Free genealogy and public-records search.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Search People Free",
+    "url": "https://www.searchpeoplefree.com",
+    "category": "The OSINT Arsenal",
+    "description": "Free people and contact lookups.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Yandex Images",
+    "url": "https://yandex.com/images",
+    "category": "The OSINT Arsenal",
+    "description": "Strongest general reverse-image search. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "PimEyes",
+    "url": "https://pimeyes.com",
+    "category": "The OSINT Arsenal",
+    "description": "Face-recognition search across the web. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "FaceCheck.id",
+    "url": "https://facecheck.id",
+    "category": "The OSINT Arsenal",
+    "description": "Reverse face search engine.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "TinEye",
+    "url": "https://tineye.com",
+    "category": "The OSINT Arsenal",
+    "description": "Reverse-image search with match history. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "ExifTool",
+    "url": "https://exiftool.org",
+    "category": "The OSINT Arsenal",
+    "description": "Read metadata and geotags from media. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "PhoneInfoga",
+    "url": "https://github.com/sundowndev/phoneinfoga",
+    "category": "The OSINT Arsenal",
+    "description": "Scan and footprint phone numbers. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Truecaller",
+    "url": "https://www.truecaller.com",
+    "category": "The OSINT Arsenal",
+    "description": "Caller ID and number-to-name lookup. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Google Earth Pro",
+    "url": "https://earth.google.com",
+    "category": "The OSINT Arsenal",
+    "description": "Historical imagery, measurement, 3D terrain. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Snap Map",
+    "url": "https://map.snapchat.com",
+    "category": "The OSINT Arsenal",
+    "description": "Public Snapchat activity by location.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Mapillary",
+    "url": "https://www.mapillary.com",
+    "category": "The OSINT Arsenal",
+    "description": "Crowdsourced street-level imagery. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "WiGLE",
+    "url": "https://wigle.net",
+    "category": "The OSINT Arsenal",
+    "description": "Wi-Fi network geolocation database. new",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Google Hacking DB",
+    "url": "https://www.exploit-db.com/google-hacking-database",
+    "category": "The OSINT Arsenal",
+    "description": "Dorks that surface exposed files and portals.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "awesome-shodan-queries",
+    "url": "https://github.com/jakejarvis/awesome-shodan-queries",
+    "category": "The OSINT Arsenal",
+    "description": "Curated Shodan searches worth bookmarking.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Threat Intelligence Platform",
+    "url": "https://threatintelligenceplatform.com",
+    "category": "The OSINT Arsenal",
+    "description": "Combined threat and infrastructure intel.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "FIRST CVSS 4.0 user guide",
+    "url": "https://www.first.org/cvss/v4.0/user-guide",
+    "category": "Vulnerability Management & Patching",
+    "description": "Read the factors behind a severity score before using it to set a deadline.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "FIRST EPSS",
+    "url": "https://www.first.org/epss/",
+    "category": "Vulnerability Management & Patching",
+    "description": "Understand the estimated probability of exploitation in the wild over the next 30 days. That estimate applies to a vulnerability, not your particular system.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "NIST enterprise patch management",
+    "url": "https://csrc.nist.gov/pubs/sp/800/40/r4/final",
+    "category": "Vulnerability Management & Patching",
+    "description": "Agree on responsibilities for routine updates, emergency changes and exceptions.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Ubuntu Security Notices",
+    "url": "https://ubuntu.com/security/notices",
+    "category": "Vulnerability Management & Patching",
+    "description": "Check whether the fix applies to your Ubuntu release and which package version contains it.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Linux",
+    "pick": false
+  },
+  {
+    "title": "Windows release health",
+    "url": "https://learn.microsoft.com/en-us/windows/release-health/",
+    "category": "Vulnerability Management & Patching",
+    "description": "Look up known issues that could affect a rollout and the status of any resolutions.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "TryHackMe",
+    "url": "https://tryhackme.com",
+    "category": "Practice Hacking (Legally)",
+    "description": "Beginner · Free and paid rooms · Account required. Start with networking and operating systems.",
+    "level": "Beginner",
+    "cost": "Freemium · Account required",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "Hack The Box",
+    "url": "https://www.hackthebox.com",
+    "category": "Practice Hacking (Legally)",
+    "description": "Realistic machines to break into once you want a real challenge.",
+    "level": "Intermediate",
+    "cost": "Freemium",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "PortSwigger Web Security Academy",
+    "url": "https://portswigger.net/web-security",
+    "category": "Practice Hacking (Legally)",
+    "description": "The free web-hacking course from the makers of Burp Suite.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "OverTheWire",
+    "url": "https://overthewire.org/wargames/",
+    "category": "Practice Hacking (Legally)",
+    "description": "Classic Linux and privilege-escalation wargames over SSH.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "pwn.college",
+    "url": "https://pwn.college/",
+    "category": "Practice Hacking (Legally)",
+    "description": "Free university-grade offensive security, from Arizona State.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "picoCTF",
+    "url": "https://picoctf.org/",
+    "category": "Practice Hacking (Legally)",
+    "description": "Beginner-friendly capture-the-flag challenges you can start today.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Blue Team Labs Online",
+    "url": "https://blueteamlabs.online/",
+    "category": "Practice Hacking (Legally)",
+    "description": "The defensive side: investigations, DFIR, and SOC-style challenges.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "CyberDefenders",
+    "url": "https://cyberdefenders.org",
+    "category": "Practice Hacking (Legally)",
+    "description": "Practice incident analysis in a dedicated training environment.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Incogni",
+    "url": "https://incogni.com",
+    "category": "Disappear From the Internet",
+    "description": "Automated removal across hundreds of data brokers.",
+    "level": "Beginner",
+    "cost": "Paid",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "DeleteMe",
+    "url": "https://joindeleteme.com",
+    "category": "Disappear From the Internet",
+    "description": "Human-assisted removals with recurring re-scans.",
+    "level": "Beginner",
+    "cost": "Paid",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Optery",
+    "url": "https://www.optery.com",
+    "category": "Disappear From the Internet",
+    "description": "Removal with a genuinely useful free exposure scan.",
+    "level": "Beginner",
+    "cost": "Freemium",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "EasyOptOuts",
+    "url": "https://easyoptouts.com",
+    "category": "Disappear From the Internet",
+    "description": "Cheap, effective, no-frills automated opt-outs.",
+    "level": "Beginner",
+    "cost": "Paid",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Kanary",
+    "url": "https://www.kanary.com",
+    "category": "Disappear From the Internet",
+    "description": "Removals plus ongoing monitoring and alerts.",
+    "level": "Beginner",
+    "cost": "Paid",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "California DROP",
+    "url": "https://privacy.ca.gov/drop/",
+    "category": "Disappear From the Internet",
+    "description": "Official free one-stop opt-out for CA residents.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Big Ass Data Broker Opt-Out List",
+    "url": "https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List",
+    "category": "Disappear From the Internet",
+    "description": "The canonical manual opt-out link list.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Global Privacy Control",
+    "url": "https://globalprivacycontrol.org/",
+    "category": "Disappear From the Internet",
+    "description": "Ask sites to stop selling or sharing your data through a browser setting. Support and legal effect vary.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "JustDeleteMe",
+    "url": "https://justdeleteme.xyz",
+    "category": "Disappear From the Internet",
+    "description": "Direct links to delete accounts on any service.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "AccountKiller",
+    "url": "https://www.accountkiller.com",
+    "category": "Disappear From the Internet",
+    "description": "How to remove or deactivate accounts anywhere.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Google Results About You",
+    "url": "https://myactivity.google.com/results-about-you",
+    "category": "Disappear From the Internet",
+    "description": "Find and request removal of your info from Search.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "FTC account recovery guide",
+    "url": "https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account",
+    "category": "Disappear From the Internet",
+    "description": "Someone got into your email or social account? Start here to get it back and check what changed.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "F-Secure Identity",
+    "url": "https://www.f-secure.com/en/identity-theft-checker",
+    "category": "Disappear From the Internet",
+    "description": "Free exposure and identity-theft checker.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Brave",
+    "url": "https://brave.com",
+    "category": "Disappear From the Internet",
+    "description": "Chromium browser with blocking built in.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Mullvad Browser",
+    "url": "https://mullvad.net/en/browser",
+    "category": "Disappear From the Internet",
+    "description": "Tor-hardened browser for anti-fingerprinting.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Firefox",
+    "url": "https://www.mozilla.org/firefox",
+    "category": "Disappear From the Internet",
+    "description": "Configurable, privacy-respecting mainstream browser.",
+    "level": "Beginner",
+    "cost": "Open source",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "DuckDuckGo",
+    "url": "https://duckduckgo.com",
+    "category": "Disappear From the Internet",
+    "description": "Search that does not track or profile you.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Startpage",
+    "url": "https://www.startpage.com",
+    "category": "Disappear From the Internet",
+    "description": "Google results without the tracking.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Mullvad VPN",
+    "url": "https://mullvad.net",
+    "category": "Disappear From the Internet",
+    "description": "Anonymous accounts, flat price, no email needed.",
+    "level": "Beginner",
+    "cost": "Paid",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Proton VPN",
+    "url": "https://protonvpn.com",
+    "category": "Disappear From the Internet",
+    "description": "Audited, has a real free tier.",
+    "level": "Beginner",
+    "cost": "Freemium",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "IVPN",
+    "url": "https://www.ivpn.net",
+    "category": "Disappear From the Internet",
+    "description": "Privacy-first, no-logs, strong transparency.",
+    "level": "Beginner",
+    "cost": "Paid",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "uBlock Origin",
+    "url": "https://ublockorigin.com",
+    "category": "Disappear From the Internet",
+    "description": "The gold-standard content and tracker blocker.",
+    "level": "Beginner",
+    "cost": "Open source",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Privacy Badger",
+    "url": "https://privacybadger.org",
+    "category": "Disappear From the Internet",
+    "description": "EFF tracker blocker that learns as you browse.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "NextDNS",
+    "url": "https://nextdns.io",
+    "category": "Disappear From the Internet",
+    "description": "DNS-level blocking across all your devices.",
+    "level": "Beginner",
+    "cost": "Freemium",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Pi-hole",
+    "url": "https://pi-hole.net",
+    "category": "Disappear From the Internet",
+    "description": "Network-wide ad and tracker blocking at home.",
+    "level": "Beginner",
+    "cost": "Open source",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Proton Mail",
+    "url": "https://proton.me/mail",
+    "category": "Disappear From the Internet",
+    "description": "End-to-end encrypted email.",
+    "level": "Beginner",
+    "cost": "Freemium",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Tuta",
+    "url": "https://tuta.com",
+    "category": "Disappear From the Internet",
+    "description": "Encrypted email, open source, cheap.",
+    "level": "Beginner",
+    "cost": "Freemium",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "SimpleLogin",
+    "url": "https://simplelogin.io",
+    "category": "Disappear From the Internet",
+    "description": "Unlimited email aliases that forward to you.",
+    "level": "Beginner",
+    "cost": "Freemium",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Firefox Relay",
+    "url": "https://relay.firefox.com",
+    "category": "Disappear From the Internet",
+    "description": "Mask your email and phone number at signup.",
+    "level": "Beginner",
+    "cost": "Freemium",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "addy.io",
+    "url": "https://addy.io",
+    "category": "Disappear From the Internet",
+    "description": "Open-source anonymous email aliasing.",
+    "level": "Beginner",
+    "cost": "Freemium",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Signal",
+    "url": "https://signal.org",
+    "category": "Disappear From the Internet",
+    "description": "The standard for private, encrypted messaging.",
+    "level": "Beginner",
+    "cost": "Open source",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Session",
+    "url": "https://getsession.org",
+    "category": "Disappear From the Internet",
+    "description": "Encrypted chat with no phone number required.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Molly",
+    "url": "https://molly.im",
+    "category": "Disappear From the Internet",
+    "description": "Hardened Signal fork for higher-risk users.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "2FA Directory",
+    "url": "https://2fa.directory/",
+    "category": "Disappear From the Internet",
+    "description": "Check which sign-in methods a service supports before you set up 2FA.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Proton Pass",
+    "url": "https://proton.me/pass",
+    "category": "Disappear From the Internet",
+    "description": "Password manager with built-in email aliases.",
+    "level": "Beginner",
+    "cost": "Freemium",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "2FAS",
+    "url": "https://2fas.com",
+    "category": "Disappear From the Internet",
+    "description": "Simple open-source 2FA app (iOS/Android).",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Credit freeze",
+    "url": "https://www.usa.gov/credit-freeze",
+    "category": "Disappear From the Internet",
+    "description": "Freeze your credit at all three bureaus, free.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Privacy.com",
+    "url": "https://privacy.com",
+    "category": "Disappear From the Internet",
+    "description": "Virtual, single-use card numbers.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "IdentityTheft.gov",
+    "url": "https://www.identitytheft.gov",
+    "category": "Disappear From the Internet",
+    "description": "Official FTC recovery plan if you are hit.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Apple recovery contact",
+    "url": "https://support.apple.com/en-us/102641",
+    "category": "Disappear From the Internet",
+    "description": "Choose someone who can help you get back in without giving them your password.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Apple Legacy Contact",
+    "url": "https://support.apple.com/en-us/102631",
+    "category": "Disappear From the Internet",
+    "description": "Check which data someone can request after your death and what paperwork they’ll need.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Google Inactive Account Manager",
+    "url": "https://support.google.com/accounts/answer/3036546?hl=en",
+    "category": "Disappear From the Internet",
+    "description": "Decide who gets notified and what to share after inactivity. Inactivity can happen for plenty of reasons.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "iCloud backup",
+    "url": "https://support.apple.com/en-us/108366",
+    "category": "Disappear From the Internet",
+    "description": "Check when the last successful backup ran before you replace a phone.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "FTC family emergency scams",
+    "url": "https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money",
+    "category": "Disappear From the Internet",
+    "description": "Agree to call each other back on a saved number before sending money in an emergency.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Consumer Reports Security Planner",
+    "url": "https://securityplanner.consumerreports.org/",
+    "category": "Disappear From the Internet",
+    "description": "Answer a few questions and get a privacy plan that fits how you use your devices.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Privacy Guides",
+    "url": "https://www.privacyguides.org",
+    "category": "Disappear From the Internet",
+    "description": "The best independent hub for private tools.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "r/privacy",
+    "url": "https://www.reddit.com/r/privacy",
+    "category": "Disappear From the Internet",
+    "description": "Active community tracking what works now.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Inventory a fictional business",
+    "url": "https://csrc.nist.gov/pubs/sp/1300/final",
+    "category": "Cybersecurity Projects to Build",
+    "description": "Use the NIST guide to list what the business relies on. Pick three things to fix first and explain why.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Enterprise Zapp",
+    "url": "https://github.com/scottalt/Enterprise-Zapp",
+    "category": "Cybersecurity Projects to Build",
+    "description": "I kept hitting the same issues at work, so I built this to solve them. A real problem turned into a real project.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Threat Terminal",
+    "url": "https://github.com/scottalt/ai-email-threat-research",
+    "category": "Cybersecurity Projects to Build",
+    "description": "AI-driven email threat research. Scratching a security itch and shipping it.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Sigma documentation",
+    "url": "https://sigmahq.io/docs/",
+    "category": "Cybersecurity Projects to Build",
+    "description": "Writing your first Sigma rule? Check the format and which logs the rule needs.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "NIST SP 800-61 Rev. 3",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+    "category": "Incident Response & Recovery",
+    "description": "Use this to review who makes decisions before, during and after an incident.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "FTC breach response guide",
+    "url": "https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business",
+    "category": "Incident Response & Recovery",
+    "description": "A US business guide to securing systems and working out who needs to be notified.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "UK NCSC incident management",
+    "url": "https://www.ncsc.gov.uk/collection/incident-management",
+    "category": "Incident Response & Recovery",
+    "description": "Check who takes the lead and how the team will communicate if normal channels are down.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Microsoft phishing playbook",
+    "url": "https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-phishing",
+    "category": "Incident Response & Recovery",
+    "description": "Trace a reported message across Microsoft 365 and work out who else received it.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "Microsoft compromised application playbook",
+    "url": "https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-compromised-malicious-app",
+    "category": "Incident Response & Recovery",
+    "description": "Review unexpected app permissions with an authorized tenant administrator.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "NIST recovery guide",
+    "url": "https://csrc.nist.gov/pubs/sp/800/184/final",
+    "category": "Incident Response & Recovery",
+    "description": "Decide which services have to come back first and how you’ll test recovery.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "AWS Backup restore testing",
+    "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/restore-testing.html",
+    "category": "Incident Response & Recovery",
+    "description": "Check whether a backup can be restored and plan how to validate the restored data.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "AWS",
+    "pick": false
+  },
+  {
+    "title": "Google SRE postmortems",
+    "url": "https://sre.google/sre-book/postmortem-culture/",
+    "category": "Incident Response & Recovery",
+    "description": "See how to turn a timeline into follow-up work without blaming the person who reported the problem.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": true
+  },
+  {
+    "title": "NIST exercise guide",
+    "url": "https://csrc.nist.gov/pubs/sp/800/84/final",
+    "category": "Incident Response & Recovery",
+    "description": "An older planning reference for setting an exercise objective, assigning roles and reviewing the result.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Google SRE incident roles",
+    "url": "https://sre.google/sre-book/managing-incidents/",
+    "category": "Incident Response & Recovery",
+    "description": "Separate the person coordinating the incident from the people restoring service and sharing updates.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Atlassian communication templates",
+    "url": "https://www.atlassian.com/incident-management/incident-communication/templates",
+    "category": "Incident Response & Recovery",
+    "description": "Adapt a status update to explain what people can still do and when they’ll hear from you again.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "AWS recovery validation",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_backing_up_data_periodic_recovery_testing_data.html",
+    "category": "Incident Response & Recovery",
+    "description": "Check that the restored data is usable and record how long recovery actually took.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "AWS",
+    "pick": false
+  },
+  {
+    "title": "scottaltiparmak.com/resume-templates",
+    "url": "https://scottaltiparmak.com/resume-templates",
+    "category": "Cybersecurity Resume Templates",
+    "description": "Download résumé templates for different career stages.",
+    "level": "Beginner",
+    "cost": "Free",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "CyberSeek",
+    "url": "https://www.cyberseek.org/pathway.html",
+    "category": "Cybersecurity Resume Templates",
+    "description": "Explore roles and skills in the US cybersecurity job market.",
+    "level": "Beginner",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "OpenSSF Scorecard",
+    "url": "https://openssf.org/projects/scorecard/",
+    "category": "Software Supply Chain Security",
+    "description": "Look at individual project maintenance and security checks before relying on a single score.",
+    "level": "Advanced",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "OpenSSF best practices criteria",
+    "url": "https://www.bestpractices.dev/en/criteria/0",
+    "category": "Software Supply Chain Security",
+    "description": "Review how a project handles releases, testing and vulnerability reports.",
+    "level": "Advanced",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "npm package provenance",
+    "url": "https://docs.npmjs.com/generating-provenance-statements/",
+    "category": "Software Supply Chain Security",
+    "description": "Understand how a package can be linked to its source and build environment.",
+    "level": "Advanced",
+    "cost": "Free reading",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "GitHub artifact attestations",
+    "url": "https://docs.github.com/en/actions/concepts/security/artifact-attestations",
+    "category": "Software Supply Chain Security",
+    "description": "See what evidence connects a build artifact to a particular workflow.",
+    "level": "Advanced",
+    "cost": "Free reading",
+    "platform": "GitHub",
+    "pick": false
+  },
+  {
+    "title": "Application ownership register",
+    "url": "https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/blob/main/templates/application-ownership.csv",
+    "category": "Security engineering templates",
+    "description": "Before a handoff, identify the backup owner and what needs to keep working.",
+    "level": "Intermediate",
+    "cost": "Free",
+    "platform": "Spreadsheet",
+    "pick": false
+  },
+  {
+    "title": "Security design review",
+    "url": "https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/blob/main/templates/security-design-review.md",
+    "category": "Security engineering templates",
+    "description": "Decide what has to be true before a change ships.",
+    "level": "Intermediate",
+    "cost": "Free",
+    "platform": "Markdown",
+    "pick": false
+  },
+  {
+    "title": "Access review workbook",
+    "url": "https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/blob/main/templates/access-review.xlsx",
+    "category": "Security engineering templates",
+    "description": "Record one account and role per row. Choose a decision and mark it verified only after checking effective access.",
+    "level": "Intermediate",
+    "cost": "Free",
+    "platform": "Spreadsheet",
+    "pick": false
+  },
+  {
+    "title": "Incident timeline",
+    "url": "https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/blob/main/templates/incident-timeline.csv",
+    "category": "Security engineering templates",
+    "description": "Separate when an event happened from when you learned about it. Keep open questions visible.",
+    "level": "Intermediate",
+    "cost": "Free",
+    "platform": "Spreadsheet",
+    "pick": false
+  },
+  {
+    "title": "Vulnerability prioritization worksheet",
+    "url": "https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/blob/main/templates/vulnerability-prioritization.csv",
+    "category": "Security engineering templates",
+    "description": "Explain why one fix comes first and how you will verify it.",
+    "level": "Intermediate",
+    "cost": "Free",
+    "platform": "Spreadsheet",
+    "pick": false
+  },
+  {
+    "title": "Security exception register",
+    "url": "https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/blob/main/templates/security-exceptions.csv",
+    "category": "Security engineering templates",
+    "description": "Give temporary exceptions an owner, an expiry date and a way to close them.",
+    "level": "Intermediate",
+    "cost": "Free",
+    "platform": "Spreadsheet",
+    "pick": false
+  },
+  {
+    "title": "Backup restoration checklist",
+    "url": "https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/blob/main/templates/backup-restoration.md",
+    "category": "Security engineering templates",
+    "description": "Check how long recovery took and how much data you lost.",
+    "level": "Intermediate",
+    "cost": "Free",
+    "platform": "Markdown",
+    "pick": false
+  },
+  {
+    "title": "Career project notes",
+    "url": "https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/blob/main/templates/career-project.md",
+    "category": "Security engineering templates",
+    "description": "Turn a personal project into an interview story you can back up.",
+    "level": "Intermediate",
+    "cost": "Free",
+    "platform": "Markdown",
+    "pick": false
+  },
+  {
+    "title": "Ubuntu automatic updates",
+    "url": "https://documentation.ubuntu.com/server/how-to/software/automatic-updates/",
+    "category": "Linux & macOS",
+    "description": "Check which updates are eligible, where the logs live and when a reboot might happen.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "Linux",
+    "pick": false
+  },
+  {
+    "title": "systemd journal reference",
+    "url": "https://www.freedesktop.org/software/systemd/man/latest/journalctl.html",
+    "category": "Linux & macOS",
+    "description": "Find the log entries for a service during the previous boot, if the journal retained them.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Linux",
+    "pick": false
+  },
+  {
+    "title": "Apple Activity Monitor",
+    "url": "https://support.apple.com/guide/activity-monitor/welcome/mac",
+    "category": "Linux & macOS",
+    "description": "See which process is using memory, CPU or disk when a Mac slows down.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "macOS",
+    "pick": false
+  },
+  {
+    "title": "Apple FileVault",
+    "url": "https://support.apple.com/guide/mac-help/protect-data-on-your-mac-with-filevault-mh11785/mac",
+    "category": "Linux & macOS",
+    "description": "Understand the recovery options before turning on disk encryption.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "macOS",
+    "pick": false
+  },
+  {
+    "title": "Apple Time Machine",
+    "url": "https://support.apple.com/en-us/104984",
+    "category": "Linux & macOS",
+    "description": "Check when the last backup finished and find the instructions for restoring files.",
+    "level": "Intermediate",
+    "cost": "Free reading",
+    "platform": "macOS",
+    "pick": false
+  },
+  {
+    "title": "Sysinternals Suite",
+    "url": "https://learn.microsoft.com/en-us/sysinternals/",
+    "category": "Free Windows Tools (IT & Security)",
+    "description": "The essential Windows internals kit: Process Explorer, Autoruns, Procmon, PsExec, TCPView.",
+    "level": "Intermediate",
+    "cost": "Free",
+    "platform": "Windows",
+    "pick": false
+  },
+  {
+    "title": "Microsoft PowerToys",
+    "url": "https://learn.microsoft.com/en-us/windows/powertoys/",
+    "category": "Free Windows Tools (IT & Security)",
+    "description": "Free power-user utilities: FancyZones, PowerRename, Run, and more.",
+    "level": "Intermediate",
+    "cost": "Open source",
+    "platform": "Windows",
+    "pick": false
+  },
+  {
+    "title": "Everything (voidtools)",
+    "url": "https://www.voidtools.com/",
+    "category": "Free Windows Tools (IT & Security)",
+    "description": "Instantly search every file name on your drive as you type.",
+    "level": "Intermediate",
+    "cost": "Free",
+    "platform": "Windows",
+    "pick": false
+  },
+  {
+    "title": "Angry IP Scanner",
+    "url": "https://angryip.org/",
+    "category": "Free Windows Tools (IT & Security)",
+    "description": "Open-source scanner that maps every device on your network in seconds.",
+    "level": "Intermediate",
+    "cost": "Free",
+    "platform": "Windows",
+    "pick": false
+  },
+  {
+    "title": "Wireshark",
+    "url": "https://www.wireshark.org/",
+    "category": "Free Windows Tools (IT & Security)",
+    "description": "The standard for capturing and analyzing network traffic.",
+    "level": "Intermediate",
+    "cost": "Open source",
+    "platform": "Windows",
+    "pick": false
+  },
+  {
+    "title": "PuTTY",
+    "url": "https://www.putty.org/",
+    "category": "Free Windows Tools (IT & Security)",
+    "description": "Free SSH and serial client for remote access.",
+    "level": "Intermediate",
+    "cost": "Free",
+    "platform": "Windows",
+    "pick": false
+  },
+  {
+    "title": "Rufus",
+    "url": "https://rufus.ie/",
+    "category": "Free Windows Tools (IT & Security)",
+    "description": "Create bootable USB drives for installs, recovery, and imaging.",
+    "level": "Intermediate",
+    "cost": "Free",
+    "platform": "Windows",
+    "pick": false
+  },
+  {
+    "title": "7-Zip",
+    "url": "https://www.7-zip.org/",
+    "category": "Free Windows Tools (IT & Security)",
+    "description": "Fast, free archiver that opens just about anything.",
+    "level": "Intermediate",
+    "cost": "Open source",
+    "platform": "Windows",
+    "pick": false
+  },
+  {
+    "title": "WinDirStat",
+    "url": "https://windirstat.net/",
+    "category": "Free Windows Tools (IT & Security)",
+    "description": "See exactly what is eating your disk space, visually.",
+    "level": "Intermediate",
+    "cost": "Free",
+    "platform": "Windows",
+    "pick": false
+  },
+  {
+    "title": "Windows Terminal",
+    "url": "https://learn.microsoft.com/en-us/windows/terminal/",
+    "category": "Free Windows Tools (IT & Security)",
+    "description": "The modern terminal for Command Prompt, PowerShell, and WSL.",
+    "level": "Intermediate",
+    "cost": "Open source",
+    "platform": "Windows",
+    "pick": false
+  },
+  {
+    "title": "Notepad++",
+    "url": "https://notepad-plus-plus.org/",
+    "category": "Free Windows Tools (IT & Security)",
+    "description": "Lightweight editor for configs, logs, and quick scripts.",
+    "level": "Intermediate",
+    "cost": "Open source",
+    "platform": "Windows",
+    "pick": false
+  },
+  {
+    "title": "Chocolatey",
+    "url": "https://chocolatey.org/",
+    "category": "Free Windows Tools (IT & Security)",
+    "description": "Install and update software from the command line at scale.",
+    "level": "Intermediate",
+    "cost": "Free",
+    "platform": "Windows",
+    "pick": false
+  },
+  {
+    "title": "CyberChef",
+    "url": "https://gchq.github.io/CyberChef/",
+    "category": "Free Windows Tools (IT & Security)",
+    "description": "The cyber swiss army knife for decoding, encoding, and analysis.",
+    "level": "Intermediate",
+    "cost": "Free",
+    "platform": "Windows",
+    "pick": false
+  },
+  {
+    "title": "HackTricks",
+    "url": "https://book.hacktricks.xyz",
+    "category": "Scott’s picks and original tables",
+    "description": "The offensive-security bible, methodology for everything.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "PayloadsAllTheThings",
+    "url": "https://github.com/swisskyrepo/PayloadsAllTheThings",
+    "category": "Scott’s picks and original tables",
+    "description": "Payloads and bypasses for every vuln class.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "SecLists",
+    "url": "https://github.com/danielmiessler/SecLists",
+    "category": "Scott’s picks and original tables",
+    "description": "The security tester's collection of wordlists.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "GTFOBins",
+    "url": "https://gtfobins.github.io",
+    "category": "Scott’s picks and original tables",
+    "description": "Unix binaries abused to bypass local restrictions.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "LOLBAS",
+    "url": "https://lolbas-project.github.io",
+    "category": "Scott’s picks and original tables",
+    "description": "Living-off-the-land binaries and scripts for Windows.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Exploit-DB",
+    "url": "https://www.exploit-db.com",
+    "category": "Scott’s picks and original tables",
+    "description": "Archive of public exploits and vulnerable software.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Rapid7 Vuln & Exploit DB",
+    "url": "https://www.rapid7.com/db",
+    "category": "Scott’s picks and original tables",
+    "description": "Searchable vulnerability and exploit database.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "AMSI.fail",
+    "url": "https://amsi.fail",
+    "category": "Scott’s picks and original tables",
+    "description": "Generates AMSI bypasses for testing detections.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "winPEAS (PEASS-ng)",
+    "url": "https://github.com/carlospolop/PEASS-ng/tree/master/winPEAS",
+    "category": "Scott’s picks and original tables",
+    "description": "Automated Windows privesc enumeration.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "PrivescCheck",
+    "url": "https://github.com/itm4n/PrivescCheck",
+    "category": "Scott’s picks and original tables",
+    "description": "Lightweight PowerShell privesc checks.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Priv2Admin",
+    "url": "https://github.com/gtworek/Priv2Admin",
+    "category": "Scott’s picks and original tables",
+    "description": "Abuse paths for Windows privileges.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "wesng",
+    "url": "https://github.com/bitsadmin/wesng",
+    "category": "Scott’s picks and original tables",
+    "description": "Windows Exploit Suggester, Next Generation.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Talos File Reputation",
+    "url": "https://talosintelligence.com/talos_file_reputation",
+    "category": "Scott’s picks and original tables",
+    "description": "Cisco Talos hash and file lookup.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "CrackStation",
+    "url": "https://crackstation.net",
+    "category": "Scott’s picks and original tables",
+    "description": "Fast lookup for unsalted password hashes.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "Compiler Explorer",
+    "url": "https://godbolt.org",
+    "category": "Scott’s picks and original tables",
+    "description": "Inspect what compilers emit, great for RE.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
+    "title": "infosec.exchange",
+    "url": "https://infosec.exchange",
+    "category": "Scott’s picks and original tables",
+    "description": "A Mastodon community for security discussions.",
+    "level": "Intermediate",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  }
+]

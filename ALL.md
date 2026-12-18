@@ -7,7 +7,7 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 > **Before you use these tools**
 > Some of these tools can cause real damage. Only test systems you own or have explicit permission to test. Stay within the agreed scope. Keep private files, internal URLs and password reset links out of public scanners. A bookmark is not an endorsement or a guarantee of safety.
 
-[AI & Vibe Coding Security](#guide-ai) · [How Hackers Actually Get In](#guide-attack) · [Career Development & Community](#guide-careers) · [Cloud & Identity Security](#guide-cloud) · [Detection Engineering & SOC](#guide-detection) · [Security Engineering Standards & Frameworks](#guide-frameworks) · [Study Real Attacks](#guide-learn) · [Mobile Security Apps](#guide-mobile) · [Get Dangerously Informed](#guide-news) · [The OSINT Arsenal](#guide-osint) · [Practice Hacking (Legally)](#guide-practice) · [Disappear From the Internet](#guide-privacy) · [Cybersecurity Projects to Build](#guide-projects) · [Incident Response & Recovery](#guide-response) · [Cybersecurity Resume Templates](#guide-resume) · [Free Windows Tools (IT & Security)](#guide-windows) · [Scott’s picks and original tables](#guide-readme)
+[AI & Vibe Coding Security](#guide-ai) · [Security Architecture & Threat Modeling](#guide-architecture) · [How Hackers Actually Get In](#guide-attack) · [Career Development & Community](#guide-careers) · [Cloud & Identity Security](#guide-cloud) · [Detection Engineering & SOC](#guide-detection) · [Email Security & Trust](#guide-email) · [Security Engineering Standards & Frameworks](#guide-frameworks) · [IT Fundamentals](#guide-fundamentals) · [Identity & Access Management](#guide-identity) · [Study Real Attacks](#guide-learn) · [Mobile Security Apps](#guide-mobile) · [Get Dangerously Informed](#guide-news) · [The OSINT Arsenal](#guide-osint) · [Vulnerability Management & Patching](#guide-patching) · [Practice Hacking (Legally)](#guide-practice) · [Disappear From the Internet](#guide-privacy) · [Cybersecurity Projects to Build](#guide-projects) · [Incident Response & Recovery](#guide-response) · [Cybersecurity Resume Templates](#guide-resume) · [Software Supply Chain Security](#guide-supply) · [Security engineering templates](#guide-templates) · [Linux & macOS](#guide-unix) · [Free Windows Tools (IT & Security)](#guide-windows) · [Scott’s picks and original tables](#guide-readme)
 
 <a id="guide-ai"></a>
 
@@ -15,14 +15,34 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](AI.md) · [Back to top](#all-bookmarks)
 
-- [GitHub Copilot suggestions](https://docs.github.com/en/copilot/responsible-use/inline-suggestions)
-- [GitHub push protection](https://docs.github.com/en/code-security/secret-scanning/introduction/about-push-protection)
-- [OWASP authentication guide](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
-- [OWASP authorization guide](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)
-- [Supabase row level security](https://supabase.com/docs/guides/database/postgres/row-level-security)
-- [Supabase API keys](https://supabase.com/docs/guides/api/api-keys)
-- [Next.js environment variables](https://nextjs.org/docs/app/guides/environment-variables)
-- [OpenAI safety best practices](https://platform.openai.com/docs/guides/safety-best-practices)
+Last link check 2026-12-18 · 8 direct, 4 redirected, 0 to review
+
+- [GitHub Copilot suggestions](https://docs.github.com/en/copilot/responsible-use/inline-suggestions) · Scott’s pick · Intermediate · Free reading · GitHub
+- [GitHub push protection](https://docs.github.com/en/code-security/secret-scanning/introduction/about-push-protection) · Intermediate · Free reading · GitHub
+- [OWASP authentication guide](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html) · Intermediate · Free reading · Web
+- [OWASP authorization guide](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) · Scott’s pick · Intermediate · Free reading · Web
+- [Supabase row level security](https://supabase.com/docs/guides/database/postgres/row-level-security) · Intermediate · Free reading · Web
+- [Supabase API keys](https://supabase.com/docs/guides/api/api-keys) · Scott’s pick · Intermediate · Free reading · Web
+- [Next.js environment variables](https://nextjs.org/docs/app/guides/environment-variables) · Intermediate · Free reading · Web
+- [OpenAI safety best practices](https://platform.openai.com/docs/guides/safety-best-practices) · Intermediate · Free reading · Web
+- [VS Code MCP servers](https://code.visualstudio.com/docs/agent-customization/mcp-servers) · Intermediate · Free reading · Web
+- [OpenAI agent safety](https://platform.openai.com/docs/guides/agent-builder-safety) · Intermediate · Free reading · Web
+- [GitHub Dependabot alerts](https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-alerts) · Intermediate · Free reading · GitHub
+- [Vercel Deployment Protection](https://vercel.com/docs/deployment-protection) · Intermediate · Free reading · Web
+
+<a id="guide-architecture"></a>
+
+## Security Architecture & Threat Modeling
+
+[Read the guide](ARCHITECTURE.md) · [Back to top](#all-bookmarks)
+
+Last link check 2026-12-18 · 4 direct, 1 redirected, 0 to review
+
+- [C4 system context diagram](https://c4model.com/diagrams/system-context) · Advanced · Free reading · Web
+- [OWASP threat modeling](https://community.owasp.org/Threat_Modeling) · Advanced · Free reading · Web
+- [Azure security design principles](https://learn.microsoft.com/en-us/azure/well-architected/security/principles) · Advanced · Free reading · Microsoft
+- [AWS Well-Architected security pillar](https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html) · Advanced · Free reading · AWS
+- [NIST Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final) · Advanced · Free reading · Web
 
 <a id="guide-attack"></a>
 
@@ -30,40 +50,42 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](ATTACK.md) · [Back to top](#all-bookmarks)
 
-- [Google Phishing Quiz](https://phishingquiz.withgoogle.com)
-- [PhishTank](https://phishtank.org)
-- [OpenPhish](https://openphish.com)
-- [APWG Report Phishing](https://apwg.org/reportphishing/)
-- [Report to CISA](https://www.cisa.gov/report)
-- [FTC Report Fraud](https://reportfraud.ftc.gov)
-- [FCC Complaints](https://consumercomplaints.fcc.gov)
-- [Nomorobo](https://www.nomorobo.com)
-- [ITRC](https://www.idtheftcenter.org)
-- [Have I Been Pwned](https://haveibeenpwned.com)
-- [Pwned Passwords](https://haveibeenpwned.com/Passwords)
-- [Mozilla Monitor](https://monitor.mozilla.org)
-- [DeHashed](https://dehashed.com)
-- [urlscan submission visibility](https://docs.urlscan.io/pages/visibility)
-- [VirusTotal](https://www.virustotal.com)
-- [urlscan.io](https://urlscan.io)
-- [CheckPhish](https://checkphish.bolster.ai)
-- [Unshorten.It](https://unshorten.it)
-- [ANY.RUN](https://app.any.run)
-- [Hybrid Analysis](https://www.hybrid-analysis.com)
-- [CanIPhish](https://caniphish.com)
-- [Gophish](https://getgophish.com)
-- [KnowBe4 Free Test](https://www.knowbe4.com/free-phishing-security-test)
-- [SANS OUCH!](https://www.sans.org/newsletters/ouch/)
-- [Social-Engineer.org](https://www.social-engineer.org)
-- [Passkeys](https://fidoalliance.org/passkeys/)
-- [Bitwarden](https://bitwarden.com)
-- [Aegis Authenticator](https://getaegis.app)
-- [YubiKey](https://www.yubico.com)
-- [Google Security Checkup](https://myaccount.google.com/security-checkup)
-- [CISA Secure Our World](https://www.cisa.gov/secure-our-world)
-- [EFF Surveillance Self-Defense](https://ssd.eff.org)
-- [Stay Safe Online](https://staysafeonline.org)
-- [r/Scams](https://www.reddit.com/r/Scams)
+Last link check 2026-12-18 · 22 direct, 9 redirected, 3 to review
+
+- [Google Phishing Quiz](https://phishingquiz.withgoogle.com) · Beginner · Free reading · Web
+- [PhishTank](https://phishtank.org) · Beginner · Check access · Web
+- [OpenPhish](https://openphish.com) · Beginner · Check access · Web
+- [APWG Report Phishing](https://apwg.org/reportphishing/) · Beginner · Free reading · Web
+- [Report to CISA](https://www.cisa.gov/report) · Beginner · Free reading · Web
+- [FTC Report Fraud](https://reportfraud.ftc.gov) · Beginner · Free reading · Web
+- [FCC Complaints](https://consumercomplaints.fcc.gov) · Beginner · Free reading · Web
+- [Nomorobo](https://www.nomorobo.com) · Beginner · Check access · Web
+- [ITRC](https://www.idtheftcenter.org) · Beginner · Check access · Web
+- [Have I Been Pwned](https://haveibeenpwned.com) · Beginner · Freemium · Web
+- [Pwned Passwords](https://haveibeenpwned.com/Passwords) · Beginner · Check access · Web
+- [Mozilla Monitor](https://monitor.mozilla.org) · Beginner · Freemium · Web
+- [DeHashed](https://dehashed.com) · Beginner · Check access · Web
+- [urlscan submission visibility](https://docs.urlscan.io/pages/visibility) · Beginner · Check access · Web
+- [VirusTotal](https://www.virustotal.com) · Beginner · Check access · Web
+- [urlscan.io](https://urlscan.io) · Beginner · Check access · Web
+- [CheckPhish](https://checkphish.bolster.ai) · Beginner · Check access · Web
+- [Unshorten.It](https://unshorten.it) · Beginner · Check access · Web
+- [ANY.RUN](https://app.any.run) · Beginner · Check access · Web
+- [Hybrid Analysis](https://www.hybrid-analysis.com) · Beginner · Check access · Web
+- [CanIPhish](https://caniphish.com) · Beginner · Check access · Web
+- [Gophish](https://getgophish.com) · Beginner · Check access · Web
+- [KnowBe4 Free Test](https://www.knowbe4.com/free-phishing-security-test) · Beginner · Check access · Web
+- [SANS OUCH!](https://www.sans.org/newsletters/ouch/) · Beginner · Check access · Web
+- [Social-Engineer.org](https://www.social-engineer.org) · Beginner · Check access · Web
+- [Passkeys](https://fidoalliance.org/passkeys/) · Beginner · Check access · Web
+- [Bitwarden](https://bitwarden.com) · Beginner · Freemium · Web
+- [Aegis Authenticator](https://getaegis.app) · Beginner · Open source · Web
+- [YubiKey](https://www.yubico.com) · Beginner · Paid · Web
+- [Google Security Checkup](https://myaccount.google.com/security-checkup) · Beginner · Check access · Web
+- [CISA Secure Our World](https://www.cisa.gov/secure-our-world) · Beginner · Free reading · Web
+- [EFF Surveillance Self-Defense](https://ssd.eff.org) · Beginner · Check access · Web
+- [Stay Safe Online](https://staysafeonline.org) · Beginner · Check access · Web
+- [r/Scams](https://www.reddit.com/r/Scams) · Beginner · Check access · Web
 
 <a id="guide-careers"></a>
 
@@ -71,14 +93,21 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](CAREERS.md) · [Back to top](#all-bookmarks)
 
-- [ISC2 chapters](https://www.isc2.org/chapters)
-- [ISACA chapters](https://www.isaca.org/membership/local-chapters)
-- [Meetup](https://www.meetup.com/)
-- [Security BSides](https://bsides.org/)
-- [OWASP chapters](https://owasp.org/chapters/)
-- [Cloud Security Alliance chapters](https://cloudsecurityalliance.org/chapters)
-- [FIRST events](https://www.first.org/events/)
-- [NIST NICE Framework](https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center)
+Last link check 2026-12-18 · 11 direct, 1 redirected, 1 to review
+
+- [ISC2 chapters](https://www.isc2.org/chapters) · Beginner · Check access · Web
+- [ISACA chapters](https://www.isaca.org/membership/local-chapters) · Beginner · Check access · Web
+- [Meetup](https://www.meetup.com/) · Scott’s pick · Beginner · Check access · Web
+- [Security BSides](https://bsides.org/) · Scott’s pick · Beginner · Check access · Web
+- [OWASP chapters](https://owasp.org/chapters/) · Beginner · Free reading · Web
+- [Cloud Security Alliance chapters](https://cloudsecurityalliance.org/chapters) · Beginner · Check access · Web
+- [FIRST events](https://www.first.org/events/) · Beginner · Free reading · Web
+- [NIST NICE Framework](https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center) · Scott’s pick · Beginner · Free reading · Web
+- [Gerald Auger · Simply Cyber](https://www.simplycyber.io/) · Beginner · Check access · Web
+- [Troy Hunt](https://www.troyhunt.com/) · Beginner · Check access · Web
+- [FIRST special interest groups](https://www.first.org/global/sigs/) · Beginner · Free reading · Web
+- [ISC2 volunteering](https://www.isc2.org/volunteer) · Beginner · Check access · Web
+- [USENIX conferences](https://www.usenix.org/conferences) · Beginner · Check access · Web
 
 <a id="guide-cloud"></a>
 
@@ -86,14 +115,16 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](CLOUD.md) · [Back to top](#all-bookmarks)
 
-- [Microsoft Entra roles](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/best-practices)
-- [AWS IAM best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
-- [Microsoft Entra PIM](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure)
-- [Conditional Access report-only mode](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-report-only)
-- [AWS IAM Access Analyzer](https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html)
-- [Google Cloud IAM](https://cloud.google.com/iam/docs/using-iam-securely)
-- [Google Cloud service accounts](https://cloud.google.com/iam/docs/best-practices-service-accounts)
-- [GitHub Actions OIDC](https://docs.github.com/en/actions/concepts/security/openid-connect)
+Last link check 2026-12-18 · 6 direct, 2 redirected, 0 to review
+
+- [Microsoft Entra roles](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/best-practices) · Scott’s pick · Intermediate · Free reading · Microsoft
+- [AWS IAM best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) · Scott’s pick · Intermediate · Free reading · AWS
+- [Microsoft Entra PIM](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure) · Intermediate · Free reading · Microsoft
+- [Conditional Access report-only mode](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-report-only) · Scott’s pick · Intermediate · Free reading · Web
+- [AWS IAM Access Analyzer](https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html) · Intermediate · Free reading · AWS
+- [Google Cloud IAM](https://cloud.google.com/iam/docs/using-iam-securely) · Intermediate · Free reading · Google Cloud
+- [Google Cloud service accounts](https://cloud.google.com/iam/docs/best-practices-service-accounts) · Intermediate · Free reading · Google Cloud
+- [GitHub Actions OIDC](https://docs.github.com/en/actions/concepts/security/openid-connect) · Intermediate · Free reading · GitHub
 
 <a id="guide-detection"></a>
 
@@ -101,15 +132,35 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](DETECTION.md) · [Back to top](#all-bookmarks)
 
-- [OWASP Logging Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html)
-- [Microsoft Sentinel fundamentals](https://learn.microsoft.com/en-us/training/modules/describe-security-capabilities-of-azure-sentinel/)
-- [Microsoft Entra sign-in logs](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins)
-- [AWS CloudTrail event fields](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-event-reference-record-contents.html)
-- [Google Cloud Audit Logs](https://cloud.google.com/logging/docs/audit)
-- [Microsoft KQL tutorial](https://learn.microsoft.com/en-us/kusto/query/tutorials/learn-common-operators)
-- [Elastic Common Schema](https://www.elastic.co/docs/reference/ecs)
-- [Open Cybersecurity Schema Framework](https://schema.ocsf.io/)
-- [KC7](https://kc7cyber.com/module/kql-101-an-introduction-to-kusto-query-language)
+Last link check 2026-12-18 · 12 direct, 1 redirected, 0 to review
+
+- [OWASP Logging Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) · Intermediate · Free reading · Web
+- [Microsoft Sentinel fundamentals](https://learn.microsoft.com/en-us/training/modules/describe-security-capabilities-of-azure-sentinel/) · Scott’s pick · Intermediate · Free reading · Web
+- [Microsoft Entra sign-in logs](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins) · Scott’s pick · Intermediate · Free reading · Microsoft
+- [AWS CloudTrail event fields](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-event-reference-record-contents.html) · Intermediate · Free reading · AWS
+- [Google Cloud Audit Logs](https://cloud.google.com/logging/docs/audit) · Intermediate · Free reading · Google Cloud
+- [Microsoft KQL tutorial](https://learn.microsoft.com/en-us/kusto/query/tutorials/learn-common-operators) · Scott’s pick · Intermediate · Free reading · Web
+- [Elastic Common Schema](https://www.elastic.co/docs/reference/ecs) · Intermediate · Free reading · Web
+- [Open Cybersecurity Schema Framework](https://schema.ocsf.io/) · Intermediate · Free reading · Web
+- [MITRE D3FEND](https://d3fend.mitre.org/) · Intermediate · Free reading · Web
+- [Sentinel rule simulation](https://learn.microsoft.com/en-us/azure/sentinel/detect-threats-custom) · Intermediate · Free reading · Web
+- [Sentinel rule health](https://learn.microsoft.com/en-us/azure/sentinel/monitor-optimize-analytics-rule-execution) · Intermediate · Free reading · Web
+- [Sentinel false positives](https://learn.microsoft.com/en-us/azure/sentinel/false-positives) · Intermediate · Free reading · Web
+- [KC7](https://kc7cyber.com/module/kql-101-an-introduction-to-kusto-query-language) · Scott’s pick · Beginner · Free guest access · Web
+
+<a id="guide-email"></a>
+
+## Email Security & Trust
+
+[Read the guide](EMAIL.md) · [Back to top](#all-bookmarks)
+
+Last link check 2026-12-18 · 4 direct, 1 redirected, 0 to review
+
+- [Gmail authentication checks](https://support.google.com/mail/answer/180707?hl=en) · Beginner · Free reading · Web
+- [Microsoft 365 email authentication](https://learn.microsoft.com/en-us/defender-office-365/email-authentication-about) · Beginner · Free reading · Microsoft
+- [Gmail sender guidelines](https://support.google.com/a/answer/81126?hl=en) · Beginner · Free reading · Web
+- [Microsoft 365 DMARC guidance](https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dmarc-configure) · Beginner · Free reading · Microsoft
+- [Report phishing in Gmail](https://support.google.com/mail/answer/8253?hl=en) · Beginner · Free reading · Web
 
 <a id="guide-frameworks"></a>
 
@@ -117,14 +168,44 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](FRAMEWORKS.md) · [Back to top](#all-bookmarks)
 
-- [CIS Controls IG1](https://www.cisecurity.org/controls/implementation-groups/ig1)
-- [NIST CSF profiles](https://www.nist.gov/cyberframework/profiles)
-- [NIST SP 800-53](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
-- [CSA Cloud Controls Matrix](https://cloudsecurityalliance.org/research/cloud-controls-matrix)
-- [NIST Secure Software Development Framework](https://csrc.nist.gov/pubs/sp/800/218/final)
-- [OWASP SAMM](https://owaspsamm.org/model/)
-- [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/)
-- [NIST digital identity guidelines](https://pages.nist.gov/800-63-4/sp800-63b.html)
+Last link check 2026-12-18 · 7 direct, 1 redirected, 0 to review
+
+- [CIS Controls IG1](https://www.cisecurity.org/controls/implementation-groups/ig1) · Scott’s pick · Intermediate · Free reading · Web
+- [NIST CSF profiles](https://www.nist.gov/cyberframework/profiles) · Scott’s pick · Intermediate · Free reading · Web
+- [NIST SP 800-53](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) · Intermediate · Free reading · Web
+- [CSA Cloud Controls Matrix](https://cloudsecurityalliance.org/research/cloud-controls-matrix) · Intermediate · Free reading · Web
+- [NIST Secure Software Development Framework](https://csrc.nist.gov/pubs/sp/800/218/final) · Intermediate · Free reading · Web
+- [OWASP SAMM](https://owaspsamm.org/model/) · Intermediate · Free reading · Web
+- [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) · Scott’s pick · Intermediate · Free reading · Web
+- [NIST digital identity guidelines](https://pages.nist.gov/800-63-4/sp800-63b.html) · Intermediate · Free reading · Web
+
+<a id="guide-fundamentals"></a>
+
+## IT Fundamentals
+
+[Read the guide](FUNDAMENTALS.md) · [Back to top](#all-bookmarks)
+
+Last link check 2026-12-18 · 5 direct, 0 redirected, 0 to review
+
+- [MDN on how the web works](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works) · Beginner · Free reading · Web
+- [Cloudflare’s DNS introduction](https://www.cloudflare.com/learning/dns/what-is-dns/) · Beginner · Free reading · Web
+- [MIT’s Missing Semester](https://missing.csail.mit.edu/) · Beginner · Free reading · Web
+- [Pro Git on version control](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control) · Beginner · Check access · Web
+- [The Python tutorial](https://docs.python.org/3/tutorial/) · Beginner · Check access · Web
+
+<a id="guide-identity"></a>
+
+## Identity & Access Management
+
+[Read the guide](IDENTITY.md) · [Back to top](#all-bookmarks)
+
+Last link check 2026-12-18 · 5 direct, 0 redirected, 0 to review
+
+- [Microsoft Entra lifecycle workflows](https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows) · Intermediate · Free reading · Microsoft
+- [Microsoft Entra access reviews](https://learn.microsoft.com/en-us/entra/id-governance/access-reviews-overview) · Intermediate · Free reading · Microsoft
+- [Enterprise application ownership](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/overview-assign-app-owners) · Intermediate · Free reading · Web
+- [Entra unused application recommendation](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/recommendation-remove-unused-apps) · Intermediate · Free reading · Microsoft
+- [AWS IAM credential reports](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_getting-report.html) · Intermediate · Free reading · AWS
 
 <a id="guide-learn"></a>
 
@@ -132,12 +213,14 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](LEARN.md) · [Back to top](#all-bookmarks)
 
-- [The DFIR Report / DFIR Report](https://thedfirreport.com)
-- [Malware-Traffic-Analysis.net](https://www.malware-traffic-analysis.net)
-- [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team)
-- [Microsoft Threat Intelligence / Microsoft](https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/)
-- [Unit 42](https://unit42.paloaltonetworks.com)
-- [MITRE ATT&CK](https://attack.mitre.org)
+Last link check 2026-12-18 · 6 direct, 0 redirected, 0 to review
+
+- [The DFIR Report / DFIR Report](https://thedfirreport.com) · Intermediate · Free reading · Web
+- [Malware-Traffic-Analysis.net](https://www.malware-traffic-analysis.net) · Intermediate · Check access · Web
+- [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team) · Intermediate · Check access · Web
+- [Microsoft Threat Intelligence / Microsoft](https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/) · Intermediate · Free reading · Web
+- [Unit 42](https://unit42.paloaltonetworks.com) · Intermediate · Free reading · Web
+- [MITRE ATT&CK](https://attack.mitre.org) · Intermediate · Free reading · Web
 
 <a id="guide-mobile"></a>
 
@@ -145,21 +228,28 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](MOBILE.md) · [Back to top](#all-bookmarks)
 
-- [Termux](https://termux.dev/)
-- [Kali NetHunter](https://www.kali.org/get-kali/#kali-mobile)
-- [UserLAnd](https://f-droid.org/packages/tech.ula/)
-- [ConnectBot](https://connectbot.org/)
-- [YouTube walkthrough](https://www.youtube.com/watch?v=Lqu-G7sqClA)
-- [Fing](https://www.fing.com/)
-- [Network Analyzer](https://techet.net/netanalyzer/)
-- [PortDroid](https://sec.stealthcopter.com/portdroid/)
-- [WiFiman](https://ui.com/download/app/wifiman)
-- [WiFi Analyzer](https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer)
-- [PCAPdroid](https://github.com/emanuele-f/PCAPdroid)
-- [Reqable](https://reqable.com/)
-- [Rethink DNS + Firewall](https://github.com/celzero/rethink-app)
-- [WireGuard](https://www.wireguard.com/)
-- [Aegis Authenticator](https://getaegis.app/)
+Last link check 2026-12-18 · 19 direct, 0 redirected, 1 to review
+
+- [Apple Find My setup](https://support.apple.com/en-us/102648) · Intermediate · Free reading · iOS
+- [Lost iPhone or iPad](https://support.apple.com/en-us/101593) · Intermediate · Free reading · iOS
+- [Android Find Hub](https://support.google.com/android/answer/6160491?hl=en) · Intermediate · Free reading · Android
+- [Google account devices](https://support.google.com/accounts/answer/3067630?hl=en) · Intermediate · Free reading · Android
+- [Apple Personal Safety Guide](https://support.apple.com/guide/personal-safety/welcome/web) · Intermediate · Free reading · iOS
+- [Termux](https://termux.dev/) · Intermediate · Check access · Android
+- [Kali NetHunter](https://www.kali.org/get-kali/#kali-mobile) · Intermediate · Check access · Android
+- [UserLAnd](https://f-droid.org/packages/tech.ula/) · Intermediate · Check access · Android
+- [ConnectBot](https://connectbot.org/) · Intermediate · Check access · Android
+- [YouTube walkthrough](https://www.youtube.com/watch?v=Lqu-G7sqClA) · Intermediate · Check access · Android
+- [Fing](https://www.fing.com/) · Intermediate · Check access · Android
+- [Network Analyzer](https://techet.net/netanalyzer/) · Intermediate · Check access · Android
+- [PortDroid](https://sec.stealthcopter.com/portdroid/) · Intermediate · Check access · Android
+- [WiFiman](https://ui.com/download/app/wifiman) · Intermediate · Check access · Android
+- [WiFi Analyzer](https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer) · Intermediate · Check access · Android
+- [PCAPdroid](https://github.com/emanuele-f/PCAPdroid) · Intermediate · Check access · Android
+- [Reqable](https://reqable.com/) · Intermediate · Check access · Android
+- [Rethink DNS + Firewall](https://github.com/celzero/rethink-app) · Intermediate · Check access · Android
+- [WireGuard](https://www.wireguard.com/) · Intermediate · Open source · Android
+- [Aegis Authenticator](https://getaegis.app/) · Intermediate · Open source · Android
 
 <a id="guide-news"></a>
 
@@ -167,50 +257,55 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](NEWS.md) · [Back to top](#all-bookmarks)
 
-- [Feedly](https://feedly.com)
-- [feedly.com/i/cortex](https://feedly.com/i/cortex)
-- [BleepingComputer](https://www.bleepingcomputer.com)
-- [The Hacker News](https://thehackernews.com)
-- [The Register (Security)](https://www.theregister.com/security/)
-- [CyberScoop](https://cyberscoop.com)
-- [Dark Reading](https://www.darkreading.com)
-- [Security Affairs](https://securityaffairs.com)
-- [IT Security Guru](https://www.itsecurityguru.org)
-- [The CyberWire](https://thecyberwire.com)
-- [Krebs on Security](https://krebsonsecurity.com)
-- [Schneier on Security](https://www.schneier.com)
-- [Risky Business](https://risky.biz)
-- [CISO MAG](https://cisomag.com)
-- [CrowdStrike Blog](https://www.crowdstrike.com/blog/)
-- [Malwarebytes](https://www.malwarebytes.com/blog)
-- [Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/)
-- [Tenable Blog](https://www.tenable.com/blog)
-- [Darknet](https://www.darknet.org.uk)
-- [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories)
-- [CISA Alerts](https://www.cisa.gov/news-events/alerts)
-- [CISA Known Exploited Vulnerabilities / CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
-- [CERT/CC Vulnerability Notes](https://www.kb.cert.org/vuls/)
-- [SANS Internet Storm Center](https://isc.sans.edu)
-- [Apple Security Updates](https://support.apple.com/en-us/100100)
-- [Have I Been Pwned](https://haveibeenpwned.com)
-- [Detection Engineering Weekly](https://www.detectionengineering.net/)
-- [tl;dr sec](https://tldrsec.com)
-- [FTC Consumer Alerts](https://consumer.ftc.gov/consumer-alerts)
-- [Risky Business News](https://news.risky.biz)
-- [Unsupervised Learning](https://newsletter.danielmiessler.com)
-- [Return on Security](https://www.returnonsecurity.com)
-- [SANS NewsBites](https://www.sans.org/newsletters/newsbites/)
-- [Darknet Diaries](https://darknetdiaries.com)
-- [Smashing Security](https://www.smashingsecurity.com)
-- [Security Now](https://twit.tv/shows/security-now)
-- [Malicious Life](https://malicious.life)
-- [Google Threat Intelligence (Mandiant)](https://cloud.google.com/blog/topics/threat-intelligence)
-- [Cisco Talos](https://blog.talosintelligence.com)
-- [Unit 42](https://unit42.paloaltonetworks.com)
-- [Google Project Zero](https://googleprojectzero.blogspot.com)
-- [Citizen Lab](https://citizenlab.ca)
-- [404 Media](https://www.404media.co)
-- [Zero Day (Kim Zetter)](https://www.zetter-zeroday.com)
+Last link check 2026-12-18 · 39 direct, 3 redirected, 5 to review
+
+- [Feedly](https://feedly.com) · Beginner · Freemium · Web
+- [feedly.com/i/cortex](https://feedly.com/i/cortex) · Beginner · Check access · Web
+- [BleepingComputer](https://www.bleepingcomputer.com) · Beginner · Free reading · Web
+- [The Hacker News](https://thehackernews.com) · Beginner · Check access · Web
+- [The Register (Security)](https://www.theregister.com/security/) · Beginner · Check access · Web
+- [CyberScoop](https://cyberscoop.com) · Beginner · Check access · Web
+- [Dark Reading](https://www.darkreading.com) · Beginner · Check access · Web
+- [Security Affairs](https://securityaffairs.com) · Beginner · Check access · Web
+- [IT Security Guru](https://www.itsecurityguru.org) · Beginner · Check access · Web
+- [The CyberWire](https://thecyberwire.com) · Beginner · Check access · Web
+- [Krebs on Security](https://krebsonsecurity.com) · Beginner · Free reading · Web
+- [Schneier on Security](https://www.schneier.com) · Beginner · Free reading · Web
+- [Risky Business](https://risky.biz) · Beginner · Free · Web
+- [CISO MAG](https://cisomag.com) · Beginner · Check access · Web
+- [CrowdStrike Blog](https://www.crowdstrike.com/blog/) · Beginner · Check access · Web
+- [Malwarebytes](https://www.malwarebytes.com/blog) · Beginner · Check access · Web
+- [Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/) · Beginner · Free reading · Web
+- [Tenable Blog](https://www.tenable.com/blog) · Beginner · Check access · Web
+- [Darknet](https://www.darknet.org.uk) · Beginner · Check access · Web
+- [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories) · Beginner · Free reading · Web
+- [CISA Alerts](https://www.cisa.gov/news-events/alerts) · Beginner · Free reading · Web
+- [CISA Known Exploited Vulnerabilities / CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · Beginner · Free reading · Web
+- [CERT/CC Vulnerability Notes](https://www.kb.cert.org/vuls/) · Beginner · Free reading · Web
+- [SANS Internet Storm Center](https://isc.sans.edu) · Beginner · Free reading · Web
+- [Apple Security Updates](https://support.apple.com/en-us/100100) · Beginner · Free reading · Web
+- [Have I Been Pwned](https://haveibeenpwned.com) · Beginner · Freemium · Web
+- [Detection Engineering Weekly](https://www.detectionengineering.net/) · Beginner · Check access · Web
+- [tl;dr sec](https://tldrsec.com) · Beginner · Check access · Web
+- [FTC Consumer Alerts](https://consumer.ftc.gov/consumer-alerts) · Scott’s pick · Beginner · Free reading · Web
+- [Risky Business News](https://news.risky.biz) · Beginner · Check access · Web
+- [Unsupervised Learning](https://newsletter.danielmiessler.com) · Beginner · Check access · Web
+- [Return on Security](https://www.returnonsecurity.com) · Beginner · Check access · Web
+- [SANS NewsBites](https://www.sans.org/newsletters/newsbites/) · Beginner · Check access · Web
+- [Darknet Diaries](https://darknetdiaries.com) · Beginner · Free · Web
+- [Smashing Security](https://www.smashingsecurity.com) · Beginner · Free · Web
+- [Security Now](https://twit.tv/shows/security-now) · Beginner · Free · Web
+- [Malicious Life](https://malicious.life) · Beginner · Free · Web
+- [Google Threat Intelligence (Mandiant)](https://cloud.google.com/blog/topics/threat-intelligence) · Beginner · Free reading · Web
+- [Cisco Talos](https://blog.talosintelligence.com) · Beginner · Free reading · Web
+- [Unit 42](https://unit42.paloaltonetworks.com) · Intermediate · Free reading · Web
+- [Google Project Zero](https://googleprojectzero.blogspot.com) · Beginner · Free reading · Web
+- [Citizen Lab](https://citizenlab.ca) · Beginner · Free reading · Web
+- [404 Media](https://www.404media.co) · Beginner · Check access · Web
+- [Zero Day (Kim Zetter)](https://www.zetter-zeroday.com) · Beginner · Check access · Web
+- [Verizon DBIR](https://www.verizon.com/business/resources/reports/dbir/) · Beginner · Check access · Web
+- [FBI IC3 annual reports](https://www.ic3.gov/AnnualReport/Reports) · Beginner · Free reading · Web
+- [Bruce Schneier’s Crypto-Gram](https://www.schneier.com/crypto-gram/) · Beginner · Free reading · Web
 
 <a id="guide-osint"></a>
 
@@ -218,53 +313,69 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](OSINT.md) · [Back to top](#all-bookmarks)
 
-- [OSINT Framework](https://osintframework.com)
-- [IntelTechniques](https://inteltechniques.com)
-- [SpiderFoot](https://github.com/smicallef/spiderfoot)
-- [Maltego](https://www.maltego.com)
-- [Recon-ng](https://github.com/lanmaster53/recon-ng)
-- [Synapsint](https://synapsint.com)
-- [OSINT.sh](https://osint.sh)
-- [Shodan](https://www.shodan.io)
-- [Censys](https://search.censys.io)
-- [crt.sh](https://crt.sh)
-- [DNSdumpster](https://dnsdumpster.com)
-- [ViewDNS.info](https://viewdns.info)
-- [SecurityTrails](https://securitytrails.com)
-- [theHarvester](https://github.com/laramies/theHarvester)
-- [Wappalyzer](https://www.wappalyzer.com)
-- [Wayback Machine](https://archive.org/web)
-- [Hunter](https://hunter.io)
-- [Have I Been Pwned](https://haveibeenpwned.com)
-- [DeHashed](https://dehashed.com)
-- [Intelligence X / Phonebook.cz](https://phonebook.cz)
-- [Holehe](https://github.com/megadose/holehe)
-- [WhatsMyName](https://whatsmyname.app)
-- [Sherlock](https://github.com/sherlock-project/sherlock)
-- [Maigret](https://github.com/soxoj/maigret)
-- [Instant Username Search](https://instantusername.com)
-- [Social Catfish](https://socialcatfish.com)
-- [Spokeo](https://www.spokeo.com)
-- [That'sThem](https://thatsthem.com)
-- [FamilyTreeNow](https://www.familytreenow.com)
-- [Search People Free](https://www.searchpeoplefree.com)
-- [Yandex Images](https://yandex.com/images)
-- [PimEyes](https://pimeyes.com)
-- [FaceCheck.id](https://facecheck.id)
-- [TinEye](https://tineye.com)
-- [ExifTool](https://exiftool.org)
-- [PhoneInfoga](https://github.com/sundowndev/phoneinfoga)
-- [Truecaller](https://www.truecaller.com)
-- [Google Earth Pro](https://earth.google.com)
-- [Snap Map](https://map.snapchat.com)
-- [Mapillary](https://www.mapillary.com)
-- [WiGLE](https://wigle.net)
-- [urlscan submission visibility](https://docs.urlscan.io/pages/visibility)
-- [VirusTotal](https://www.virustotal.com)
-- [URLScan.io](https://urlscan.io)
-- [Google Hacking DB](https://www.exploit-db.com/google-hacking-database)
-- [awesome-shodan-queries](https://github.com/jakejarvis/awesome-shodan-queries)
-- [Threat Intelligence Platform](https://threatintelligenceplatform.com)
+Last link check 2026-12-18 · 38 direct, 5 redirected, 4 to review
+
+- [OSINT Framework](https://osintframework.com) · Intermediate · Check access · Web
+- [IntelTechniques](https://inteltechniques.com) · Intermediate · Check access · Web
+- [SpiderFoot](https://github.com/smicallef/spiderfoot) · Intermediate · Check access · Web
+- [Maltego](https://www.maltego.com) · Intermediate · Check access · Web
+- [Recon-ng](https://github.com/lanmaster53/recon-ng) · Intermediate · Check access · Web
+- [Synapsint](https://synapsint.com) · Intermediate · Check access · Web
+- [OSINT.sh](https://osint.sh) · Intermediate · Check access · Web
+- [Shodan](https://www.shodan.io) · Intermediate · Check access · Web
+- [Censys](https://search.censys.io) · Intermediate · Check access · Web
+- [crt.sh](https://crt.sh) · Intermediate · Check access · Web
+- [DNSdumpster](https://dnsdumpster.com) · Intermediate · Check access · Web
+- [ViewDNS.info](https://viewdns.info) · Intermediate · Check access · Web
+- [SecurityTrails](https://securitytrails.com) · Intermediate · Check access · Web
+- [theHarvester](https://github.com/laramies/theHarvester) · Intermediate · Check access · Web
+- [Wappalyzer](https://www.wappalyzer.com) · Intermediate · Check access · Web
+- [Wayback Machine](https://archive.org/web) · Intermediate · Check access · Web
+- [Hunter](https://hunter.io) · Intermediate · Check access · Web
+- [Have I Been Pwned](https://haveibeenpwned.com) · Beginner · Freemium · Web
+- [DeHashed](https://dehashed.com) · Beginner · Check access · Web
+- [Intelligence X / Phonebook.cz](https://phonebook.cz) · Intermediate · Check access · Web
+- [Holehe](https://github.com/megadose/holehe) · Intermediate · Check access · Web
+- [WhatsMyName](https://whatsmyname.app) · Intermediate · Check access · Web
+- [Sherlock](https://github.com/sherlock-project/sherlock) · Intermediate · Check access · Web
+- [Maigret](https://github.com/soxoj/maigret) · Intermediate · Check access · Web
+- [Instant Username Search](https://instantusername.com) · Intermediate · Check access · Web
+- [Social Catfish](https://socialcatfish.com) · Intermediate · Check access · Web
+- [Spokeo](https://www.spokeo.com) · Intermediate · Check access · Web
+- [That'sThem](https://thatsthem.com) · Intermediate · Check access · Web
+- [FamilyTreeNow](https://www.familytreenow.com) · Intermediate · Check access · Web
+- [Search People Free](https://www.searchpeoplefree.com) · Intermediate · Check access · Web
+- [Yandex Images](https://yandex.com/images) · Intermediate · Check access · Web
+- [PimEyes](https://pimeyes.com) · Intermediate · Check access · Web
+- [FaceCheck.id](https://facecheck.id) · Intermediate · Check access · Web
+- [TinEye](https://tineye.com) · Intermediate · Check access · Web
+- [ExifTool](https://exiftool.org) · Intermediate · Check access · Web
+- [PhoneInfoga](https://github.com/sundowndev/phoneinfoga) · Intermediate · Check access · Web
+- [Truecaller](https://www.truecaller.com) · Intermediate · Check access · Web
+- [Google Earth Pro](https://earth.google.com) · Intermediate · Check access · Web
+- [Snap Map](https://map.snapchat.com) · Intermediate · Check access · Web
+- [Mapillary](https://www.mapillary.com) · Intermediate · Check access · Web
+- [WiGLE](https://wigle.net) · Intermediate · Check access · Web
+- [urlscan submission visibility](https://docs.urlscan.io/pages/visibility) · Beginner · Check access · Web
+- [VirusTotal](https://www.virustotal.com) · Beginner · Check access · Web
+- [URLScan.io](https://urlscan.io) · Beginner · Check access · Web
+- [Google Hacking DB](https://www.exploit-db.com/google-hacking-database) · Intermediate · Check access · Web
+- [awesome-shodan-queries](https://github.com/jakejarvis/awesome-shodan-queries) · Intermediate · Check access · Web
+- [Threat Intelligence Platform](https://threatintelligenceplatform.com) · Intermediate · Check access · Web
+
+<a id="guide-patching"></a>
+
+## Vulnerability Management & Patching
+
+[Read the guide](PATCHING.md) · [Back to top](#all-bookmarks)
+
+Last link check 2026-12-18 · 5 direct, 0 redirected, 0 to review
+
+- [FIRST CVSS 4.0 user guide](https://www.first.org/cvss/v4.0/user-guide) · Intermediate · Free reading · Web
+- [FIRST EPSS](https://www.first.org/epss/) · Intermediate · Free reading · Web
+- [NIST enterprise patch management](https://csrc.nist.gov/pubs/sp/800/40/r4/final) · Intermediate · Free reading · Web
+- [Ubuntu Security Notices](https://ubuntu.com/security/notices) · Intermediate · Free reading · Linux
+- [Windows release health](https://learn.microsoft.com/en-us/windows/release-health/) · Intermediate · Free reading · Web
 
 <a id="guide-practice"></a>
 
@@ -272,14 +383,16 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](PRACTICE.md) · [Back to top](#all-bookmarks)
 
-- [TryHackMe](https://tryhackme.com)
-- [Hack The Box](https://www.hackthebox.com)
-- [PortSwigger Web Security Academy](https://portswigger.net/web-security)
-- [OverTheWire](https://overthewire.org/wargames/)
-- [pwn.college](https://pwn.college/)
-- [picoCTF](https://picoctf.org/)
-- [Blue Team Labs Online](https://blueteamlabs.online/)
-- [CyberDefenders](https://cyberdefenders.org)
+Last link check 2026-12-18 · 8 direct, 0 redirected, 0 to review
+
+- [TryHackMe](https://tryhackme.com) · Scott’s pick · Beginner · Freemium · Account required · Web
+- [Hack The Box](https://www.hackthebox.com) · Intermediate · Freemium · Web
+- [PortSwigger Web Security Academy](https://portswigger.net/web-security) · Intermediate · Check access · Web
+- [OverTheWire](https://overthewire.org/wargames/) · Intermediate · Check access · Web
+- [pwn.college](https://pwn.college/) · Intermediate · Check access · Web
+- [picoCTF](https://picoctf.org/) · Beginner · Check access · Web
+- [Blue Team Labs Online](https://blueteamlabs.online/) · Intermediate · Check access · Web
+- [CyberDefenders](https://cyberdefenders.org) · Intermediate · Check access · Web
 
 <a id="guide-privacy"></a>
 
@@ -287,54 +400,61 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](PRIVACY.md) · [Back to top](#all-bookmarks)
 
-- [Incogni](https://incogni.com)
-- [DeleteMe](https://joindeleteme.com)
-- [Optery](https://www.optery.com)
-- [EasyOptOuts](https://easyoptouts.com)
-- [Kanary](https://www.kanary.com)
-- [California DROP](https://privacy.ca.gov/drop/)
-- [Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List)
-- [Global Privacy Control](https://globalprivacycontrol.org/)
-- [JustDeleteMe](https://justdeleteme.xyz)
-- [AccountKiller](https://www.accountkiller.com)
-- [Google Results About You](https://myactivity.google.com/results-about-you)
-- [FTC account recovery guide](https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account)
-- [Have I Been Pwned](https://haveibeenpwned.com)
-- [Mozilla Monitor](https://monitor.mozilla.org)
-- [F-Secure Identity](https://www.f-secure.com/en/identity-theft-checker)
-- [Brave](https://brave.com)
-- [Mullvad Browser](https://mullvad.net/en/browser)
-- [Firefox](https://www.mozilla.org/firefox)
-- [DuckDuckGo](https://duckduckgo.com)
-- [Startpage](https://www.startpage.com)
-- [Mullvad VPN](https://mullvad.net)
-- [Proton VPN](https://protonvpn.com)
-- [IVPN](https://www.ivpn.net)
-- [uBlock Origin](https://ublockorigin.com)
-- [Privacy Badger](https://privacybadger.org)
-- [NextDNS](https://nextdns.io)
-- [Pi-hole](https://pi-hole.net)
-- [Proton Mail](https://proton.me/mail)
-- [Tuta](https://tuta.com)
-- [SimpleLogin](https://simplelogin.io)
-- [Firefox Relay](https://relay.firefox.com)
-- [addy.io](https://addy.io)
-- [Signal](https://signal.org)
-- [Session](https://getsession.org)
-- [Molly](https://molly.im)
-- [2FA Directory](https://2fa.directory/)
-- [Bitwarden](https://bitwarden.com)
-- [Proton Pass](https://proton.me/pass)
-- [Aegis Authenticator](https://getaegis.app)
-- [2FAS](https://2fas.com)
-- [YubiKey](https://www.yubico.com)
-- [Credit freeze](https://www.usa.gov/credit-freeze)
-- [Privacy.com](https://privacy.com)
-- [IdentityTheft.gov](https://www.identitytheft.gov)
-- [Consumer Reports Security Planner](https://securityplanner.consumerreports.org/)
-- [Privacy Guides](https://www.privacyguides.org)
-- [EFF Surveillance Self-Defense](https://ssd.eff.org)
-- [r/privacy](https://www.reddit.com/r/privacy)
+Last link check 2026-12-18 · 44 direct, 7 redirected, 2 to review
+
+- [Incogni](https://incogni.com) · Beginner · Paid · Web
+- [DeleteMe](https://joindeleteme.com) · Beginner · Paid · Web
+- [Optery](https://www.optery.com) · Beginner · Freemium · Web
+- [EasyOptOuts](https://easyoptouts.com) · Beginner · Paid · Web
+- [Kanary](https://www.kanary.com) · Beginner · Paid · Web
+- [California DROP](https://privacy.ca.gov/drop/) · Beginner · Free reading · Web
+- [Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List) · Beginner · Check access · Web
+- [Global Privacy Control](https://globalprivacycontrol.org/) · Beginner · Free reading · Web
+- [JustDeleteMe](https://justdeleteme.xyz) · Beginner · Check access · Web
+- [AccountKiller](https://www.accountkiller.com) · Beginner · Check access · Web
+- [Google Results About You](https://myactivity.google.com/results-about-you) · Beginner · Check access · Web
+- [FTC account recovery guide](https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account) · Beginner · Free reading · Web
+- [Have I Been Pwned](https://haveibeenpwned.com) · Beginner · Freemium · Web
+- [Mozilla Monitor](https://monitor.mozilla.org) · Beginner · Freemium · Web
+- [F-Secure Identity](https://www.f-secure.com/en/identity-theft-checker) · Beginner · Check access · Web
+- [Brave](https://brave.com) · Beginner · Check access · Web
+- [Mullvad Browser](https://mullvad.net/en/browser) · Beginner · Check access · Web
+- [Firefox](https://www.mozilla.org/firefox) · Beginner · Open source · Web
+- [DuckDuckGo](https://duckduckgo.com) · Beginner · Check access · Web
+- [Startpage](https://www.startpage.com) · Beginner · Check access · Web
+- [Mullvad VPN](https://mullvad.net) · Beginner · Paid · Web
+- [Proton VPN](https://protonvpn.com) · Beginner · Freemium · Web
+- [IVPN](https://www.ivpn.net) · Beginner · Paid · Web
+- [uBlock Origin](https://ublockorigin.com) · Beginner · Open source · Web
+- [Privacy Badger](https://privacybadger.org) · Beginner · Check access · Web
+- [NextDNS](https://nextdns.io) · Beginner · Freemium · Web
+- [Pi-hole](https://pi-hole.net) · Beginner · Open source · Web
+- [Proton Mail](https://proton.me/mail) · Beginner · Freemium · Web
+- [Tuta](https://tuta.com) · Beginner · Freemium · Web
+- [SimpleLogin](https://simplelogin.io) · Beginner · Freemium · Web
+- [Firefox Relay](https://relay.firefox.com) · Beginner · Freemium · Web
+- [addy.io](https://addy.io) · Beginner · Freemium · Web
+- [Signal](https://signal.org) · Beginner · Open source · Web
+- [Session](https://getsession.org) · Beginner · Check access · Web
+- [Molly](https://molly.im) · Beginner · Check access · Web
+- [2FA Directory](https://2fa.directory/) · Beginner · Check access · Web
+- [Bitwarden](https://bitwarden.com) · Beginner · Freemium · Web
+- [Proton Pass](https://proton.me/pass) · Beginner · Freemium · Web
+- [Aegis Authenticator](https://getaegis.app) · Beginner · Open source · Web
+- [2FAS](https://2fas.com) · Beginner · Check access · Web
+- [YubiKey](https://www.yubico.com) · Beginner · Paid · Web
+- [Credit freeze](https://www.usa.gov/credit-freeze) · Beginner · Free reading · Web
+- [Privacy.com](https://privacy.com) · Beginner · Check access · Web
+- [IdentityTheft.gov](https://www.identitytheft.gov) · Beginner · Free reading · Web
+- [Apple recovery contact](https://support.apple.com/en-us/102641) · Beginner · Free reading · Web
+- [Apple Legacy Contact](https://support.apple.com/en-us/102631) · Beginner · Free reading · Web
+- [Google Inactive Account Manager](https://support.google.com/accounts/answer/3036546?hl=en) · Beginner · Free reading · Web
+- [iCloud backup](https://support.apple.com/en-us/108366) · Beginner · Free reading · Web
+- [FTC family emergency scams](https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money) · Beginner · Free reading · Web
+- [Consumer Reports Security Planner](https://securityplanner.consumerreports.org/) · Beginner · Free reading · Web
+- [Privacy Guides](https://www.privacyguides.org) · Beginner · Free reading · Web
+- [EFF Surveillance Self-Defense](https://ssd.eff.org) · Beginner · Check access · Web
+- [r/privacy](https://www.reddit.com/r/privacy) · Beginner · Check access · Web
 
 <a id="guide-projects"></a>
 
@@ -342,12 +462,14 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](PROJECTS.md) · [Back to top](#all-bookmarks)
 
-- [Inventory a fictional business](https://csrc.nist.gov/pubs/sp/1300/final)
-- [Enterprise Zapp](https://github.com/scottalt/Enterprise-Zapp)
-- [Threat Terminal](https://github.com/scottalt/ai-email-threat-research)
-- [Sigma documentation](https://sigmahq.io/docs/)
-- [TryHackMe](https://tryhackme.com)
-- [Hack The Box](https://www.hackthebox.com)
+Last link check 2026-12-18 · 6 direct, 0 redirected, 0 to review
+
+- [Inventory a fictional business](https://csrc.nist.gov/pubs/sp/1300/final) · Intermediate · Free reading · Web
+- [Enterprise Zapp](https://github.com/scottalt/Enterprise-Zapp) · Intermediate · Check access · Web
+- [Threat Terminal](https://github.com/scottalt/ai-email-threat-research) · Intermediate · Check access · Web
+- [Sigma documentation](https://sigmahq.io/docs/) · Intermediate · Free reading · Web
+- [TryHackMe](https://tryhackme.com) · Scott’s pick · Beginner · Freemium · Account required · Web
+- [Hack The Box](https://www.hackthebox.com) · Intermediate · Freemium · Web
 
 <a id="guide-response"></a>
 
@@ -355,14 +477,20 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](RESPONSE.md) · [Back to top](#all-bookmarks)
 
-- [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
-- [FTC breach response guide](https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business)
-- [UK NCSC incident management](https://www.ncsc.gov.uk/collection/incident-management)
-- [Microsoft phishing playbook](https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-phishing)
-- [Microsoft compromised application playbook](https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-compromised-malicious-app)
-- [NIST recovery guide](https://csrc.nist.gov/pubs/sp/800/184/final)
-- [AWS Backup restore testing](https://docs.aws.amazon.com/aws-backup/latest/devguide/restore-testing.html)
-- [Google SRE postmortems](https://sre.google/sre-book/postmortem-culture/)
+Last link check 2026-12-18 · 11 direct, 0 redirected, 1 to review
+
+- [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) · Scott’s pick · Intermediate · Free reading · Web
+- [FTC breach response guide](https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business) · Intermediate · Free reading · Web
+- [UK NCSC incident management](https://www.ncsc.gov.uk/collection/incident-management) · Intermediate · Free reading · Web
+- [Microsoft phishing playbook](https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-phishing) · Scott’s pick · Intermediate · Free reading · Web
+- [Microsoft compromised application playbook](https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-compromised-malicious-app) · Intermediate · Free reading · Web
+- [NIST recovery guide](https://csrc.nist.gov/pubs/sp/800/184/final) · Intermediate · Free reading · Web
+- [AWS Backup restore testing](https://docs.aws.amazon.com/aws-backup/latest/devguide/restore-testing.html) · Intermediate · Free reading · AWS
+- [Google SRE postmortems](https://sre.google/sre-book/postmortem-culture/) · Scott’s pick · Intermediate · Free reading · Web
+- [NIST exercise guide](https://csrc.nist.gov/pubs/sp/800/84/final) · Intermediate · Free reading · Web
+- [Google SRE incident roles](https://sre.google/sre-book/managing-incidents/) · Intermediate · Free reading · Web
+- [Atlassian communication templates](https://www.atlassian.com/incident-management/incident-communication/templates) · Intermediate · Free reading · Web
+- [AWS recovery validation](https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_backing_up_data_periodic_recovery_testing_data.html) · Intermediate · Free reading · AWS
 
 <a id="guide-resume"></a>
 
@@ -370,8 +498,55 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](RESUME.md) · [Back to top](#all-bookmarks)
 
-- [scottaltiparmak.com/resume-templates](https://scottaltiparmak.com/resume-templates)
-- [CyberSeek](https://www.cyberseek.org/pathway.html)
+Last link check 2026-12-18 · 2 direct, 0 redirected, 0 to review
+
+- [scottaltiparmak.com/resume-templates](https://scottaltiparmak.com/resume-templates) · Beginner · Free · Web
+- [CyberSeek](https://www.cyberseek.org/pathway.html) · Beginner · Free reading · Web
+
+<a id="guide-supply"></a>
+
+## Software Supply Chain Security
+
+[Read the guide](SUPPLY.md) · [Back to top](#all-bookmarks)
+
+Last link check 2026-12-18 · 5 direct, 0 redirected, 0 to review
+
+- [GitHub Dependabot alerts](https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-alerts) · Intermediate · Free reading · GitHub
+- [OpenSSF Scorecard](https://openssf.org/projects/scorecard/) · Advanced · Free reading · Web
+- [OpenSSF best practices criteria](https://www.bestpractices.dev/en/criteria/0) · Advanced · Check access · Web
+- [npm package provenance](https://docs.npmjs.com/generating-provenance-statements/) · Advanced · Free reading · Web
+- [GitHub artifact attestations](https://docs.github.com/en/actions/concepts/security/artifact-attestations) · Advanced · Free reading · GitHub
+
+<a id="guide-templates"></a>
+
+## Security engineering templates
+
+[Read the guide](TEMPLATES.md) · [Back to top](#all-bookmarks)
+
+Last link check 2026-12-18 · 8 local files present
+
+- [Application ownership register](templates/application-ownership.csv) · Intermediate · Free · Spreadsheet
+- [Security design review](templates/security-design-review.md) · Intermediate · Free · Markdown
+- [Access review workbook](templates/access-review.xlsx) · Intermediate · Free · Spreadsheet
+- [Incident timeline](templates/incident-timeline.csv) · Intermediate · Free · Spreadsheet
+- [Vulnerability prioritization worksheet](templates/vulnerability-prioritization.csv) · Intermediate · Free · Spreadsheet
+- [Security exception register](templates/security-exceptions.csv) · Intermediate · Free · Spreadsheet
+- [Backup restoration checklist](templates/backup-restoration.md) · Intermediate · Free · Markdown
+- [Career project notes](templates/career-project.md) · Intermediate · Free · Markdown
+
+<a id="guide-unix"></a>
+
+## Linux & macOS
+
+[Read the guide](UNIX.md) · [Back to top](#all-bookmarks)
+
+Last link check 2026-12-18 · 4 direct, 1 redirected, 0 to review
+
+- [Ubuntu automatic updates](https://documentation.ubuntu.com/server/how-to/software/automatic-updates/) · Intermediate · Free reading · Linux
+- [systemd journal reference](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html) · Intermediate · Check access · Linux
+- [Apple Activity Monitor](https://support.apple.com/guide/activity-monitor/welcome/mac) · Intermediate · Free reading · macOS
+- [Apple FileVault](https://support.apple.com/guide/mac-help/protect-data-on-your-mac-with-filevault-mh11785/mac) · Intermediate · Free reading · macOS
+- [Apple Time Machine](https://support.apple.com/en-us/104984) · Intermediate · Free reading · macOS
 
 <a id="guide-windows"></a>
 
@@ -379,19 +554,21 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](WINDOWS.md) · [Back to top](#all-bookmarks)
 
-- [Sysinternals Suite](https://learn.microsoft.com/en-us/sysinternals/)
-- [Microsoft PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/)
-- [Everything (voidtools)](https://www.voidtools.com/)
-- [Angry IP Scanner](https://angryip.org/)
-- [Wireshark](https://www.wireshark.org/)
-- [PuTTY](https://www.putty.org/)
-- [Rufus](https://rufus.ie/)
-- [7-Zip](https://www.7-zip.org/)
-- [WinDirStat](https://windirstat.net/)
-- [Windows Terminal](https://learn.microsoft.com/en-us/windows/terminal/)
-- [Notepad++](https://notepad-plus-plus.org/)
-- [Chocolatey](https://chocolatey.org/)
-- [CyberChef](https://gchq.github.io/CyberChef/)
+Last link check 2026-12-18 · 13 direct, 0 redirected, 0 to review
+
+- [Sysinternals Suite](https://learn.microsoft.com/en-us/sysinternals/) · Intermediate · Free · Windows
+- [Microsoft PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/) · Intermediate · Open source · Windows
+- [Everything (voidtools)](https://www.voidtools.com/) · Intermediate · Free · Windows
+- [Angry IP Scanner](https://angryip.org/) · Intermediate · Free · Windows
+- [Wireshark](https://www.wireshark.org/) · Intermediate · Open source · Windows
+- [PuTTY](https://www.putty.org/) · Intermediate · Free · Windows
+- [Rufus](https://rufus.ie/) · Intermediate · Free · Windows
+- [7-Zip](https://www.7-zip.org/) · Intermediate · Open source · Windows
+- [WinDirStat](https://windirstat.net/) · Intermediate · Free · Windows
+- [Windows Terminal](https://learn.microsoft.com/en-us/windows/terminal/) · Intermediate · Open source · Windows
+- [Notepad++](https://notepad-plus-plus.org/) · Intermediate · Open source · Windows
+- [Chocolatey](https://chocolatey.org/) · Intermediate · Free · Windows
+- [CyberChef](https://gchq.github.io/CyberChef/) · Intermediate · Free · Windows
 
 <a id="guide-readme"></a>
 
@@ -399,40 +576,42 @@ Use **Ctrl+F** or **Cmd+F** to find a name. On your phone, use **Find on Page**.
 
 [Read the guide](README.md) · [Back to top](#all-bookmarks)
 
-- [TryHackMe](https://tryhackme.com)
-- [KC7 KQL 101 / KC7 log exercise](https://kc7cyber.com/module/kql-101-an-introduction-to-kusto-query-language)
-- [FTC Consumer Alerts](https://consumer.ftc.gov/consumer-alerts)
-- [Darknet Diaries](https://darknetdiaries.com)
-- [Risky Business](https://risky.biz)
-- [urlscan submission visibility](https://docs.urlscan.io/pages/visibility)
-- [Shodan](https://www.shodan.io)
-- [Censys](https://search.censys.io)
-- [crt.sh](https://crt.sh)
-- [DNSdumpster](https://dnsdumpster.com)
-- [ViewDNS.info](https://viewdns.info)
-- [theHarvester](https://github.com/laramies/theHarvester)
-- [OSINT Framework](https://osintframework.com)
-- [Hunter](https://hunter.io)
-- [Wappalyzer](https://www.wappalyzer.com)
-- [Wayback Machine](https://archive.org/web)
-- [Google Hacking DB](https://www.exploit-db.com/google-hacking-database)
-- [awesome-shodan-queries](https://github.com/jakejarvis/awesome-shodan-queries)
-- [HackTricks](https://book.hacktricks.xyz)
-- [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings)
-- [SecLists](https://github.com/danielmiessler/SecLists)
-- [GTFOBins](https://gtfobins.github.io)
-- [LOLBAS](https://lolbas-project.github.io)
-- [Exploit-DB](https://www.exploit-db.com)
-- [Rapid7 Vuln & Exploit DB](https://www.rapid7.com/db)
-- [AMSI.fail](https://amsi.fail)
-- [winPEAS (PEASS-ng)](https://github.com/carlospolop/PEASS-ng/tree/master/winPEAS)
-- [PrivescCheck](https://github.com/itm4n/PrivescCheck)
-- [Priv2Admin](https://github.com/gtworek/Priv2Admin)
-- [wesng](https://github.com/bitsadmin/wesng)
-- [VirusTotal](https://www.virustotal.com)
-- [ANY.RUN](https://app.any.run)
-- [Hybrid Analysis](https://www.hybrid-analysis.com)
-- [Talos File Reputation](https://talosintelligence.com/talos_file_reputation)
-- [CrackStation](https://crackstation.net)
-- [Compiler Explorer](https://godbolt.org)
-- [infosec.exchange](https://infosec.exchange)
+Last link check 2026-12-18 · 28 direct, 7 redirected, 2 to review
+
+- [TryHackMe](https://tryhackme.com) · Scott’s pick · Beginner · Freemium · Account required · Web
+- [KC7 KQL 101 / KC7 log exercise](https://kc7cyber.com/module/kql-101-an-introduction-to-kusto-query-language) · Scott’s pick · Beginner · Free guest access · Web
+- [FTC Consumer Alerts](https://consumer.ftc.gov/consumer-alerts) · Scott’s pick · Beginner · Free reading · Web
+- [Darknet Diaries](https://darknetdiaries.com) · Beginner · Free · Web
+- [Risky Business](https://risky.biz) · Beginner · Free · Web
+- [urlscan submission visibility](https://docs.urlscan.io/pages/visibility) · Beginner · Check access · Web
+- [Shodan](https://www.shodan.io) · Intermediate · Check access · Web
+- [Censys](https://search.censys.io) · Intermediate · Check access · Web
+- [crt.sh](https://crt.sh) · Intermediate · Check access · Web
+- [DNSdumpster](https://dnsdumpster.com) · Intermediate · Check access · Web
+- [ViewDNS.info](https://viewdns.info) · Intermediate · Check access · Web
+- [theHarvester](https://github.com/laramies/theHarvester) · Intermediate · Check access · Web
+- [OSINT Framework](https://osintframework.com) · Intermediate · Check access · Web
+- [Hunter](https://hunter.io) · Intermediate · Check access · Web
+- [Wappalyzer](https://www.wappalyzer.com) · Intermediate · Check access · Web
+- [Wayback Machine](https://archive.org/web) · Intermediate · Check access · Web
+- [Google Hacking DB](https://www.exploit-db.com/google-hacking-database) · Intermediate · Check access · Web
+- [awesome-shodan-queries](https://github.com/jakejarvis/awesome-shodan-queries) · Intermediate · Check access · Web
+- [HackTricks](https://book.hacktricks.xyz) · Intermediate · Check access · Web
+- [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) · Intermediate · Check access · Web
+- [SecLists](https://github.com/danielmiessler/SecLists) · Intermediate · Check access · Web
+- [GTFOBins](https://gtfobins.github.io) · Intermediate · Check access · Web
+- [LOLBAS](https://lolbas-project.github.io) · Intermediate · Check access · Web
+- [Exploit-DB](https://www.exploit-db.com) · Intermediate · Check access · Web
+- [Rapid7 Vuln & Exploit DB](https://www.rapid7.com/db) · Intermediate · Check access · Web
+- [AMSI.fail](https://amsi.fail) · Intermediate · Check access · Web
+- [winPEAS (PEASS-ng)](https://github.com/carlospolop/PEASS-ng/tree/master/winPEAS) · Intermediate · Check access · Web
+- [PrivescCheck](https://github.com/itm4n/PrivescCheck) · Intermediate · Check access · Web
+- [Priv2Admin](https://github.com/gtworek/Priv2Admin) · Intermediate · Check access · Web
+- [wesng](https://github.com/bitsadmin/wesng) · Intermediate · Check access · Web
+- [VirusTotal](https://www.virustotal.com) · Beginner · Check access · Web
+- [ANY.RUN](https://app.any.run) · Beginner · Check access · Web
+- [Hybrid Analysis](https://www.hybrid-analysis.com) · Beginner · Check access · Web
+- [Talos File Reputation](https://talosintelligence.com/talos_file_reputation) · Intermediate · Check access · Web
+- [CrackStation](https://crackstation.net) · Intermediate · Check access · Web
+- [Compiler Explorer](https://godbolt.org) · Intermediate · Check access · Web
+- [infosec.exchange](https://infosec.exchange) · Intermediate · Check access · Web

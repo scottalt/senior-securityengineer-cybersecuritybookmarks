@@ -19,4 +19,15 @@ A password reset can leave a lot of questions unanswered. If the user granted an
 | **[AWS Backup restore testing](https://docs.aws.amazon.com/aws-backup/latest/devguide/restore-testing.html)** | Check whether a backup can be restored and plan how to validate the restored data. |
 | **[Google SRE postmortems](https://sre.google/sre-book/postmortem-culture/)** · `Free chapter` | See how to turn a timeline into follow-up work without blaming the person who reported the problem. |
 
+## Rehearse the handoff
+
+Try this at a tabletop exercise. The team has restored email, but nobody can send a message outside the company. Who can call the service recovered, and how are you updating customers in the meantime?
+
+| Resource | Why bookmark it |
+| --- | --- |
+| **[NIST exercise guide](https://csrc.nist.gov/pubs/sp/800/84/final)** | An older planning reference for setting an exercise objective, assigning roles and reviewing the result. |
+| **[Google SRE incident roles](https://sre.google/sre-book/managing-incidents/)** | Separate the person coordinating the incident from the people restoring service and sharing updates. |
+| **[Atlassian communication templates](https://www.atlassian.com/incident-management/incident-communication/templates)** | Adapt a status update to explain what people can still do and when they’ll hear from you again. |
+| **[AWS recovery validation](https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_backing_up_data_periodic_recovery_testing_data.html)** | Check that the restored data is usable and record how long recovery actually took. |
+
 A useful handoff separates what’s confirmed, what’s still unknown and who will verify the next step. For examples of evidence, see [Detection Engineering & SOC](DETECTION.md).

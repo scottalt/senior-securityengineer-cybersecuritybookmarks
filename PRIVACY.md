@@ -7,7 +7,7 @@
 > 🛡️ **You will never be 100% invisible, but you can remove most of what strangers can find.** Start at the top (data brokers) and work down.
 
 **Jump to:**
-[🧹 Removal](#-data-broker-removal) · [📝 Opt-out](#-diy-opt-out--delete-accounts) · [🔦 Monitoring](#-breach--exposure-monitoring) · [🔎 Browse](#-private-browsers--search) · [🛡️ VPN](#️-vpn) · [🚫 Trackers](#-block-trackers--ads) · [📧 Email](#-private-email--aliases) · [💬 Messaging](#-encrypted-messaging) · [🔑 Passwords](#-passwords--2fa) · [💳 Identity](#-identity--money) · [📚 Learn](#-learn-more)
+[Family recovery](#family-and-account-recovery) · [🧹 Removal](#-data-broker-removal) · [📝 Opt-out](#-diy-opt-out--delete-accounts) · [🔦 Monitoring](#-breach--exposure-monitoring) · [🔎 Browse](#-private-browsers--search) · [🛡️ VPN](#️-vpn) · [🚫 Trackers](#-block-trackers--ads) · [📧 Email](#-private-email--aliases) · [💬 Messaging](#-encrypted-messaging) · [🔑 Passwords](#-passwords--2fa) · [💳 Identity](#-identity--money) · [📚 Learn](#-learn-more)
 
 ---
 
@@ -142,6 +142,18 @@ Lock down the stuff that actually costs you.
 | **[IdentityTheft.gov](https://www.identitytheft.gov)** | Official FTC recovery plan if you are hit. |
 
 <div align="right"><sub><a href="#privacy-top">↑ back to top</a></sub></div>
+
+## Family and account recovery
+
+Helping someone recover an account while they’re alive and deciding who can access their data after they die are two different conversations. Apple even gives those people different roles.
+
+| Resource | Why bookmark it |
+| --- | --- |
+| **[Apple recovery contact](https://support.apple.com/en-us/102641)** | Choose someone who can help you get back in without giving them your password. |
+| **[Apple Legacy Contact](https://support.apple.com/en-us/102631)** | Check which data someone can request after your death and what paperwork they’ll need. |
+| **[Google Inactive Account Manager](https://support.google.com/accounts/answer/3036546?hl=en)** | Decide who gets notified and what to share after inactivity. Inactivity can happen for plenty of reasons. |
+| **[iCloud backup](https://support.apple.com/en-us/108366)** | Check when the last successful backup ran before you replace a phone. |
+| **[FTC family emergency scams](https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money)** | Agree to call each other back on a saved number before sending money in an emergency. |
 
 ## 📚 Learn more
 

@@ -2,14 +2,26 @@
 
 # 📱 Mobile Security Apps
 
-> The security apps I actually keep on my phone. Turn the device in your pocket into a network scanner, a traffic analyzer, and a portable pentest platform. This is the Android loadout. iOS is coming.
+> The security apps I actually keep on my phone. Turn the device in your pocket into a network scanner, a traffic analyzer, and a portable pentest platform. The app list is for Android. The recovery guides cover iPhone and Android.
 
 > ⚠️ **For learning and authorized testing only.** Only scan and test networks and devices you own or have written permission to assess.
 
 **Jump to:**
-[📟 Terminal & Pentest](#-terminal--pentest-platforms) · [📡 Network Analysis](#-network-analysis--scanning) · [🔍 Traffic & API](#-traffic--api-inspection) · [🔐 Privacy & Access](#-privacy-access--2fa)
+[Phone recovery](#iphone-and-android-recovery) · [📟 Terminal & Pentest](#-terminal--pentest-platforms) · [📡 Network Analysis](#-network-analysis--scanning) · [🔍 Traffic & API](#-traffic--api-inspection) · [🔐 Privacy & Access](#-privacy-access--2fa)
 
 ---
+
+## iPhone and Android recovery
+
+Your phone’s gone. The code you need to sign in is going to that same phone. It’s worth knowing which options you have from another device before that happens.
+
+| Resource | Why bookmark it |
+| --- | --- |
+| **[Apple Find My setup](https://support.apple.com/en-us/102648)** | Check whether Find My is on while you still have the phone. |
+| **[Lost iPhone or iPad](https://support.apple.com/en-us/101593)** | Find the steps to mark it as lost and what to do if someone texts you claiming they found it. |
+| **[Android Find Hub](https://support.google.com/android/answer/6160491?hl=en)** | See what needs to be enabled to locate or secure a missing Android phone. |
+| **[Google account devices](https://support.google.com/accounts/answer/3067630?hl=en)** | Review sessions and sign out of a device you no longer have. |
+| **[Apple Personal Safety Guide](https://support.apple.com/guide/personal-safety/welcome/web)** | If someone else has access to your phone or location, read the safety guidance before changing what you share. |
 
 ## 🤖 Android
 

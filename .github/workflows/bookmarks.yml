@@ -1,5 +1,5 @@
 name: Check bookmarks
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
 
 permissions:
   contents: read
@@ -18,7 +18,7 @@ jobs:
       - run: python3 -I scripts/check_bookmarks.py
       - name: Save refreshed bookmarks
         run: |
-          git add -- ALL.md downloads/all.html downloads/beginner.html downloads/engineering.html downloads/personal.html
+          git add -- catalog.json ALL.md downloads/all.html downloads/beginner.html downloads/engineering.html downloads/personal.html
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh bookmark index and imports'
             git push origin HEAD:main
@@ -34,3 +34,25 @@ jobs:
       - run: python3 -I scripts/check_bookmarks.py --self-test
       - run: python3 -I scripts/check_bookmarks.py
       - run: python3 -I scripts/export_bookmarks.py --check
+
+  public-links:
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: python3 -I scripts/export_bookmarks.py
+      - run: python3 -I scripts/check_public.py > health.json
+      - name: Report exceptions for manual review
+        run: |
+          python3 -I - <<'PY'
+          import json, os
+          report = json.load(open('health.json'))
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as out:
+              print('Link and feed checks', report['counts'], file=out)
+          for item in report['results']:
+              if item['status'] != 'ok':
+                  print(json.dumps(item))
+          PY

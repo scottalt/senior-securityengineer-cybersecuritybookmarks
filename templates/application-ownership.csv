@@ -1,0 +1,12 @@
+Application,Environment,Business purpose,Data handled,Accountable owner,Technical owner,Backup owner,Service identity,Dependencies,Last owner confirmation,Next review,Exit or handoff plan,Evidence
+EXAMPLE Club calendar,Practice,Show meeting times,Public dates only,Club chair,Calendar lead,Deputy lead,Schedule reader,Calendar feed,2026-04-01,2026-07-01,Transfer feed ownership and verify next import before removing old access,LAB-14
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,

@@ -111,6 +111,16 @@ Once the daily feeds are flowing, these sharpen the signal. Newsletters do the f
 
 <a id="-the-morning-routine"></a>
 
+## Behind the headline
+
+Before sharing a statistic, check what the researchers counted. A complaint, an incident and a confirmed breach can all end up in headlines about cybercrime. They answer different questions.
+
+| Resource | Why bookmark it |
+| --- | --- |
+| **[Verizon DBIR](https://www.verizon.com/business/resources/reports/dbir/)** | Read the methodology and industry breakdown before applying a percentage to your own workplace. |
+| **[FBI IC3 annual reports](https://www.ic3.gov/AnnualReport/Reports)** | Check the year and the losses people reported to the FBI. The totals only cover what gets reported. |
+| **[Bruce Schneier’s Crypto-Gram](https://www.schneier.com/crypto-gram/)** | A monthly security newsletter with a public archive. Follow the source links to see what informed the commentary. |
+
 ## ☕ How I Stay Current
 
 I was already working in systems and networking alongside the security team when I started listening to [Darknet Diaries](https://darknetdiaries.com). I’d always been interested in cybersecurity. That’s when I started seeing it as a career.

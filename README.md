@@ -4,7 +4,7 @@
 
 I’m [Scott Altiparmak](https://scottaltiparmak.com), a senior information security engineer. I worked in systems and networking before I moved into security. When someone asks me where to start, my first question is usually “What are you trying to do?”
 
-**[📚 I just want to see all bookmarks](ALL.md)** · **[⬇️ Download all bookmarks](https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/raw/refs/heads/main/downloads/all.html)** · **[🎯 Find what I need](#find-what-you-need)**
+**[📚 Show me everything](ALL.md)** · **[⬇️ Download all bookmarks](https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/raw/refs/heads/main/downloads/all.html)** · **[🎯 Find what I need](#find-what-you-need)**
 
 > **Before you use these tools**
 > Some of these tools can cause real damage. Only test systems you own or have explicit permission to test. Stay within the agreed scope. Keep private files, internal URLs and password reset links out of public scanners. A bookmark is not an endorsement or a guarantee of safety.
@@ -13,6 +13,12 @@ I’m [Scott Altiparmak](https://scottaltiparmak.com), a senior information secu
 
 | I want to… | Where I’d look |
 | --- | --- |
+| Understand computers and networks | [IT fundamentals](FUNDAMENTALS.md) · [Linux and macOS](UNIX.md) |
+| Check a suspicious invoice | [Email security and trust](EMAIL.md) |
+| Decide what to patch first | [Vulnerability management](PATCHING.md) |
+| Review an application before launch | [Security architecture](ARCHITECTURE.md) · [Software supply chain](SUPPLY.md) |
+| Find out who still has access | [Identity and access management](IDENTITY.md) |
+| Document a decision or show my work | [Download engineering templates](TEMPLATES.md) |
 | Break into cybersecurity | [Learn from real incidents](LEARN.md) · [Practice in a lab](PRACTICE.md) · [Meet people locally](CAREERS.md) |
 | Show what I can do | [Portfolio projects](PROJECTS.md) · [Free résumé templates](RESUME.md) |
 | Work on a security team | [Cloud & identity](CLOUD.md) · [Detection & SOC](DETECTION.md) · [Incident response](RESPONSE.md) · [Standards & frameworks](FRAMEWORKS.md) |
@@ -20,6 +26,8 @@ I’m [Scott Altiparmak](https://scottaltiparmak.com), a senior information secu
 | Share an app I built with AI | [Check who can see what](AI.md) |
 | Understand what’s public about me | [Public information & privacy](OSINT.md) |
 | Keep up with the news | [How I stay current](NEWS.md#-how-i-stay-current) · [Download my feed list](feeds.opml) |
+
+**Just browsing?** [Show me everything in one list](ALL.md). Search by name with Ctrl+F, Cmd+F or Find on Page. The labels describe the linked material. Reading a guide can be free even when the product costs money. “Check access” means I haven’t confirmed the terms.
 
 ## Download the bookmarks
 
@@ -151,6 +159,8 @@ Detonate, inspect, and verify the unknown.
 
 Open an issue or a pull request. Tell me who it helps, when you’d reach for it and whether it needs an account or costs money. Link to the original source. If you’re changing a news source, check [the feed list](feeds.opml) too.
 
-Run `python3 scripts/check_bookmarks.py` to check local links, duplicate entries within tables and the feed file. Edit the guides and run `python3 scripts/export_bookmarks.py` to refresh `ALL.md` and the browser imports. External sites still need a human check.
+Run `python3 scripts/check_bookmarks.py` to check local links, duplicate entries within tables and the feed file. Edit the guides and run `python3 scripts/export_bookmarks.py` to refresh `ALL.md` and the browser imports. The [full index](ALL.md) shows the last link check per section. A successful request only means the server responded. Redirects, blocked requests and failures need review before anyone replaces a link.
+
+Run `python3 scripts/check_public.py > health.json` to check public URLs and RSS or Atom feeds. Review the report, then run `python3 scripts/check_public.py --record health.json` and rebuild the exports. Only the per-section summaries in `reviews.json` belong in Git. A guide edit invalidates its previous check automatically.
 
 [Website](https://scottaltiparmak.com) · [Instagram](https://www.instagram.com/scottaltiparmak/) · [LinkedIn](https://linkedin.com/in/scottaltiparmak) · [MIT license](LICENSE) · [Back to top](#readme-top)

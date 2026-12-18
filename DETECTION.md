@@ -19,4 +19,15 @@ Say someone reports a sign-in they don’t recognize. You need to know what the 
 | **[Elastic Common Schema](https://www.elastic.co/docs/reference/ecs)** | Look up the field names Elastic uses for users, hosts and event outcomes. |
 | **[Open Cybersecurity Schema Framework](https://schema.ocsf.io/)** | Compare how different products can describe the same kind of event. |
 
+## Did the rule get better?
+
+A rule that stopped firing might be working perfectly. It might also have stopped running. Before celebrating a quieter queue, check the last successful run and whether the events still arrive.
+
+| Resource | Why bookmark it |
+| --- | --- |
+| **[MITRE D3FEND](https://d3fend.mitre.org/)** | Identify the defensive technique you expect the alert to support. |
+| **[Sentinel rule simulation](https://learn.microsoft.com/en-us/azure/sentinel/detect-threats-custom)** | Compare the rule against historical events before you change it. Include a known example you still expect to catch. |
+| **[Sentinel rule health](https://learn.microsoft.com/en-us/azure/sentinel/monitor-optimize-analytics-rule-execution)** | Look for execution failures and delays that could explain the gap. |
+| **[Sentinel false positives](https://learn.microsoft.com/en-us/azure/sentinel/false-positives)** | Review a recurring benign alert with an analyst. Document why any exception exists and when to revisit it. |
+
 Practice on [KC7](https://kc7cyber.com/module/kql-101-an-introduction-to-kusto-query-language). Write a short handoff explaining what the logs confirm, what you still don’t know and what you’d check next.
