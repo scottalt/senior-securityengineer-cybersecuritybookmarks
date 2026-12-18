@@ -4,7 +4,7 @@
 
 I’m [Scott Altiparmak](https://scottaltiparmak.com), a senior information security engineer. I worked in systems and networking before I moved into security. When someone asks me where to start, my first question is usually “What are you trying to do?”
 
-[Download browser bookmarks](#download-the-bookmarks)
+**[📚 I just want to see all bookmarks](ALL.md)** · **[⬇️ Download all bookmarks](https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/raw/refs/heads/main/downloads/all.html)** · **[🎯 Find what I need](#find-what-you-need)**
 
 ## Find what you need
 
@@ -20,7 +20,7 @@ I’m [Scott Altiparmak](https://scottaltiparmak.com), a senior information secu
 
 ## Download the bookmarks
 
-Want these in your browser? Pick a collection. Each one imports into its own folder so you can keep the ones you like and remove the rest.
+[Download the full collection](downloads/all.html) or pick a smaller set below. The full import saves each destination once. Some specialist tools stay together in their original guide, linked from the folder. Each one imports into its own folder so you can keep the ones you like and remove the rest.
 
 | Collection | What's inside |
 | --- | --- |
@@ -148,6 +148,6 @@ Detonate, inspect, and verify the unknown.
 
 Open an issue or a pull request. Tell me who it helps, when you’d reach for it and whether it needs an account or costs money. Link to the original source. If you’re changing a news source, check [the feed list](feeds.opml) too.
 
-Run `python3 scripts/check_bookmarks.py` to check local links, duplicate entries within tables and the feed file. If a selected resource changes, run `python3 scripts/export_bookmarks.py` and include the updated HTML files. External sites still need a human check.
+Run `python3 scripts/check_bookmarks.py` to check local links, duplicate entries within tables and the feed file. Edit the guides and run `python3 scripts/export_bookmarks.py` to refresh `ALL.md` and the browser imports. External sites still need a human check.
 
 [Website](https://scottaltiparmak.com) · [Instagram](https://www.instagram.com/scottaltiparmak/) · [LinkedIn](https://linkedin.com/in/scottaltiparmak) · [MIT license](LICENSE) · [Back to top](#readme-top)
