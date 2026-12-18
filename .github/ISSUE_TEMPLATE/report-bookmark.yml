@@ -1,0 +1,41 @@
+name: Report a broken or outdated bookmark
+description: Flag a dead link, an unexpected redirect or information that needs correcting.
+title: "Bookmark update: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Identify the bookmark by name. If a destination looks unsafe,
+        stop there. Do not revisit it or paste the suspicious link. Leave out screenshots,
+        personal information, login details, private URLs and internal logs.
+  - type: input
+    id: entry
+    attributes:
+      label: Bookmark name and where you found it
+      placeholder: "Example Guide in Email Security, or the name of a download"
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What changed?
+      options:
+        - Page or download unavailable
+        - Unexpected or suspicious redirect
+        - Outdated description or guidance
+        - Cost or access changed
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: What did you notice and when?
+      description: A short description from memory is enough. No additional testing needed.
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: Suggested correction or official replacement
+      description: Optional. Only include a link if you already know a safe public source.

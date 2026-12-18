@@ -576,7 +576,7 @@ Last link check 2026-12-18 · 13 direct, 0 redirected, 0 inconclusive automated 
 
 [Read the guide](README.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 28 direct, 7 redirected, 2 inconclusive automated checks
+Links changed or awaiting verification.
 
 - [TryHackMe](https://tryhackme.com) · Scott’s pick · Beginner · Freemium · Account required · Web
 - [KC7 KQL 101 / KC7 log exercise](https://kc7cyber.com/module/kql-101-an-introduction-to-kusto-query-language) · Scott’s pick · Beginner · Free guest access · Web

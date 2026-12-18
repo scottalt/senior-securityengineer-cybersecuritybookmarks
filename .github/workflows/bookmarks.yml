@@ -6,7 +6,8 @@ permissions:
 
 jobs:
   regenerate:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: public-links
+    if: always() && !cancelled() && github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -16,9 +17,20 @@ jobs:
       - run: python3 -I scripts/export_bookmarks.py
       - run: python3 -I scripts/export_bookmarks.py --check
       - run: python3 -I scripts/check_bookmarks.py
+      - name: Refresh change list and last successful health report
+        env:
+          CHECK_TOTALS: ${{ needs.public-links.outputs.totals }}
+        run: |
+          python3 -I scripts/reports.py
+          python3 -I scripts/check_bookmarks.py
       - name: Save refreshed bookmarks
         run: |
-          git add -- catalog.json ALL.md downloads/all.html downloads/beginner.html downloads/engineering.html downloads/personal.html
+          git add -- catalog.json ALL.md downloads/*.html docs/changes.md docs/health.md
+          if test -f docs/packs.md; then git add -- docs/packs.md; fi
+          if [ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$GITHUB_SHA" ]; then
+            echo "Superseded by a newer push"
+            exit 0
+          fi
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh bookmark index and imports'
             git push origin HEAD:main
@@ -34,8 +46,11 @@ jobs:
       - run: python3 -I scripts/check_bookmarks.py --self-test
       - run: python3 -I scripts/check_bookmarks.py
       - run: python3 -I scripts/export_bookmarks.py --check
+      - run: python3 -I scripts/reports.py --check
 
   public-links:
+    outputs:
+      totals: ${{ steps.aggregate.outputs.totals }}
     if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
     runs-on: ubuntu-latest
     timeout-minutes: 12
@@ -45,6 +60,8 @@ jobs:
           persist-credentials: false
       - run: python3 -I scripts/export_bookmarks.py
       - run: python3 -I scripts/check_public.py > health.json
+      - id: aggregate
+        run: python3 -I scripts/reports.py --summary health.json
       - name: Report exceptions for manual review
         run: |
           python3 -I - <<'PY'
@@ -54,5 +71,5 @@ jobs:
               print('Link and feed checks', report['counts'], file=out)
           for item in report['results']:
               if item['status'] != 'ok':
-                  print(json.dumps(item))
+                  print("Review " + json.dumps(item))
           PY

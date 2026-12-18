@@ -36,6 +36,45 @@ PACKS = {
             "NIST SP 800-61 Rev. 3", "Microsoft phishing playbook", "NIST recovery guide",
             "AWS Backup restore testing", "Google SRE postmortems"]},
     }),
+    "soc": ("SOC and detection engineering", {
+        "Understand the event": {"DETECTION": [
+            "Microsoft Entra sign-in logs", "AWS CloudTrail event fields", "Google Cloud Audit Logs"]},
+        "Review detection quality": {"DETECTION": [
+            "MITRE D3FEND", "Sentinel rule simulation", "Sentinel rule health", "Sentinel false positives"]},
+        "Hand off an incident": {"RESPONSE": [
+            "Microsoft phishing playbook", "Google SRE incident roles", "Atlassian communication templates",
+            "Google SRE postmortems"]},
+    }),
+    "cloud": ("Cloud security", {
+        "Microsoft Entra": {
+            "CLOUD": ["Microsoft Entra roles", "Microsoft Entra PIM", "Conditional Access report-only mode"],
+            "IDENTITY": ["Microsoft Entra access reviews", "Enterprise application ownership"]},
+        "AWS": {"CLOUD": ["AWS IAM best practices", "AWS IAM Access Analyzer"],
+                "IDENTITY": ["AWS IAM credential reports"], "RESPONSE": ["AWS recovery validation"]},
+        "Google Cloud": {"CLOUD": ["Google Cloud IAM", "Google Cloud service accounts"],
+                         "DETECTION": ["Google Cloud Audit Logs"]},
+        "Deployment identity": {"CLOUD": ["GitHub Actions OIDC"]},
+    }),
+    "student": ("Student field guide", {
+        "Understand the basics": {"FUNDAMENTALS": [
+            "MDN on how the web works", "Cloudflare’s DNS introduction", "MIT’s Missing Semester",
+            "Pro Git on version control"]},
+        "Make sense of a sign-in": {"DETECTION": [
+            "Microsoft Entra sign-in logs", "Microsoft KQL tutorial", "KC7"]},
+        "Find a community": {"CAREERS": ["OWASP chapters", "Security BSides", "ISC2 volunteering"]},
+        "Describe your work": {"RESUME": ["CyberSeek", "scottaltiparmak.com/resume-templates"]},
+    }),
+    # Manually checked reading list. Recheck access before changing the selection.
+    "free": ("Free reading without a sign-in", {
+        "How computers communicate": {"FUNDAMENTALS": [
+            "MDN on how the web works", "Cloudflare’s DNS introduction", "MIT’s Missing Semester",
+            "Pro Git on version control", "The Python tutorial"]},
+        "What email authentication proves": {"EMAIL": [
+            "Gmail authentication checks", "Microsoft 365 email authentication"]},
+        "Who has access": {"AI": ["OWASP authorization guide"]},
+        "How teams recover": {"RESPONSE": [
+            "Google SRE incident roles", "NIST recovery guide", "Google SRE postmortems"]},
+    }),
     "personal": ("Personal security", {
         "Secure your accounts": {
             "ATTACK": ["Google Security Checkup", "Passkeys"],

@@ -1,0 +1,44 @@
+name: Suggest a bookmark
+description: Recommend a resource and explain when you would use it.
+title: "Bookmark suggestion: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Check All bookmarks first. Use the original public page.
+        Leave out referral links, credentials, private URLs, personal details and workplace data.
+        Never submit a live phishing link, malware sample or private security report here.
+  - type: input
+    id: resource
+    attributes:
+      label: Resource name
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official public URL
+      placeholder: "https://example.org/guide"
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Who would use this and when?
+      description: Give one specific example. Mention the closest existing guide if you know it.
+    validations:
+      required: true
+  - type: input
+    id: access
+    attributes:
+      label: Cost and access
+      description: Mention any account, subscription or platform requirement. Say if you are unsure.
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Any connection to the resource?
+      description: Mention if you built it, work on it or benefit from recommending it. Otherwise enter none.
+    validations:
+      required: true

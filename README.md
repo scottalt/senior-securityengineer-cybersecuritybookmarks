@@ -1,6 +1,6 @@
 <a name="readme-top"></a>
 
-# A Security Engineer’s Actual Bookmarks
+# ![A Security Engineer’s Actual Bookmarks by Scott Altiparmak](docs/bookmarks.svg)
 
 I’m [Scott Altiparmak](https://scottaltiparmak.com), a senior information security engineer. I worked in systems and networking before I moved into security. When someone asks me where to start, my first question is usually “What are you trying to do?”
 
@@ -8,6 +8,10 @@ I’m [Scott Altiparmak](https://scottaltiparmak.com), a senior information secu
 
 > **Before you use these tools**
 > Some of these tools can cause real damage. Only test systems you own or have explicit permission to test. Stay within the agreed scope. Keep private files, internal URLs and password reset links out of public scanners. A bookmark is not an endorsement or a guarantee of safety.
+
+**What gets fixed tonight if you have 2,400 findings and one maintenance window?** [See the decision and nine more scenarios](docs/scenarios.md).
+
+[Printable cheat sheets](docs/cheatsheets.md) · [What’s new](docs/changes.md) · [Link health](docs/health.md)
 
 ## Find what you need
 
@@ -35,6 +39,10 @@ I’m [Scott Altiparmak](https://scottaltiparmak.com), a senior information secu
 
 | Collection | What's inside |
 | --- | --- |
+| [Student](downloads/student.html) | Follow a sign-in problem from the network to the logs, then show your work |
+| [SOC analyst](downloads/soc.html) | Read logs, review a detection and hand off an incident |
+| [Cloud security](downloads/cloud.html) | Entra, AWS, Google Cloud and deployment identity |
+| [Free reading](downloads/free.html) | 11 guides you can read without paying or signing in |
 | [Beginner](downloads/beginner.html) | 12 bookmarks for hands-on learning, finding a role and keeping up with the news |
 | [Security engineering](downloads/engineering.html) | 20 references for cloud access, logging, app security and incident response |
 | [Personal security](downloads/personal.html) | 14 resources for account protection, scams, privacy and recovery, with US fraud resources in a separate folder |
@@ -43,7 +51,7 @@ Open a collection on GitHub and click **Download raw file**. Keep the `.html` ex
 
 [Chrome instructions](https://support.google.com/chrome/answer/96816?hl=en) · [Edge instructions](https://support.microsoft.com/en-gb/edge/import-your-favorites-and-passwords-in-microsoft-edge) · [Firefox instructions](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file)
 
-The files are snapshots. Importing again can create duplicates. For news subscriptions, use the [RSS feed list](feeds.opml) instead.
+[Check pack contents and access requirements](docs/packs.md). The files are snapshots. Importing again can create duplicates. For news subscriptions, use the [RSS feed list](feeds.opml) instead.
 
 <a id="picks"></a>
 
@@ -157,9 +165,11 @@ Detonate, inspect, and verify the unknown.
 
 ## Suggest a bookmark
 
-Open an issue or a pull request. Tell me who it helps, when you’d reach for it and whether it needs an account or costs money. Link to the original source. If you’re changing a news source, check [the feed list](feeds.opml) too.
+[Suggest a resource](https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/issues/new?template=suggest-bookmark.yml) · [Report a broken or outdated link](https://github.com/scottalt/senior-securityengineer-cybersecuritybookmarks/issues/new?template=report-bookmark.yml)
 
-Run `python3 scripts/check_bookmarks.py` to check local links, duplicate entries within tables and the feed file. Edit the guides and run `python3 scripts/export_bookmarks.py` to refresh `ALL.md` and the browser imports. The [full index](ALL.md) shows the last link check per section. See the [December 18 link review](docs/link-review.md) for the follow-up on blocked requests and retired pages. A successful request only means the server responded. Redirects, blocked requests and failures need review before anyone replaces a link.
+Issues are public. Leave out private URLs, credentials and workplace details. Pull requests are welcome. Tell me who it helps, when you’d reach for it and whether it needs an account or costs money. Link to the original source. If you’re changing a news source, check [the feed list](feeds.opml) too.
+
+Run `python3 scripts/check_bookmarks.py` to check local links, duplicate entries within tables and the feed file. Edit the guides and run `python3 scripts/export_bookmarks.py` to refresh `ALL.md` and the browser imports. Run `python3 scripts/reports.py` to update the changes since the December 18 snapshot. The [full index](ALL.md) shows the last link check per section. See the [December 18 link review](docs/link-review.md) for the follow-up on blocked requests and retired pages. A successful request only means the server responded. Redirects, blocked requests and failures need review before anyone replaces a link.
 
 Run `python3 scripts/check_public.py > health.json` to check public URLs and RSS or Atom feeds. Review the report, then run `python3 scripts/check_public.py --record health.json` and rebuild the exports. Only the per-section summaries in `reviews.json` belong in Git. A guide edit invalidates its previous check automatically.
 

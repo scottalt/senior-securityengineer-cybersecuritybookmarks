@@ -1,0 +1,24 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="252" viewBox="0 0 1280 252" role="img" aria-labelledby="title">
+  <title id="title">A Security Engineer’s Actual Bookmarks by Scott Altiparmak</title>
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#49606b"/></pattern>
+    <path id="tab" d="M0 0H106V206L53 171 0 206Z"/>
+  </defs>
+  <rect width="1280" height="252" fill="#102534"/>
+  <path fill="url(#grid)" d="M830 0H1280V252H830Z"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="bold">
+    <text x="54" y="56" font-size="22" letter-spacing="4" fill="#85e1d2">SCOTT ALTIPARMAK</text>
+    <text x="50" y="135" font-size="71" letter-spacing="-2" fill="#fffaf0">A Security Engineer’s</text>
+    <text x="50" y="211" font-size="71" letter-spacing="-2" fill="#fffaf0">Actual Bookmarks</text>
+  </g>
+  <g stroke="#102534" stroke-width="5">
+    <use href="#tab" x="880" y="-72" fill="#6699bc"/>
+    <use href="#tab" x="997" y="-29" fill="#8ae1d0"/>
+    <use href="#tab" x="1114" y="12" fill="#ffae6b" transform="translate(0 -15)"/>
+  </g>
+  <g stroke="#102534" stroke-width="6" fill="none">
+    <path d="M930 43L910 62 930 81M939 82H958"/>
+    <path d="M1025 99L1043 117 1077 79"/>
+    <path d="M1155 122H1179M1155 140H1191M1155 104H1191"/>
+  </g>
+</svg>
