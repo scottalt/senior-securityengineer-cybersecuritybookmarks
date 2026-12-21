@@ -33,6 +33,7 @@ Free, do-it-yourself. Slower than a service, but $0.
 | Tool | What it does |
 | --- | --- |
 | **[Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List)** | The canonical manual opt-out link list. |
+| **[f*ck Data Brokers](https://databrokers.dev/)** | Local, MIT-licensed tool for sending and tracking broker privacy-rights requests from your own machine and mailbox; no project account, and it cannot confirm deletion. |
 | **[Global Privacy Control](https://globalprivacycontrol.org/)** | Ask sites to stop selling or sharing your data through a browser setting. Support and legal effect vary. |
 | **[JustDeleteMe](https://justdeleteme.xyz)** | Direct links to delete accounts on any service. |
 | **[AccountKiller](https://www.accountkiller.com)** | How to remove or deactivate accounts anywhere. |

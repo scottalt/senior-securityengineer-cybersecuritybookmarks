@@ -2410,6 +2410,16 @@
     "pick": false
   },
   {
+    "title": "f*ck Data Brokers",
+    "url": "https://databrokers.dev/",
+    "category": "Disappear From the Internet",
+    "description": "Local, MIT-licensed tool for sending and tracking broker privacy-rights requests from your own machine and mailbox; no project account, and it cannot confirm deletion.",
+    "level": "Beginner",
+    "cost": "Check access",
+    "platform": "Web",
+    "pick": false
+  },
+  {
     "title": "Global Privacy Control",
     "url": "https://globalprivacycontrol.org/",
     "category": "Disappear From the Internet",

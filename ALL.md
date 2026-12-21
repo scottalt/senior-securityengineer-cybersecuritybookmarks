@@ -400,7 +400,7 @@ Last link check 2026-12-18 · 8 direct, 0 redirected, 0 inconclusive automated c
 
 [Read the guide](PRIVACY.md) · [Back to top](#all-bookmarks)
 
-Last link check 2026-12-18 · 44 direct, 7 redirected, 2 inconclusive automated checks
+Links changed or awaiting verification.
 
 - [Incogni](https://incogni.com) · Beginner · Paid · Web
 - [DeleteMe](https://joindeleteme.com) · Beginner · Paid · Web
@@ -409,6 +409,7 @@ Last link check 2026-12-18 · 44 direct, 7 redirected, 2 inconclusive automated 
 - [Kanary](https://www.kanary.com) · Beginner · Paid · Web
 - [California DROP](https://privacy.ca.gov/drop/) · Beginner · Free reading · Web
 - [Big Ass Data Broker Opt-Out List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List) · Beginner · Check access · Web
+- [f*ck Data Brokers](https://databrokers.dev/) · Beginner · Check access · Web
 - [Global Privacy Control](https://globalprivacycontrol.org/) · Beginner · Free reading · Web
 - [JustDeleteMe](https://justdeleteme.xyz) · Beginner · Check access · Web
 - [AccountKiller](https://www.accountkiller.com) · Beginner · Check access · Web
